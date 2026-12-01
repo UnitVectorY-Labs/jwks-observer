@@ -142,6 +142,7 @@
     "sd_subprice_sidecar",
     "import_service_api",
     "publisher_api",
+    "sd_cm_public_api.read",
     "offline_access"
   ],
   "subject_types_supported": [

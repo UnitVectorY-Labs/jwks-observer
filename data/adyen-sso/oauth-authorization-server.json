@@ -65,7 +65,8 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "none"
+    "none",
+    "spiffe_jwt"
   ],
   "issuer": "https://sso.adyen.com",
   "pushed_authorization_request_endpoint": "https://sso.adyen.com/oauth2/v1/par",
@@ -103,7 +104,8 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "none"
+    "none",
+    "spiffe_jwt"
   ],
   "scopes_supported": [
     "okta.users.manage",
@@ -201,6 +203,7 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "none"
+    "none",
+    "spiffe_jwt"
   ]
 }

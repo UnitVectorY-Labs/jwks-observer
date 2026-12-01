@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-01T23:36:50Z",
+  "kid": "intellum_prod_261130",
+  "kty": "RSA",
+  "n": "o-WwQX1Smw7VYCDLRlAGIUrI7uBWe66TNHfZwClfFeWlbI9ilZJlet9kDirH4r-GYEl2Ma8AAsY3fhhNlmqgMzSz4J4Pi4arZu1w5g743raTKdLCfVpTfOdrps8y0euX-ymF_lbcIzsPvr5dlWDtyLOsXwk-rDm26ntBKgbCGDp1m7EYKx3XZ2oosiBDCzhcb8AF77Vfc0yRrAj0lPJHFF7H1lfF-mVMgF_vTN5PLcmtqJ3k2crRHPbK6XYCIjBZzzqNksriWplMF3ifFMCGMu3byawwTeEQeKrxYAN4eCeaFj7nNj5DVHq_mQAsjq-V78eC7LO5TtlMpiCyhRZgkw",
+  "use": "sig"
+}

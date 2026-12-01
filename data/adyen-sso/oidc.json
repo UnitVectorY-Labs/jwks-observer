@@ -96,7 +96,8 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "none"
+    "none",
+    "spiffe_jwt"
   ],
   "issuer": "https://sso.adyen.com",
   "jwks_uri": "https://sso.adyen.com/oauth2/v1/keys",
@@ -134,7 +135,8 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "none"
+    "none",
+    "spiffe_jwt"
   ],
   "scopes_supported": [
     "openid",
@@ -154,7 +156,8 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "none"
+    "none",
+    "spiffe_jwt"
   ],
   "userinfo_endpoint": "https://sso.adyen.com/oauth2/v1/userinfo"
 }
