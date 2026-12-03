@@ -135,6 +135,7 @@
     "amp-kcs-salesforce:write",
     "shopify",
     "elr.audit.publish",
+    "elr.atlas.workflow:trigger",
     "orl_api_readonly",
     "content-studio-compliance:write",
     "avaprocure_monolith_api",

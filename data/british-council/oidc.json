@@ -131,6 +131,8 @@
     "ukvi.b2c.api",
     "english.online.api",
     "is.session.revoke.api",
+    "aibc.api",
+    "englishscore.api",
     "offline_access"
   ],
   "subject_types_supported": [

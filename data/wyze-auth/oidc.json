@@ -1,10 +1,15 @@
 {
   "authorization_endpoint": "https://auth.wyze.com/oauth/authorize",
+  "authorization_response_iss_parameter_supported": true,
   "claim_types_supported": [
     "normal"
   ],
   "claims_parameter_supported": false,
   "claims_supported": [
+    "sub",
+    "name",
+    "email",
+    "email_verified",
     "user_id",
     "user_name",
     "scope",
