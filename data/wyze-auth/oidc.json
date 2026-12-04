@@ -21,7 +21,14 @@
     "aud",
     "iat"
   ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
   "end_session_endpoint": "https://auth.wyze.com/logout",
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
   "id_token_encryption_alg_values_supported": [
     "none"
   ],
@@ -30,6 +37,7 @@
   ],
   "issuer": "https://auth.wyze.com",
   "jwks_uri": "https://auth.wyze.com/.well-known/jwks.json",
+  "registration_endpoint": "https://auth.wyze.com/oauth/register",
   "response_types_supported": [
     "code",
     "code id_token",
@@ -53,14 +61,15 @@
     "alexa-health",
     "*-read",
     "*-write",
-    "*-execute"
+    "*-execute",
+    "mcp-access"
   ],
   "subject_types_supported": [
     "public"
   ],
   "token_endpoint": "https://auth.wyze.com/oauth/token",
   "token_endpoint_auth_methods_supported": [
-    "client_secret_post"
+    "none"
   ],
   "token_endpoint_auth_signing_alg_values_supported": [
     "RS256"

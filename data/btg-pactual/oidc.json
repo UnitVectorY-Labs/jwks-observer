@@ -364,6 +364,8 @@
     "bank-slips:write",
     "brn:btg:empresas:acquirer:dashboard.receivable-units.readonly",
     "brn:btg:empresas:acquirer:dashboard.sales.readonly",
+    "brn:btg:empresas:acquirer:dashboard.statement-entries.readonly",
+    "brn:btg:empresas:acquirer:dashboard.transactions.readonly",
     "brn:btg:empresas:agro:operation",
     "brn:btg:empresas:apps:webhooks",
     "brn:btg:empresas:automation:aprovacao-odata-view",
@@ -486,8 +488,8 @@
     "pix.read",
     "pix.write",
     "webhooks",
-    "brn:btg:empresas:acquirer:dashboard.transactions.readonly",
-    "brn:btg:empresas:acquirer:dashboard.statement-entries.readonly"
+    "brn:btg:empresas:credit:quickfin",
+    "brn:btg:empresas:credit:recebiveis-cartao"
   ],
   "subject_types_supported": [
     "public",

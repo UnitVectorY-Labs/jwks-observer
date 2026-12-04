@@ -48,6 +48,7 @@
     "facebook_token_exchange",
     "delegation",
     "magic_link",
+    "urn:carvana:grant-type:otp",
     "wli_trusted",
     "wli_delegation",
     "aux_as_token_exchange",

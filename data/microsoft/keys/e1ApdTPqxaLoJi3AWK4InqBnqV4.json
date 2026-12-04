@@ -5,6 +5,7 @@
   "issuer": "https://login.microsoftonline.com/{tenantid}/v2.0",
   "kid": "e1ApdTPqxaLoJi3AWK4InqBnqV4",
   "kty": "RSA",
+  "last_observed": "2026-12-04T05:48:57Z",
   "n": "mzKR2vNZ26hq5TnscDesYry6699ZNTM-fuTDVF3d64fwi1mLF7QU5uOyKAgG3V6D5fpDKaIvvQ7oncRXlqNFTuWN95sI3D2GVWWaoDzYFol3M-fWSIvxjUQUl0I3GTmtEgPwPEUqd7J7B7rImUarVetre1M31Trg64xIx7Z7SUojw2aym90TIDAfLglDAYkku18-fsZTz26ZDLl97EYscDD35cMQAoYN2Kd-Kl2ZwaC_32VyRR6aNVpaCpqcB1uU9Ej9ahr6f0aBpp69L29R4dtichskRqQdreuqXxeakA4KBEFDwTOjMo9W7Wg2MlGU8Ck2cQnSsU7tUeOvB6ZRew",
   "use": "sig",
   "x5c": [

@@ -1,5 +1,6 @@
 {
   "authorization_endpoint": "https://account.sonnen.de/oauth/authorize",
+  "authorization_response_iss_parameter_supported": false,
   "claim_types_supported": [
     "normal"
   ],
@@ -34,7 +35,6 @@
   ],
   "grant_types_supported": [
     "authorization_code",
-    "implicit_oidc",
     "implicit",
     "password",
     "client_credentials",
