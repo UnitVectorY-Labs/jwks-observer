@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.what3words.com/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.what3words.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

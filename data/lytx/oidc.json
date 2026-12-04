@@ -1,0 +1,108 @@
+{
+  "authorization_endpoint": "https://auth.lytx.com/connect/authorize",
+  "check_session_iframe": "https://auth.lytx.com/connect/checksession",
+  "claims_supported": [
+    "aud",
+    "sub",
+    "iss",
+    "auth_time",
+    "name",
+    "given_name",
+    "family_name",
+    "preferred_username",
+    "email",
+    "acr"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "end_session_endpoint": "https://auth.lytx.com/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "implicit",
+    "password",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "urn:ietf:params:oauth:grant-type:uma-ticket",
+    "urn:openid:params:grant-type:ciba"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "PS384",
+    "RS384",
+    "EdDSA",
+    "ES384",
+    "HS256",
+    "HS512",
+    "ES256",
+    "RS256",
+    "HS384",
+    "ES512",
+    "PS256",
+    "PS512",
+    "RS512"
+  ],
+  "introspection_endpoint": "https://auth.lytx.com/connect/introspect",
+  "issuer": "https://auth.lytx.com",
+  "jwks_uri": "https://auth.lytx.com/.well-known/jwks",
+  "response_modes_supported": [
+    "query",
+    "fragment",
+    "form_post",
+    "query.jwt",
+    "fragment.jwt",
+    "form_post.jwt",
+    "jwt"
+  ],
+  "response_types_supported": [
+    "code",
+    "none",
+    "id_token",
+    "token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://auth.lytx.com/connect/revocation",
+  "scopes_supported": [
+    "openid",
+    "acr",
+    "microprofile-jwt",
+    "phone",
+    "backwards_compatible_access_token",
+    "geotab",
+    "company_only_companyless",
+    "roles",
+    "hbs",
+    "multi_company_user_access_token",
+    "userless_company",
+    "email",
+    "web-origins",
+    "sso",
+    "offline_access",
+    "address",
+    "service_account",
+    "profile",
+    "basic",
+    "userless_companyless",
+    "passwordless"
+  ],
+  "subject_types_supported": [
+    "public",
+    "pairwise"
+  ],
+  "token_endpoint": "https://auth.lytx.com/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "private_key_jwt",
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth",
+    "client_secret_jwt"
+  ],
+  "userinfo_endpoint": "https://auth.lytx.com/connect/userinfo"
+}

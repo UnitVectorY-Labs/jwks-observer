@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "default-src 'self';base-uri 'self';font-src 'self' https: filesystem: blob: mediastream: data:;form-action 'self' ;frame-ancestors 'self';img-src 'self' data: https:;object-src 'none';script-src 'self' 'unsafe-inline' 'sha256-RdUNylKSz5sOn0fkU1eqAq2AfjeUgGQlHsNg7gbsfrU=' 'nonce-[placeholder]';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';connect-src 'self' http://127.0.4.20:* http://localhost:*;frame-src 'self'",
+  "Content-Type": "application/json; charset=utf-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

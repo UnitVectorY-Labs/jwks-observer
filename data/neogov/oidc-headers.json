@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "object-src 'none';frame-ancestors https://*.neogov.com https://*.neogov.net https://*.neoed.com https://*.neogov.ca https://*.neoed.net https://*.powerdms.com https://*.agency360.com https://*.schooljobs.com https://*.governmentjobs.com",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Strict-Transport-Security": "max-age=2592000"
+}

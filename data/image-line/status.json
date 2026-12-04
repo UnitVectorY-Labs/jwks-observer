@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.image-line.com/oauth2/certs",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.image-line.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

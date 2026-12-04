@@ -1,0 +1,29 @@
+{
+  "authorization_endpoint": "https://auth.exa.ai/oauth/authorize",
+  "authorization_grant_profiles_supported": [
+    "urn:ietf:params:oauth:grant-profile:id-jag"
+  ],
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer"
+  ],
+  "issuer": "https://auth.exa.ai",
+  "jwks_uri": "https://auth.exa.ai/api/oauth/jwks",
+  "registration_endpoint": "https://auth.exa.ai/api/oauth/register",
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://auth.exa.ai/api/oauth/revoke",
+  "scopes_supported": [
+    "mcp:tools"
+  ],
+  "token_endpoint": "https://auth.exa.ai/api/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "none"
+  ]
+}

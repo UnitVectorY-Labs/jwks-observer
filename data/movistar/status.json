@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.movistar.es/jwk",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.movistar.es/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "private, max-age=[placeholder]",
+  "Content-Security-Policy": "frame-ancestors 'self'; report-uri https://o236113.ingest.us.sentry.io/api/4508637580034048/security/?sentry_key=5a6d8a57a77e448936743672967b14e2",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Strict-Transport-Security": "max-age=63072000; includeSubdomains; preload"
+}

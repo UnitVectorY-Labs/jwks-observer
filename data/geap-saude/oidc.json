@@ -1,0 +1,50 @@
+{
+  "authorization_endpoint": "https://login.geap.com.br/connect/authorize",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "check_session_iframe": "https://login.geap.com.br/connect/checksession",
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "end_session_endpoint": "https://login.geap.com.br/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://login.geap.com.br/connect/introspect",
+  "issuer": "https://login.geap.com.br",
+  "jwks_uri": "https://login.geap.com.br/.well-known/openid-configuration/jwks",
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://login.geap.com.br/connect/revocation",
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://login.geap.com.br/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://login.geap.com.br/connect/userinfo"
+}

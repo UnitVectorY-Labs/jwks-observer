@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "max-age=[placeholder], no-cache, no-store",
+  "Content-Security-Policy": "frame-ancestors *.sciprofile.com *.sciprofiles.com *.encyclopedia.com *.preprints.org *.sciforum.net *.encyclopedia.pub *.journalsreview.com *.journalsadisor.com",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=31536000"
+}

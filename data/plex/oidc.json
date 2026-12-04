@@ -1,0 +1,30 @@
+{
+  "authorization_endpoint": "https://admin.plex.tv/admin/mcp/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "EdDSA"
+  ],
+  "issuer": "https://plex.tv",
+  "jwks_uri": "https://plex.tv/api/v2/auth/keys",
+  "registration_endpoint": "https://plex.tv/internal/mcp/oauth/register",
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://plex.tv/internal/mcp/oauth/revoke",
+  "scopes_supported": [
+    "mcp"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://plex.tv/internal/mcp/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "none"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "auth_token_issuer",
+  "kty": "RSA",
+  "n": "1MPK-2vaMfmUhSQlSeYdXFx_SCAaB5_SS7bcTd_wIat_c_e-0QAweqQ7Uc7spIelQjxaYuJPJCb3iEwBrGB6Vo1rAcVhGZxTKpBV7w0eacO4xFHbR_yyWJL7qbd5tj7F5qOzHbeHCXEXuZntxhMZBJvu6UNle08ID8XdTgzyHPmkXi7DB6MvcgbDS4LlNJ4x5UVEYWKQ8JTWiSr43pcMl4kCyhy7-KnNQ4CnhHltqW5g-H0IV_eKsJAZMx8CxzEuHsydqq1yH6KJ2TF7pAlGvTDATnIXpzpEECRdqat28fcgLQ8rc7PR1FKO3JhyjZaR_zzzSU6fRr_96WSVDc7VZQ",
+  "use": "sig"
+}

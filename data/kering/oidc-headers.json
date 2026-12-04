@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' http://showroomtool.kering.net https://sfmc-wxmsgcenter-plugin.cus.kering.cn https://dataeverywhere.globaltech.gucci https://ekko.globaltech.gucci http://localhost:5173 https://sapfb1ci10.nonprod.sap.cat.kering.services:44310 https://brandcdn.exacttarget.com https://members.s10.exacttarget.com https://sfmc-wxmsgcenter-plugin.cus-nonprod.kering.cn https://jbinteractions.s10.marketingcloudapps.com https://dataeverywhere-dev.tech.gucci https://mc.s10.exacttarget.com https://ekko-dev.tech.gucci",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

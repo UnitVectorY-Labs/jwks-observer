@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.doc9.com.br:443/oauth/v2/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.doc9.com.br:443/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

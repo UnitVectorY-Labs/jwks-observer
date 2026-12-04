@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.wake.gov/v5.0/oidc/api/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.wakegov.com/ofis/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

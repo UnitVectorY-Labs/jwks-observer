@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.uhc.com/ext/pf/JWKS",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.uhc.com/ext/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

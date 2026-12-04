@@ -1,0 +1,28 @@
+{
+  "acr_values_supported": [
+    "basic",
+    "mfa"
+  ],
+  "authorization_endpoint": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "issuer": "https://login.squarespace.com",
+  "jwks_uri": "https://login.squarespace.com/.well-known/jwks.json",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "mcp"
+  ],
+  "token_endpoint": "https://login.squarespace.com/api/1/login/oauth/provider/tokens",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "none"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "jwks": {
+    "uri": "https://login.ayahealthcare.com/.well-known/jwks.json",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://login.ayahealthcare.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.ayahealthcare.com/.well-known/openid-configuration",
+    "status_code": 0,
+    "error": "Get \"https://login.ayahealthcare.com/.well-known/openid-configuration\": net/http: TLS handshake timeout"
+  }
+}

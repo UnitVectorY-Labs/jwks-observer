@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "public, max-age=[placeholder]",
+  "Content-Security-Policy": "base-uri 'none'; frame-ancestors 'none'; script-src https://static.tradingview.com/static/ blob: https://*.ampproject.org/ https://*.paypal.com/ https://platform.twitter.com https://platform.x.com https://songbird.cardinalcommerce.com/edge/v1/ https://checkout.razorpay.com/ https://cdn.razorpay.com/static/cx/ https://*.checkout.com/ https://*.revolut.com/ https://*.cardinaltrusted.com https://pay.google.com/gp/p/js/ https://applepay.cdn-apple.com/jsapi/ https://tradingview-gateway.com/ https://cdn.plaid.com/link/; default-src 'self' https: data: blob: wss: 'unsafe-inline'; object-src 'none'",
+  "Content-Type": "application/json",
+  "Server": "tv",
+  "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.my.gov.au/mga/sps/oauth/oauth20/jwks/MYGOV-OIDC-RS256",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.my.gov.au/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

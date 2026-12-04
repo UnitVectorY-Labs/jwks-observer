@@ -1,0 +1,13 @@
+{
+  "alg": "ES256",
+  "crv": "P-256",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "key_ops": [
+    "verify"
+  ],
+  "kid": "EUDNlA",
+  "kty": "EC",
+  "use": "sig",
+  "x": "2HElU2Qp76VqnbyE3m4m2OuWNIZQLZx3yBys6K25Sf4",
+  "y": "oYYjV22Qs9ENpzPkTKyinSmQw6gXtnro-bqq5CQMbq0"
+}

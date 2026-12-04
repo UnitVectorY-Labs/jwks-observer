@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.paperlesspost.com/api/v1/auth/signing_keys",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://www.paperlesspost.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

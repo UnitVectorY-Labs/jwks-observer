@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "default-src https://login.bol.com https://www.google.com ; connect-src https://login.bol.com ; font-src 'self' data: https://fonts.gstatic.com ; frame-src https://authorize.kobo.com https://login.bol.com https://www.google.com ; img-src data: https://login.bol.com https://media.s-bol.com https://swa.bol.com https://www.bol.com https://www.gstatic.com ; media-src 'none' ; object-src 'none' ; script-src 'unsafe-eval' 'unsafe-inline' data: https://apis.google.com https://login.s-bol.com https://login.bol.com https://www.bol.com https://www.google.com https://www.gstatic.com ; style-src 'unsafe-inline' https://login.bol.com https://www.gstatic.com ; frame-ancestors 'self' ;",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Strict-Transport-Security": "max-age=86400"
+}

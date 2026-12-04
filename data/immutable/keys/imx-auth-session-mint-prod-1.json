@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:19Z",
+  "kid": "imx-auth-session-mint-prod-1",
+  "kty": "RSA",
+  "n": "2kYTWZbLoZXoh6P1RDjBQxf10gHpo0EJqtcnAa00l-xFE7gALUGsttvxI0z6IQ7IiaLZKQx62EG_81JyvkmcRLR2nirA2L1MZPRZEySNnCAy4qErsSN1Yqdebsx5aUWxnyYKb0yj8qdfU0kmBvzNEF6YK15AMBIDP9VjG-gUutLBx5x6UV9om0ZrqzUcZ5JvXFYZT9hraM0-xVrL0ablSAzlClKBLFkib7nZaRTwja6xmtkhf_ioGWsYYbREhNHLTPuUzSibFCAQVsdBJ6EByYMXF-Pok-mx7ssYet3ZKvTWc7_66JxlitKpD5rBcA5xfvN55v6d8DWQm9fzL2P5xw",
+  "use": "sig"
+}

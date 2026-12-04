@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "base-uri https://sso.shell.com https://*.shell.com; object-src 'self'; frame-src https://sso.shell.com https://*.shell.com;",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=31536000"
+}

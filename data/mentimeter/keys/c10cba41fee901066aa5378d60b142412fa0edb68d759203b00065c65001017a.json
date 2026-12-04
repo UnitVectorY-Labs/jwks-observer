@@ -1,0 +1,9 @@
+{
+  "alg": "EdDSA",
+  "crv": "Ed25519",
+  "first_observed": "2026-12-04T06:32:19Z",
+  "kid": "c10cba41fee901066aa5378d60b142412fa0edb68d759203b00065c65001017a",
+  "kty": "OKP",
+  "use": "sig",
+  "x": "0WwUJkcFGsS-R-e3eF_LvOpNipJ0WfVgiu-6u4cI0_c"
+}

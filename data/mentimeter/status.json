@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.mentimeter.com/auth/oauth/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.mentimeter.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

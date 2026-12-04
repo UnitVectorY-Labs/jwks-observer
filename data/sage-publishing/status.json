@@ -1,0 +1,17 @@
+{
+  "jwks": {
+    "uri": "https://sso.sagepub.com/.well-known/openid-configuration/jwks",
+    "status_code": 403,
+    "error": "HTTP 403"
+  },
+  "oauth_authorization_server": {
+    "uri": "https://sso.sagepub.com/.well-known/oauth-authorization-server",
+    "status_code": 403,
+    "error": "HTTP 403"
+  },
+  "oidc": {
+    "uri": "https://sso.sagepub.com/.well-known/openid-configuration",
+    "status_code": 0,
+    "error": "Get \"https://sso.sagepub.com/.well-known/openid-configuration\": read tcp 10.244.0.198:45958-\u003e104.18.2.100:443: read: connection reset by peer"
+  }
+}

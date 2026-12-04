@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:17Z",
+  "kid": "axiom-as-prod-key-1",
+  "kty": "RSA",
+  "n": "qjVgVT9Ewwr5hS7t63uW5I-kICWl5sgO3YT41TEYg_Xthe8nXCroB5bGJsFNjATgKXapN2lT4RVLIkUAbPmfqUc8iCaOUdvKb4Kdmkl1OlhuJm6HpY2dYpoPhSPCIi45ql0WKoo_mBOrwd3TLpyvYbNtBY2fg_eWgcVmHwuxFBb2jJnle1pDvtbCr2yOq--DHArkd193DsKrPPOEPXeca-lq6cuCYzzPdOOFRiIhIdeejVpoezybXm7bkIuzLZbrptSuss7b0lOptWO6Dm6GD7bg31xzXFueofWmclxJNBfSG6QuRIo3FaccLpZ31V1oJiQifzDWekOlTvvd1oFRoQ",
+  "use": "sig"
+}

@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' onsemi.okta.com identity.onsemi.com *.oktacdn.com; connect-src 'self' onsemi.okta.com onsemi-admin.okta.com identity.onsemi.com *.oktacdn.com *.mixpanel.com *.mapbox.com onsemi.kerberos.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' onsemi.okta.com identity.onsemi.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' onsemi.okta.com identity.onsemi.com *.oktacdn.com; frame-src 'self' onsemi.okta.com onsemi-admin.okta.com identity.onsemi.com login.okta.com *.vidyard.com; img-src 'self' onsemi.okta.com identity.onsemi.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' onsemi.okta.com identity.onsemi.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

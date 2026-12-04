@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' https://mydottst.dot.state.de.us https://decss-train.dhss.state.de.us https://slimstest.omb.delaware.gov https://testdhss.imagesoftcloud.com https://rpe.iras.state.de.us https://assistww.dhss.state.de.us https://*.deldot.dot.state.de.us https://decss-test.dhss.state.de.us https://dhssprod.imagesoftcloud.com https://decss.dhss.state.de.us https://dhss.imagesoftcloud.com https://decss-sandbox.dhss.state.de.us https://decss-timewarp.dhss.state.de.us https://proddhss.imagesoftcloud.com https://mydotdvt.dot.state.de.us https://*.dga.state.de.us https://mydot.dot.state.de.us https://decss-fedcert.dhss.state.de.us https://dhsstest.imagesoftcloud.com",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

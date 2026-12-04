@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://imagekit.io/oauth/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://imagekit.io/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

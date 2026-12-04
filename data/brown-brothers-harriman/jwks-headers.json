@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "default-src * 'unsafe-eval' 'unsafe-inline'; font-src * data:; img-src * data:; object-src *",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=31536000"
+}

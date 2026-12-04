@@ -1,0 +1,134 @@
+{
+  "authorization_endpoint": "https://shopify.com/authentication/74105291043/oauth/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "nonce",
+    "sid",
+    "email",
+    "email_verified"
+  ],
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "dpop_signing_alg_values_supported": [
+    "ES256",
+    "RS256"
+  ],
+  "end_session_endpoint": "https://shopify.com/authentication/74105291043/logout",
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://shopify.com/authentication/74105291043",
+  "jwks_uri": "https://shopify.com/authentication/74105291043/.well-known/jwks.json",
+  "op_policy_uri": "https://www.shopify.com/legal/privacy",
+  "op_tos_uri": "https://www.shopify.com/legal/terms",
+  "protected_resources": [
+    "https://account.toms.com",
+    "https://beta-main.toms.com",
+    "https://beta-qa.toms.com",
+    "https://checkout-us.toms.com",
+    "https://feature-main-beta-872ac86002886679a742.o2.myshopify.dev",
+    "https://feature-optimization-beta-7bc6591d5f82c7eea652.o2.myshopify.dev",
+    "https://hotfix-tomss-733-1c357e577587beabb1f8.o2.myshopify.dev",
+    "https://qa-beta-efe978ac9a18f4e7f63f.o2.myshopify.dev",
+    "https://toms-us--prod--c097e9d710df63a06cf8.o2.myshopify.dev",
+    "https://toms.com",
+    "https://toms141.account.myshopify.com",
+    "https://toms141.myshopify.com",
+    "https://tomsus.myshopify.com",
+    "https://us.toms.com",
+    "https://www.toms.com"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://shopify.com/authentication/74105291043/oauth/revoke",
+  "scopes_supported": [
+    "openid",
+    "email",
+    "customer-account-api:full",
+    "customer-account-mcp-api:full",
+    "dev.ucp.shopping.checkout:manage",
+    "dev.ucp.shopping.catalog.search:read"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://shopify.com/authentication/74105291043/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "EdDSA"
+  ],
+  "ui_locales_supported": [
+    "bg",
+    "bn",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fr",
+    "gl",
+    "gu",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ka",
+    "ko",
+    "lt",
+    "lv",
+    "mr",
+    "ms",
+    "nb",
+    "nl",
+    "pl",
+    "pt-BR",
+    "pt-PT",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh-CN",
+    "zh-TW"
+  ]
+}

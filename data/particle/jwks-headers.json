@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' dev-97090422.okta.com id.particle.io *.oktacdn.com; connect-src 'self' dev-97090422.okta.com dev-97090422-admin.okta.com id.particle.io *.oktacdn.com *.mixpanel.com *.mapbox.com dev-97090422.kerberos.okta.com dev-97090422.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' dev-97090422.okta.com id.particle.io *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' dev-97090422.okta.com id.particle.io *.oktacdn.com; frame-src 'self' dev-97090422.okta.com dev-97090422-admin.okta.com id.particle.io login.okta.com *.vidyard.com; img-src 'self' dev-97090422.okta.com id.particle.io *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' dev-97090422.okta.com id.particle.io data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

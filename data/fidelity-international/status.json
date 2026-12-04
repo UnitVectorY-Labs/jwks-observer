@@ -1,0 +1,15 @@
+{
+  "jwks": {
+    "uri": "https://id.fidelity.co.uk/pf/JWKS",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://id.fidelity.co.uk/.well-known/oauth-authorization-server",
+    "status_code": 403,
+    "error": "HTTP 403"
+  },
+  "oidc": {
+    "uri": "https://id.fidelity.co.uk/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

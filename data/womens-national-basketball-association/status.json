@@ -1,0 +1,11 @@
+{
+  "jwks": {
+    "uri": "https://login.wnba.com:443/am/oauth2/connect/jwk_uri",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.wnba.com:443/am/oauth2/.well-known/openid-configuration",
+    "status_code": 0,
+    "error": "Get \"https://login.wnba.com:443/am/oauth2/.well-known/openid-configuration\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+  }
+}

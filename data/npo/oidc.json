@@ -1,0 +1,142 @@
+{
+  "authorization_endpoint": "https://id.npo.nl/connect/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "backchannel_authentication_endpoint": "https://id.npo.nl/connect/ciba",
+  "backchannel_authentication_request_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "backchannel_token_delivery_modes_supported": [
+    "poll"
+  ],
+  "backchannel_user_code_parameter_supported": true,
+  "check_session_iframe": "https://id.npo.nl/connect/checksession",
+  "claims_supported": [
+    "display_name",
+    "npoid:pseudo_identity_created_at",
+    "identity_id",
+    "email",
+    "email_verified",
+    "npoid:is_verified_broadcaster_employee",
+    "phone_number",
+    "phone_number_verified",
+    "birth_year",
+    "gender",
+    "dutch_postal_code_numbers",
+    "resident_in_netherlands"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://id.npo.nl/connect/deviceauthorization",
+  "dpop_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "end_session_endpoint": "https://id.npo.nl/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:openid:params:grant-type:ciba",
+    "urn:ietf:params:oauth:grant-type:token-exchange"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://id.npo.nl/connect/introspect",
+  "introspection_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "introspection_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://id.npo.nl",
+  "jwks_uri": "https://id.npo.nl/.well-known/openid-configuration/jwks",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "select_account",
+    "create"
+  ],
+  "request_object_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://id.npo.nl/connect/revocation",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "email_in_token",
+    "npo-id.org-npo",
+    "phone-number",
+    "birth-year",
+    "gender",
+    "postal-code-numbers",
+    "resident-in-netherlands",
+    "verified-resident-in-netherlands",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://id.npo.nl/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://id.npo.nl/connect/userinfo",
+  "userinfo_signing_alg_values_supported": [
+    "RS256"
+  ]
+}

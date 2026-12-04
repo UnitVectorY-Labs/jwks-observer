@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "base-uri 'self'; child-src 'self'; connect-src ws: 'self' https:; default-src ws: 'self'; font-src 'self' https: data: fonts.gstatic.com; frame-src 'self'; img-src 'self' https: data:; media-src 'self'; object-src 'none'; report-to /api/report; script-src 'self' 'nonce-Z+St4hyF9dlHzQhAVvKMTXu0/8Bfqen0wJNRyR6G1oo='; script-src-elem 'self' js.monitor.azure.com eastus-0.in.applicationinsights.azure.com cdnjs.cloudflare.com 'nonce-Z+St4hyF9dlHzQhAVvKMTXu0/8Bfqen0wJNRyR6G1oo='; style-src 'self' 'unsafe-inline' fonts.googleapis.com use.fontawesome.com; style-src-elem 'self' data: 'unsafe-inline' fonts.googleapis.com use.fontawesome.com maxcdn.bootstrapcdn.com; report-uri /api/report; upgrade-insecure-requests",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+}

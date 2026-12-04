@@ -1,0 +1,33 @@
+{
+  "authorization_endpoint": "https://squareup.com/oauth2/users/authorize",
+  "claims_supported": [
+    "aud",
+    "sub",
+    "iss",
+    "iat",
+    "exp",
+    "nonce",
+    "email",
+    "phone"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "issuer": "https://connect.squareup.com",
+  "jwks_uri": "https://connect.squareup.com/oauth2/users/keys",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "openid",
+    "person_alias_read"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://connect.squareup.com/oauth2/users/token"
+}

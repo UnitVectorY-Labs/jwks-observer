@@ -1,0 +1,50 @@
+{
+  "authorization_endpoint": "https://auth.glooko.com/oauth/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials"
+  ],
+  "issuer": "https://auth.glooko.com",
+  "jwks_uri": "https://auth.glooko.com/oauth/jwks",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "Observation/Search",
+    "toolsAdmin",
+    "write",
+    "usernameRead",
+    "readPatientList",
+    "readData",
+    "monitoring:read",
+    "monitoring:write"
+  ],
+  "token_endpoint": "https://auth.glooko.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_post"
+  ],
+  "ui_locales_supported": [
+    "de",
+    "en",
+    "fr-CA",
+    "el",
+    "es-US",
+    "en-GB",
+    "fr",
+    "es",
+    "it",
+    "fi",
+    "sk",
+    "pl",
+    "nl",
+    "sv",
+    "da",
+    "cs",
+    "nb-NO",
+    "pt-PT",
+    "ar"
+  ]
+}

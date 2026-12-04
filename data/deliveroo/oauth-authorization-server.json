@@ -1,0 +1,36 @@
+{
+  "authorization_endpoint": "https://identity.deliveroo.com/oauth/authorize",
+  "grant_types_supported": [
+    "authorization_code",
+    "implicit",
+    "password",
+    "refresh_token",
+    "urn:deliveroo:oauth:grant-type:passcode",
+    "urn:deliveroo:oauth:grant-type:apple-id-token",
+    "urn:deliveroo:oauth:grant-type:facebook-access-token",
+    "urn:deliveroo:oauth:grant-type:facebook-id-token",
+    "urn:deliveroo:oauth:grant-type:google-id-token",
+    "urn:deliveroo:oauth:grant-type:passkey",
+    "urn:ietf:params:oauth:grant-type:saml2-bearer",
+    "urn:deliveroo:oauth:grant-type:totp"
+  ],
+  "introspection_endpoint": "https://identity.deliveroo.com/oauth/introspect",
+  "issuer": "https://identity.deliveroo.com/",
+  "jwks_uri": "https://identity.deliveroo.com/jwks.json",
+  "registration_endpoint": "https://identity.deliveroo.com/oauth/clients",
+  "response_modes_supported": [
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token"
+  ],
+  "revocation_endpoint": "https://identity.deliveroo.com/oauth/revoke",
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email"
+  ],
+  "token_endpoint": "https://identity.deliveroo.com/oauth/token"
+}

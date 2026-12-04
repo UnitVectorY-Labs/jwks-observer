@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.meilisearch.com/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.meilisearch.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

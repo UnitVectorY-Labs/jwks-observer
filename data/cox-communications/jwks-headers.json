@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' cci-res.okta.com login.cox.com *.oktacdn.com; connect-src 'self' cci-res.okta.com cci-res-admin.okta.com login.cox.com *.oktacdn.com *.mixpanel.com *.mapbox.com cci-res.kerberos.okta.com cci-res.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' cci-res.okta.com login.cox.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' cci-res.okta.com login.cox.com *.oktacdn.com; frame-src 'self' cci-res.okta.com cci-res-admin.okta.com login.cox.com login.okta.com *.vidyard.com; img-src 'self' cci-res.okta.com login.cox.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' cci-res.okta.com login.cox.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

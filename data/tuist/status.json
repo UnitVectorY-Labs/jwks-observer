@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://tuist.dev/oauth2/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://tuist.dev/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

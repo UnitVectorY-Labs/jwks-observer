@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.geap.com.br/.well-known/openid-configuration/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.geap.com.br/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

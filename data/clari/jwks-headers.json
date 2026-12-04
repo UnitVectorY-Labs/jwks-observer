@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' clariciam.okta.com login.clari.com *.oktacdn.com; connect-src 'self' clariciam.okta.com clariciam-admin.okta.com login.clari.com *.oktacdn.com *.mixpanel.com *.mapbox.com clariciam.kerberos.okta.com clariciam.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' clariciam.okta.com login.clari.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' clariciam.okta.com login.clari.com *.oktacdn.com; frame-src 'self' clariciam.okta.com clariciam-admin.okta.com login.clari.com login.okta.com *.vidyard.com; img-src 'self' clariciam.okta.com login.clari.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' clariciam.okta.com login.clari.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

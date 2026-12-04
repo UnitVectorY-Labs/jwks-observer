@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.surrealdb.com/.well-known/jwks.json",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://surrealdb.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

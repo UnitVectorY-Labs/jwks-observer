@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "no-cache, no-store, max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'none'",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Server": "http",
+  "Strict-Transport-Security": "max-age=31536000; includeSubdomains",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

@@ -1,0 +1,71 @@
+{
+  "authorization_endpoint": "https://id.moneyforward.com/oauth/authorize",
+  "authorization_response_iss_parameter_supported": false,
+  "claim_types_supported": [
+    "normal"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "identification_code",
+    "acr",
+    "email",
+    "email_verified",
+    "login_id",
+    "company_id",
+    "gender",
+    "birthdate",
+    "address",
+    "account_guard",
+    "name"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "end_session_endpoint": "https://id.moneyforward.com/end_session",
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://id.moneyforward.com/oauth/introspect",
+  "issuer": "https://id.moneyforward.com/",
+  "jwks_uri": "https://id.moneyforward.com/oauth/discovery/keys",
+  "response_modes_supported": [
+    "query",
+    "fragment",
+    "form_post"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://id.moneyforward.com/oauth/revoke",
+  "scopes_supported": [
+    "openid",
+    "email",
+    "evora.all",
+    "introspection",
+    "fixedcost.all",
+    "account_guard",
+    "name",
+    "profile",
+    "address"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://id.moneyforward.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "user_registration_endpoint": "https://id.moneyforward.com/sign_up",
+  "userinfo_endpoint": "https://id.moneyforward.com/oauth/userinfo"
+}

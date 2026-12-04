@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-store",
+  "Content-Security-Policy": "frame-ancestors https://laborlytics-test.johnshopkins.edu;",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Server": "Apache",
+  "Strict-Transport-Security": "max-age=63072000; includeSubDomains"
+}

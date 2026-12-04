@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.qualifacts.org/jwk",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.qualifacts.org/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

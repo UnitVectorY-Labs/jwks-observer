@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "default-src 'self' * https: ; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; style-src 'self' 'unsafe-inline' 'unsafe-eval' *; connect-src 'self' *;font-src 'self' data:; img-src * 'self' data: https:; frame-ancestors 'self'; frame-src * blob:;",
+  "Content-Type": "application/json;charset=utf-8",
+  "Strict-Transport-Security": "max-age=315360000;"
+}

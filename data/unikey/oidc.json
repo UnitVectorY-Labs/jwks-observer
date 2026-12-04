@@ -1,0 +1,106 @@
+{
+  "authorization_endpoint": "https://identity.unikey.com/connect/authorize",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "claims_supported": [
+    "role",
+    "account_verified",
+    "family_name",
+    "brand_code",
+    "entity_type",
+    "client_id",
+    "username",
+    "given_name",
+    "device_id",
+    "login_context",
+    "app_id",
+    "device_type",
+    "brand_id",
+    "brand_access",
+    "password_set",
+    "create_dealer",
+    "nickname",
+    "company",
+    "associated_brand_code",
+    "area",
+    "create_site",
+    "idp_sub"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "end_session_endpoint": "https://identity.unikey.com/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "password",
+    "token-exchange",
+    "legacy-exchange",
+    "partner-hardware"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://identity.unikey.com",
+  "jwks_uri": "https://identity.unikey.com/.well-known/openid-configuration/jwks",
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://identity.unikey.com/connect/revocation",
+  "scopes_supported": [
+    "unikey.plat.admin.api",
+    "tumbler.admin",
+    "dupe.api.ekeys",
+    "tumbler.api.admin",
+    "identity.api",
+    "dupe.api.users",
+    "email",
+    "comm.dealer.api",
+    "profile",
+    "unikey.plat.dev.portal",
+    "unikey_resi_user",
+    "tumbler.reporting",
+    "dupe.api.b2b",
+    "cirrus.api",
+    "comm.support.firmware",
+    "healthtracker.api.dev",
+    "healthtracker.api.tags",
+    "openid",
+    "healthtracker.api.provider",
+    "tumbler.api",
+    "healthtracker.api.patient",
+    "tumbler.mf.api",
+    "comm.support.b2b",
+    "comm.support.api",
+    "dupe.correspondence.b2b",
+    "tumbler.mf.api.admin",
+    "tumbler.ws",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://identity.unikey.com/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://identity.unikey.com/connect/userinfo"
+}

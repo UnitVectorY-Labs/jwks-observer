@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:19Z",
+  "kid": "arn:aws:kms:us-east-1:101992522102:key/2b050130-d31f-48cb-88e6-b2e2d1d70b6a",
+  "kty": "RSA",
+  "n": "sUayW1y0d2wgOqJU95K2mWtGHxzhfOS_ntR84H9JjfLpgETT3_ZjDT9y9U_9r0mr06SP-1V0q-w8X1ll3zS1UNVDKoyfdEsrJjNxma1nQa1UvIEcPvTxQmBh_nfp-Cfb9nA3XPm6_9uZnrF1wjTNVbsxqPJK50C_Lj3uV5ToYuCK0QQsXYavbx6AMCR2zpFoMOGzZI3WN66lkDJGPqeaVl5UGgx6i54d5l2co1NFjbrUH8iI2oXkOwpE4rJT4DUsFhXKRetWVpi3ZlQqha2ClNrE55ovRfO1TW8U_0vWOwdvHCbhQdFtP9DeIu3-9lKhpk1kxQwedIzv1nfqo2onCWpP18BtT7Kg-rNCNpMBRkQsXj5DhOrcoSAqQJ-A00aq8urlpJ4g0ShLNy8LnPSyeNHIOmBaieBzNWVj5tK5g2HFTTx6NvV3aeSxxYz12Hn6bgS7znBFF0hHd-4--lKjJUJoWKIE7xXnsIGVVUeqRvUkzA5xlW-sH052dPp4xq1Ggz8VqQW4egfrg2N4Ccqr_EJ_iaEbucZUH4plKmhq9JoxYOsHl1YIfNIg08GGfd_DGC8FDfe1bcsvlMSaQOmu6sEAq-9A1BiKvofo9Sx8cl1vkxWW4klf2Wy0ry1UEtFF0ahbu0Lrt64Bn80kimf3OWxNDLijPV7jMq5Ajg-MWVk",
+  "use": "sig"
+}

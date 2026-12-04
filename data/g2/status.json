@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.g2.com/oauth/discovery/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://g2.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

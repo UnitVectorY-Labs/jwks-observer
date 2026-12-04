@@ -1,0 +1,30 @@
+{
+  "authorization_endpoint": "https://accounts.talkdeskid.com/oauth/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:ietf:params:oauth:grant-type:token-exchange"
+  ],
+  "issuer": "https://accounts.talkdeskid.com",
+  "jwks_uri": "https://accounts.talkdeskid.com/oauth/2023-10/certs",
+  "response_types_supported": [
+    "code"
+  ],
+  "token_endpoint": "https://accounts.talkdeskid.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "client_secret_jwt",
+    "private_key_jwt",
+    "tls_client_auth",
+    "self_signed_tls_client_auth",
+    "none"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "jwks": {
+    "uri": "https://auth.basis.net/.well-known/jwks.json",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://auth.basis.net/.well-known/oauth-authorization-server",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.basis.net/.well-known/openid-configuration",
+    "status_code": 0,
+    "error": "Get \"https://auth.basis.net/.well-known/openid-configuration\": net/http: TLS handshake timeout"
+  }
+}

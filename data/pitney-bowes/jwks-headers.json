@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' pitneybowes.okta.com sso.pitneybowes.com *.oktacdn.com; connect-src 'self' pitneybowes.okta.com pitneybowes-admin.okta.com sso.pitneybowes.com *.oktacdn.com *.mixpanel.com *.mapbox.com pitneybowes.kerberos.okta.com pitneybowes.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' pitneybowes.okta.com sso.pitneybowes.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' pitneybowes.okta.com sso.pitneybowes.com *.oktacdn.com; frame-src 'self' pitneybowes.okta.com pitneybowes-admin.okta.com sso.pitneybowes.com login.okta.com *.vidyard.com https://login2.pitneybowes.com; img-src 'self' pitneybowes.okta.com sso.pitneybowes.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' pitneybowes.okta.com sso.pitneybowes.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

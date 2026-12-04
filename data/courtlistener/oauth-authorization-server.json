@@ -1,0 +1,30 @@
+{
+  "authorization_endpoint": "https://www.courtlistener.com/o/authorize/",
+  "authorization_response_iss_parameter_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "introspection_endpoint": "https://www.courtlistener.com/o/introspect/",
+  "issuer": "https://www.courtlistener.com",
+  "jwks_uri": "https://www.courtlistener.com/o/.well-known/jwks.json",
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://www.courtlistener.com/o/revoke_token/",
+  "scopes_supported": [
+    "api",
+    "openid"
+  ],
+  "service_documentation": "https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview",
+  "token_endpoint": "https://www.courtlistener.com/o/token/",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "none"
+  ],
+  "userinfo_endpoint": "https://www.courtlistener.com/o/userinfo/"
+}

@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.synchronybank.com/oauth2/jwks",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://auth.synchronybank.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

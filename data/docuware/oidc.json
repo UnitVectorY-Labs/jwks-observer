@@ -1,0 +1,171 @@
+{
+  "authorization_endpoint": "https://login.docuware.cloud/connect/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "backchannel_authentication_endpoint": "https://login.docuware.cloud/connect/ciba",
+  "backchannel_authentication_request_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "backchannel_token_delivery_modes_supported": [
+    "poll"
+  ],
+  "backchannel_user_code_parameter_supported": true,
+  "change_password_endpoint": "https://login.docuware.cloud/Account/ChangePassword",
+  "check_session_iframe": "https://login.docuware.cloud/connect/checksession",
+  "claims_supported": [
+    "sub",
+    "username",
+    "organization",
+    "org_guid",
+    "user_email",
+    "name",
+    "session_id"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://login.docuware.cloud/connect/deviceauthorization",
+  "dpop_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "end_session_endpoint": "https://login.docuware.cloud/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "password",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:openid:params:grant-type:ciba",
+    "impersonation",
+    "delegation",
+    "dwtoken",
+    "trusted"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://login.docuware.cloud/connect/introspect",
+  "introspection_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "introspection_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://login.docuware.cloud",
+  "jwks_uri": "https://login.docuware.cloud/.well-known/openid-configuration/jwks",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "select_account"
+  ],
+  "request_object_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://login.docuware.cloud/connect/revocation",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "scopes_supported": [
+    "openid",
+    "dwprofile",
+    "docuware.forms",
+    "docuware.workflow.settings",
+    "docuware.einvoicing",
+    "docuware.idp",
+    "docuware.licensing.management",
+    "docuware.ldc",
+    "docuware.idservice.appregistration",
+    "docuware.platform.document.read.system",
+    "docuware.mobile.notifications",
+    "docuware.appregistration.system",
+    "docuware.documentprocessing",
+    "docuware.userProvisioning",
+    "docuware.export.configurator",
+    "docuware.workflowdesigner.api",
+    "docuware.local.data.hub",
+    "docuware.intelligentinsights",
+    "docuware.idservice.api",
+    "docuware.wfd.api.engine",
+    "docuware.configurationservice.system_user",
+    "docuware.platform.document.rights",
+    "docuware.userManagement",
+    "docuware.configurationservice",
+    "docuware.workflow.analytics",
+    "docuware.aura",
+    "docuware.wfd.api.designer",
+    "docuware.selectlists",
+    "docuware.licensing.administration",
+    "docuware.settings",
+    "docuware.mail.service",
+    "docuware.sysdataprovider",
+    "docuware.workflow.service",
+    "docuware.settings.system_user",
+    "docuware.wfd.api.admin",
+    "docuware.platform",
+    "docuware.buc",
+    "docuware.service",
+    "docuware.centralgateway",
+    "docuware.sysdataprovider.system_user",
+    "docuware.platform.organization.read.system",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://login.docuware.cloud/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://login.docuware.cloud/connect/userinfo",
+  "userinfo_signing_alg_values_supported": [
+    "RS256"
+  ]
+}

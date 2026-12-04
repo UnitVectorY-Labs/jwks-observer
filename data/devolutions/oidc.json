@@ -1,0 +1,136 @@
+{
+  "acr_values_supported": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "authorization_endpoint": "https://login.devolutions.com/auth/oauth",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "check_session_iframe": "https://login.devolutions.com/auth/check",
+  "claim_types_supported": [
+    "normal"
+  ],
+  "claims_parameter_supported": true,
+  "claims_supported": [
+    "sub",
+    "iss",
+    "auth_time",
+    "acr",
+    "name",
+    "given_name",
+    "nickname",
+    "family_name",
+    "profile",
+    "picture",
+    "website",
+    "phone_number",
+    "phone_number_verified",
+    "email",
+    "email_verified",
+    "locale",
+    "preferred_username",
+    "username",
+    "address",
+    "updated_at"
+  ],
+  "device_authorization_endpoint": "https://login.devolutions.com/auth/device-authorization",
+  "display_values_supported": [
+    "page",
+    "popup"
+  ],
+  "end_session_endpoint": "https://login.devolutions.com/auth/logout",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "implicit",
+    "refresh_token",
+    "client_credentials",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "urn:ietf:params:oauth:grant-type:device_code"
+  ],
+  "id_token_encryption_alg_values_supported": [
+    "RSA1_5",
+    "A128KW"
+  ],
+  "id_token_encryption_enc_values_supported": [
+    "A128CBC-HS256",
+    "A128GCM"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256",
+    "ES256",
+    "HS256"
+  ],
+  "issuer": "https://login.devolutions.com",
+  "jwks_uri": "https://login.devolutions.com/auth/jwks",
+  "request_object_signing_alg_values_supported": [
+    "none",
+    "RS256",
+    "ES256"
+  ],
+  "request_parameter_supported": true,
+  "request_uri_parameter_supported": false,
+  "response_types_supported": [
+    "code",
+    "code id_token",
+    "id_token",
+    "token id_token"
+  ],
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "address",
+    "phone",
+    "lucid:service:read",
+    "lucid:service:write",
+    "lucid:wayk:id:read",
+    "lucid:wayk:id:write",
+    "lucid:user:read",
+    "lucid:user:write",
+    "lucid:organization:read",
+    "lucid:organization:write",
+    "lucid:group:read",
+    "lucid:group:write",
+    "hub",
+    "account_read",
+    "account_write",
+    "offline_access"
+  ],
+  "service_documentation": "https://devolutions.net/",
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://login.devolutions.com/auth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "client_secret_jwt",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "ui_locales_supported": [
+    "en-US",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "da"
+  ],
+  "userinfo_encryption_alg_values_supported": [
+    "RS256"
+  ],
+  "userinfo_encryption_enc_values_supported": [
+    "A128CBC-HS256",
+    "A128GCM"
+  ],
+  "userinfo_endpoint": "https://login.devolutions.com/openid/userinfo",
+  "userinfo_signing_alg_values_supported": [
+    "RS256"
+  ]
+}

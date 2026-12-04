@@ -1,0 +1,91 @@
+{
+  "authorization_endpoint": "https://id.nugs.net/connect/authorize",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "check_session_iframe": "https://id.nugs.net/connect/checksession",
+  "claims_supported": [
+    "role",
+    "email",
+    "email_verified",
+    "middle_name",
+    "family_name",
+    "name",
+    "given_name",
+    "nickname",
+    "profile",
+    "picture",
+    "website",
+    "gender",
+    "birthdate",
+    "zoneinfo",
+    "locale",
+    "updated_at",
+    "preferred_username",
+    "sub",
+    "sxm_subid",
+    "sxm_authorized",
+    "legacy_uguid",
+    "legacy_token"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://id.nugs.net/connect/deviceauthorization",
+  "end_session_endpoint": "https://id.nugs.net/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "password",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "google_token",
+    "facebook_token",
+    "apple_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://id.nugs.net/connect/introspect",
+  "issuer": "https://id.nugs.net",
+  "jwks_uri": "https://id.nugs.net/.well-known/openid-configuration/jwks",
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment",
+    "web_message"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://id.nugs.net/connect/revocation",
+  "scopes_supported": [
+    "roles",
+    "email",
+    "profile",
+    "openid",
+    "nugsnet:api",
+    "nugsnet:legacyapi",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://id.nugs.net/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://id.nugs.net/connect/userinfo"
+}

@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://oidc.rain.co.za/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://oidc.rain.co.za/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

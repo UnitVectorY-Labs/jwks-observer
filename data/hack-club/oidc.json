@@ -1,0 +1,64 @@
+{
+  "authorization_endpoint": "https://auth.hackclub.com/oauth/authorize",
+  "claim_types_supported": [
+    "normal"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "email",
+    "email_verified",
+    "phone_number",
+    "phone_number_verified",
+    "name",
+    "given_name",
+    "family_name",
+    "nickname",
+    "updated_at",
+    "birthdate",
+    "address",
+    "slack_id",
+    "verification_status",
+    "ysws_eligible",
+    "created_at",
+    "groups"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://auth.hackclub.com/oauth/introspect",
+  "issuer": "https://auth.hackclub.com",
+  "jwks_uri": "https://auth.hackclub.com/oauth/discovery/keys",
+  "response_modes_supported": [
+    "query",
+    "fragment",
+    "form_post"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://auth.hackclub.com/oauth/revoke",
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "phone",
+    "birthdate"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://auth.hackclub.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://auth.hackclub.com/oauth/userinfo"
+}

@@ -1,0 +1,5 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "base-uri 'self' https://sso.davita.com:*; object-src 'self' https://sso.davita.com:*; frame-ancestors 'self' https://sso.davita.com:* https://*.davita.com;",
+  "Content-Type": "application/json;charset=utf-8"
+}

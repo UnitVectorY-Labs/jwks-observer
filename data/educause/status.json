@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.educause.edu/module.php/oidc/jwks.php",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.educause.edu/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

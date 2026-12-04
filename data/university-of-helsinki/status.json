@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.helsinki.fi/idp/profile/oidc/keyset",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.helsinki.fi/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

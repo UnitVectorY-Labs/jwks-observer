@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "script-src https://*.pingone.com https://*.nwie.net https://*.nationwide.com https://onyourside.sharepoint.com https://*.google.com https://www.google-analytics.com https://*.ensighten.com https://*.fullstory.com https://www.googletagmanager.com https://cdn.evgnet.com https://siteintercept.qualtrics.com https://*.siteintercept.qualtrics.com https://*.evergage.com 'unsafe-inline' 'unsafe-eval' ; child-src https://*.pingone.com https://*.nwie.net https://*.nationwide.com https://onyourside.sharepoint.com https://www.google.com/ https://www.gstatic.com/ ; frame-ancestors https://*.pingone.com https://*.nwie.net https://*.nationwide.com  https://*.harleysvillegroup.com https://*.alliedinsurance.com https://*.nwagri.com https://onyourside.sharepoint.com https://*.nationwideexcessandsurplus.com https://nationwideexcessandsurplus.com https://*.nationwideagribusiness.com https://nationwidefinancial.com https://*.nationwidefinancial.com https://*.nwservicecenter.com https://nfs.com https://*.nfs.com https://*.smartplanbynationwide.com https://smartplanbynationwide.com https://*.sscinc.com https://*.petinsurance.com https://nationwideprivateclient.com https://www.nationwideprivateclient.com https://*.nationwiderei.com ; object-src https://*.pingone.com https://*.nwie.net https://*.nationwide.com https://onyourside.sharepoint.com ;",
+  "Content-Type": "application/json",
+  "Server": "Apache",
+  "Strict-Transport-Security": "max-age=31536000 ; includeSubDomains ; preload"
+}

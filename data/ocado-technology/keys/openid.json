@@ -1,0 +1,11 @@
+{
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:17Z",
+  "key_ops": [
+    "verify"
+  ],
+  "kid": "openid",
+  "kty": "RSA",
+  "n": "5Y6raODZiO50JoBlgRGEdvWJU5YTueccC7S03ldDXTY5gaviA01px-SM35qzAb06WyWzPCc5cwadM-GBSmED0hRaDsPosiEiWjv_eBjZo-qY-jWGkaymTjPA6cJxYIe3WZx_N5cUrPBy6zd1mcRfdGBCWo44ZnVqjOddkQyYYHP_lvkHemeX7uhhKcDKvXLqVnZnUNHtzNskt2DPMvac6toFGwCe-RYHnyNldRS4mU8DMngyvjkpfQYn7Kv8QMd_9ZArL6APxb6MII_E9mLLW2HKe56DauKpGWZUUnVSpDGj8LaBZaNAFcUG-cmaFAxfDDhSUKOGyA_HzBQ46EEKhw",
+  "use": "sig"
+}

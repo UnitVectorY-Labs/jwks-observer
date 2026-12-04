@@ -1,0 +1,62 @@
+{
+  "authorization_endpoint": "https://physionet.org/oauth/authorize/",
+  "claims_supported": [
+    "name",
+    "email",
+    "preferred_username",
+    "sub",
+    "public_user_uuid",
+    "given_name",
+    "email_verified",
+    "is_credentialed",
+    "orcid",
+    "family_name",
+    "affiliation",
+    "website"
+  ],
+  "client_id_metadata_document_supported": false,
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256",
+    "HS256"
+  ],
+  "issuer": "https://physionet.org",
+  "jwks_uri": "https://physionet.org/oauth/jwks/",
+  "prompt_values_supported": [
+    "none",
+    "login"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "profile:read",
+    "email:read",
+    "institution:read",
+    "credentialing:read",
+    "orcid:read",
+    "public_id:read",
+    "data:download",
+    "annotations:collections:read",
+    "annotations:collections:write",
+    "annotations:types:read",
+    "annotations:types:write",
+    "annotations:annotations:read",
+    "annotations:annotations:write",
+    "openid",
+    "profile",
+    "email"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://physionet.org/oauth/token/",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_post",
+    "client_secret_basic"
+  ],
+  "userinfo_endpoint": "https://physionet.org/oauth/oidc/userinfo"
+}

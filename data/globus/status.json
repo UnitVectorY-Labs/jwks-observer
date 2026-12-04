@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.globus.org/jwk.json",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.globus.org/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

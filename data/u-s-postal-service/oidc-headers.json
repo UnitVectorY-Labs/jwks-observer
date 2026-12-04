@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' https://usps--gplusdev.sandbox.lightning.force.com https://usps.lightning.force.com https://hrkcm-cat.usps.gov https://hrkcm-dev.usps.gov https://ime.usps.gov https://usps--gplustest.sandbox.lightning.force.com https://usps--cat.sandbox.lightning.force.com https://hrkcm.usps.gov https://ime-cat.usps.gov",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

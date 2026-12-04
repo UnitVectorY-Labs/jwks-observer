@@ -1,0 +1,12 @@
+{
+  "jwks": {
+    "uri": "https://auth.crosscountrymortgage.com/.well-known/openid-configuration/jwks",
+    "status_code": 403,
+    "error": "HTTP 403"
+  },
+  "oidc": {
+    "uri": "https://auth.crosscountrymortgage.com/.well-known/openid-configuration",
+    "status_code": 403,
+    "error": "HTTP 403"
+  }
+}

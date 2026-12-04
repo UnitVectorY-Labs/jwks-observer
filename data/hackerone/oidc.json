@@ -1,0 +1,74 @@
+{
+  "authorization_endpoint": "https://hackerone.com/oauth/authorize",
+  "claim_types_supported": [
+    "normal"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "name",
+    "preferred_username",
+    "email",
+    "email_verified",
+    "updated_at"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://hackerone.com/oauth/introspect",
+  "issuer": "https://hackerone.com",
+  "jwks_uri": "https://hackerone.com/oauth/discovery/keys",
+  "response_modes_supported": [
+    "query",
+    "fragment",
+    "form_post"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://hackerone.com/oauth/revoke",
+  "scopes_supported": [
+    "public",
+    "openid",
+    "profile",
+    "claim_flag",
+    "read_email",
+    "manage_assets",
+    "manage_repositories",
+    "email",
+    "core-graphql/access",
+    "core-graphql/read",
+    "mcp/access",
+    "due/read",
+    "ave/artifacts-read",
+    "litellm/infer",
+    "ave/customer-credentials-read",
+    "ave/customer-credentials-write",
+    "h1-code/report-validation-read",
+    "h1-code/report-validation-write",
+    "h1-code/remediation-read",
+    "h1-code/remediation-write"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://hackerone.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "none"
+  ],
+  "userinfo_endpoint": "https://hackerone.com/oauth/userinfo"
+}

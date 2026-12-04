@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "public:hydra.jwt.access-token",
+  "kty": "RSA",
+  "n": "7jpxUEknBrDBRZgMtJYMk-C333ptjR_taUdhPDNq0uV4cho9OFGFLuya48NHsfhb_vGCJxBlRrVlbY4G79VtVBenutrT1nMhHBq5Z7vOcShf2JW1TPlgKiNr03GPGdoVEznuGy0aNVtCFP_kcQ4Jsx5bExXdsed5Z6B-uP9HutTvQ3jeymlXUz7tOm2ujq-CLKkvVNzu8wB7GAta1wWGBBjYotLTX1pYicK3p_tD9EXtDvkMlenvH28NzjUPZvLpKNPuotL8wjQQ1FiKBe0O-wjnYBuOuSNa_Eqevhzv3bbBUL5x8bj34c3lCUwSiDZC4uHzjDI3IreCgVnylvw5u7ro2mHbPTWCCRIhKDdwWmxB8Yccsq9lCflNja8WwlFy4FMuT4SHI4jbGKwdkKenyXHPj3bhhFdMRfL_uhg-YYBa0ssHHEl88zHe7Vnl76MTJ7OSQaSQq7fgoBzTotL4-PbQh-9E1qyQGwfN6GOrqN_IAtjMxb-S22M4Qp5aVCYD8qdCNt1k5sVQ_1r8ln0KGK4iflAs3HAecbds7KLXZBbP5VEnlahcUXkTsPgFJEC-it8hRq2nxNEwXSMG1skET3_yD95NxPurTaJzILS4hNFsTzmrD-3GCx8cAkMR1j4dlZA2e_3OZ6VA99aiOaFf4-pH0tgwPEsiTxrKEOxQUmU",
+  "use": "sig"
+}

@@ -1,0 +1,7 @@
+{
+  "Content-Security-Policy": "connect-src 'self' https://storage.courtlistener.com/ https://hcaptcha.com/ https://*.hcaptcha.com/ https://plausible.io/; default-src 'self' https://storage.courtlistener.com/; script-src 'self' 'report-sample' https://storage.courtlistener.com/ https://hcaptcha.com/ https://*.hcaptcha.com/ https://plausible.io/; object-src 'self' https://storage.courtlistener.com/; style-src 'self' 'report-sample' https://storage.courtlistener.com/ https://hcaptcha.com/ https://*.hcaptcha.com/ 'unsafe-inline'; font-src 'self' https://storage.courtlistener.com/ data:; frame-src 'self' https://storage.courtlistener.com/ https://hcaptcha.com/ https://*.hcaptcha.com/; img-src 'self' https://storage.courtlistener.com/ https://portraits.free.law/ https://seals.free.law/ data:; media-src 'self' https://storage.courtlistener.com/ data:; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+  "Content-Type": "application/json",
+  "Server": "uvicorn",
+  "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.chollometro.com/oauth/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://www.chollometro.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

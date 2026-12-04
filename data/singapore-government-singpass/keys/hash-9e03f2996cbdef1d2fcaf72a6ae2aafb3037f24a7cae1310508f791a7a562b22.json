@@ -1,0 +1,9 @@
+{
+  "crv": "P-256",
+  "first_observed": "2026-12-04T06:32:21Z",
+  "kid": "alias/prd-sp-auth-api-id-token-signing-key-kms-asymmetric-key-alias",
+  "kty": "EC",
+  "use": "sig",
+  "x": "UvCrDA787u1dqmb6GfqsAxU1apUCjdIZB_HwdaGIYP4",
+  "y": "L0_o7WQJqail_XSl_J1VJFpQBrxZXJNlsTQghQOGihU"
+}

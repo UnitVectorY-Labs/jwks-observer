@@ -1,0 +1,84 @@
+{
+  "authorization_endpoint": "https://identity.justgiving.com/connect/authorize",
+  "check_session_iframe": "https://identity.justgiving.com/connect/checksession",
+  "claims_supported": [
+    "sub",
+    "name",
+    "family_name",
+    "given_name",
+    "middle_name",
+    "nickname",
+    "preferred_username",
+    "profile",
+    "picture",
+    "website",
+    "gender",
+    "birthdate",
+    "zoneinfo",
+    "locale",
+    "updated_at",
+    "justgiving_consumer_id",
+    "email",
+    "email_verified",
+    "address",
+    "role"
+  ],
+  "end_session_endpoint": "https://identity.justgiving.com/connect/endsession",
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://identity.justgiving.com",
+  "jwks_uri": "https://identity.justgiving.com/.well-known/jwks",
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://identity.justgiving.com/connect/revocation",
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "address",
+    "roles",
+    "offline_access",
+    "all_claims",
+    "fundraise",
+    "donations",
+    "giving",
+    "rate",
+    "account",
+    "getDonationsForUser",
+    "campaigns",
+    "charity",
+    "companies",
+    "crowdfunding",
+    "event",
+    "sms",
+    "team"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://identity.justgiving.com/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_post",
+    "client_secret_basic"
+  ],
+  "userinfo_endpoint": "https://identity.justgiving.com/connect/userinfo"
+}

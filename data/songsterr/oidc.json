@@ -1,0 +1,38 @@
+{
+  "authorization_endpoint": "https://www.songsterr.com/auth/oidc/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "claims_supported": [
+    "sub",
+    "iss",
+    "name",
+    "email",
+    "email_verified"
+  ],
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "issuer": "https://www.songsterr.com",
+  "jwks_uri": "https://www.songsterr.com/.well-known/jwks.json",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://www.songsterr.com/auth/oidc/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "none"
+  ],
+  "userinfo_endpoint": "https://www.songsterr.com/auth/oidc/userinfo"
+}

@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-store",
+  "Content-Security-Policy": "default-src 'none';        style-src 'self' 'unsafe-inline' https://cms-static.uni-muenchen.de/ https://cms-cdn.lmu.de https://cms-cdn.uni-muenchen.de https://cms-cdn-qa.lmu.de https://cms-cdn-qa.uni-muenchen.de https://cms-cdn-dev.lmu.de https://cms-cdn-dev.uni-muenchen.de;        img-src 'self' https://cms-static.uni-muenchen.de/ https://cms-cdn.lmu.de https://cms-cdn.uni-muenchen.de https://cms-cdn-qa.lmu.de https://cms-cdn-qa.uni-muenchen.de https://cms-cdn-dev.lmu.de https://cms-cdn-dev.uni-muenchen.de;        script-src 'self' 'unsafe-inline' https://cms-static.uni-muenchen.de/ https://cms-cdn.lmu.de https://cms-cdn.uni-muenchen.de https://cms-cdn-qa.lmu.de https://cms-cdn-qa.uni-muenchen.de https://cms-cdn-dev.lmu.de https://cms-cdn-dev.uni-muenchen.de;        font-src https://cms-static.uni-muenchen.de/ https://cms-cdn.lmu.de https://cms-cdn-qa.lmu.de https://cms-cdn-dev.lmu.de https://cms-cdn.uni-muenchen.de https://cms-cdn-qa.uni-muenchen.de https://cms-cdn-dev.uni-muenchen.de;        frame-src *;        frame-ancestors 'self';        form-action *;        base-uri 'self';        connect-src 'self';",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Server": "Some Server",
+  "Strict-Transport-Security": "max-age=31536000"
+}

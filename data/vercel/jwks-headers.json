@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' vercel.com *.vercel.com *.vercel.sh;script-src 'self' 'unsafe-eval' 'unsafe-inline' cdn.vercel-insights.com va.vercel-scripts.com vercel.com *.vercel.com *.vercel.sh;child-src vercel.com *.vercel.com *.vercel.sh;style-src 'self' 'unsafe-inline' *.googleapis.com vercel.com *.vercel.com *.vercel.sh;img-src * blob: data:;media-src 'self' videos.ctfassets.net user-images.githubusercontent.com replicate.delivery blob: data: vercel.com *.vercel.com *.vercel.sh;connect-src data: *;font-src 'self' *.vercel.com *.gstatic.com vercel.live;frame-ancestors 'self' https://vercel.com https://*.vercel.sh https://*.vercel.com;worker-src 'self' *.vercel.com blob:",
+  "Content-Type": "application/json",
+  "Server": "Vercel",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+}

@@ -1,0 +1,6 @@
+{
+  "Content-Security-Policy": "frame-ancestors 'self' https://*.vodafone.co.uk https://*.vodafoneaws.co.uk;block-all-mixed-content",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=15552000; includeSubDomains; preload"
+}

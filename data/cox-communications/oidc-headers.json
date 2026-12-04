@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' https://mdu-property-mgmt-portal-stg.cox.com https://uwp-mdu-resident-portal-stg.cox.com https://mdu-property-mgmt-portal.cox.com https://uwp-wifi-access-portal.cox.com https://uwp-mdu-resident-portal.cox.com",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

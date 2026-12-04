@@ -1,0 +1,7 @@
+{
+  "Content-Security-Policy": "script-src 'self' 'unsafe-inline' https://ajax.aspnetcdn.com https://az416426.vo.msecnd.net; style-src 'self'; frame-ancestors 'self' https://*.sharepoint.com; img-src 'self'; base-uri 'self'; object-src 'none'",
+  "Content-Type": "application/jwk-set+json; charset=UTF-8",
+  "Server": "Kestrel",
+  "Strict-Transport-Security": "max-age=2592000",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

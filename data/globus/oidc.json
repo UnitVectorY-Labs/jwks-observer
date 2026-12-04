@@ -1,0 +1,40 @@
+{
+  "authorization_endpoint": "https://auth.globus.org/v2/oauth2/authorize",
+  "claims_supported": [
+    "at_hash",
+    "aud",
+    "email",
+    "exp",
+    "name",
+    "nonce",
+    "preferred_username",
+    "iat",
+    "iss",
+    "sub"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS512"
+  ],
+  "issuer": "https://auth.globus.org",
+  "jwks_uri": "https://auth.globus.org/jwk.json",
+  "response_types_supported": [
+    "code",
+    "token",
+    "token id_token",
+    "id_token"
+  ],
+  "revocation_endpoint": "https://auth.globus.org/v2/oauth2/token/revoke",
+  "scopes_supported": [
+    "openid",
+    "email",
+    "profile"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://auth.globus.org/v2/oauth2/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic"
+  ],
+  "userinfo_endpoint": "https://auth.globus.org/v2/oauth2/userinfo"
+}

@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' https://prod.dav.aws.uspto.gov https://prod-passive.oc.aws.uspto.gov https://pilot.oc.uspto.gov https://test.pe2e-search.awslab.uspto.gov https://psai-test.gcplab.uspto.gov https://dav.uspto.gov https://oc-pilot.uspto.gov https://pilot.oc.aws.uspto.gov https://psai-staging.gcplab.uspto.gov https://prod-blue.oc.aws.uspto.gov https://dav-passive.uspto.gov https://library.uspto.gov https://prod.dav.aws.uspto.gov:8443 https://pe2e-search-preprod.aws.uspto.gov https://prod.oc.aws.uspto.gov https://oc-passive.uspto.gov https://pe2e-search.aws.uspto.gov https://oc.uspto.gov https://psai.gcp.uspto.gov https://oc.uspto.gov:8443 https://uspto.regscale.io https://prod-green.oc.aws.uspto.gov",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

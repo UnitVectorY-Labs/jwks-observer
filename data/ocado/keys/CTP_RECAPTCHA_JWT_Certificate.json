@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "CTP_RECAPTCHA_JWT_Certificate",
+  "kty": "RSA",
+  "n": "v26UUfQHYNrLG-mphwf1SOkhu9_eFrdcDeWo-hz22JDwwy9fNFze-FZ56IUQ3q-C3fvcemHHRbaTSL7j3l-P5ZcVszlwi8_y_YIwjPdqu2LchCSkRfRhFW5EVNMzDlFF54d0-iaS28wCHSEy5Bw8RDX05KUPm5hfshPd33K5fyGtpuQE5upAjNwm2S9oZqv0g9yDBNrnywJhiwbq3i87ZpwCNqUfXrZCHckuSH134KQw9guBH6XGl7lXl9dym_M260GSG1DUzMyPF-lEEAhaMnesGWvXHLV0zY2D7e70RnGGhwA9T3cuCN8xprOPjEK0_yT2LaqxP9pswFZHhwTJZQ",
+  "use": "sig"
+}
