@@ -2,6 +2,6 @@
   "Cache-Control": "max-age=[placeholder], no-cache, no-store, must-revalidate",
   "Content-Security-Policy": "frame-ancestors 'none'; base-uri 'none';",
   "Content-Type": "application/json;charset=utf-8",
-  "Server": "Jetty(12.1.15)",
+  "Server": "Jetty(12.1.16)",
   "Strict-Transport-Security": "max-age=31536000"
 }

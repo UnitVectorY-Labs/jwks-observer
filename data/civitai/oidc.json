@@ -1,4 +1,7 @@
 {
+  "authorization_details_types_supported": [
+    "civitai_buzz_payment"
+  ],
   "authorization_endpoint": "https://auth.civitai.com/api/auth/oauth/authorize",
   "claims_supported": [
     "sub",

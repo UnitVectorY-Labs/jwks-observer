@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "default-src 'none'; font-src https://static.netcraft.com; style-src 'self' https://static.netcraft.com; img-src 'self' https://static.netcraft.com; script-src https://static.netcraft.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ 'nonce-81TAyzCKP6+f7/bgec/mfA' 'unsafe-inline' ; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; base-uri 'none'; frame-ancestors 'none'; report-uri https://csp.infosec.netcraft.net/csp; report-to csp-report-collector; object-src 'none'",
+  "Content-Security-Policy": "default-src 'none'; font-src https://static.netcraft.com; style-src 'self' https://static.netcraft.com; img-src 'self' https://static.netcraft.com; script-src https://static.netcraft.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ 'nonce-dKOSPi9E6Ux+bGrSvRnJCQ' 'unsafe-inline' ; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; base-uri 'none'; frame-ancestors 'none'; report-uri https://csp.infosec.netcraft.net/csp; report-to csp-report-collector; object-src 'none'",
   "Content-Type": "application/json",
   "Server": "nginx",
   "Strict-Transport-Security": "max-age=31536000"

@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://login.asic.gov.au/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://login.asic.gov.au/.well-known/openid-configuration\": read tcp 10.244.0.198:49616-\u003e104.18.41.168:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

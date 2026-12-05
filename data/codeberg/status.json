@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://codeberg.org/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://codeberg.org/.well-known/openid-configuration\": unexpected EOF"
+    "status_code": 200
   }
 }
