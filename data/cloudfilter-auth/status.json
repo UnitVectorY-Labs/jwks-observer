@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.cloudfilter.net/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.cloudfilter.net/.well-known/openid-configuration\": read tcp 10.244.0.37:49008-\u003e172.64.150.238:443: read: connection reset by peer"
   }
 }

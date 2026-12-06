@@ -14,15 +14,15 @@
   ],
   "revocation_endpoint": "https://accounts.rhino3d.com/oauth2/revoke",
   "scopes_supported": [
-    "openid",
-    "phone",
     "licenses",
-    "groups",
-    "doughnut",
     "noexpire",
-    "profile",
     "email",
-    "address"
+    "address",
+    "phone",
+    "groups",
+    "openid",
+    "doughnut",
+    "profile"
   ],
   "subject_types_supported": [
     "public"

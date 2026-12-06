@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://trakt.tv/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   }
 }

@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://identity.aaas.org/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://identity.aaas.org/.well-known/openid-configuration\": read tcp 10.244.0.37:49158-\u003e104.18.43.182:443: read: connection reset by peer"
   }
 }

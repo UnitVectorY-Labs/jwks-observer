@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.skillshare.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.skillshare.com/.well-known/openid-configuration\": read tcp 10.244.0.37:53660-\u003e172.64.155.134:443: read: connection reset by peer"
   }
 }

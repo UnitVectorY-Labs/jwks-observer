@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://oauth.mts.by/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://oauth.mts.by/.well-known/openid-configuration\": net/http: TLS handshake timeout"
   }
 }

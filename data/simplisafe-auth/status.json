@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.simplisafe.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.simplisafe.com/.well-known/openid-configuration\": read tcp 10.244.0.37:56148-\u003e104.18.37.172:443: read: connection reset by peer"
   }
 }

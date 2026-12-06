@@ -104,6 +104,8 @@
     "raku.workflow.graph.readwrite.all",
     "elements.report.read.all",
     "elements.t2.report.read.all",
+    "saasbackup.jira.jobs.read.all",
+    "saasbackup.confluence.jobs.read.all",
     "offline_access"
   ],
   "subject_types_supported": [

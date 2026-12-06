@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://id.graphisoft.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://id.graphisoft.com/.well-known/openid-configuration\": read tcp 10.244.0.37:46300-\u003e104.18.20.167:443: read: connection reset by peer"
   }
 }
