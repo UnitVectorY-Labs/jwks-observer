@@ -2,5 +2,5 @@
   "Content-Type": "application/json; charset=utf-8",
   "Server": "Apache",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
-  "Via": "1.1 slack-prod.tinyspeck.com, ingress-www-iad-external-prod-02c2d9669388fc0f0,ingress-edge-cmh-canary-prod-08545de7c81508862"
+  "Via": "1.1 slack-prod.tinyspeck.com, ingress-www-iad-external-prod-0280c88401846ffb3,ingress-edge-cmh-prod-0b2ab8efc334618d4"
 }

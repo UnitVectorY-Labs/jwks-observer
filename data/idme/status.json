@@ -6,6 +6,6 @@
   "oidc": {
     "uri": "https://api.id.me/oidc/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://api.id.me/oidc/.well-known/openid-configuration\": read tcp 10.244.0.37:37220-\u003e172.65.90.27:443: read: connection reset by peer"
+    "error": "Get \"https://api.id.me/oidc/.well-known/openid-configuration\": read tcp 10.244.0.51:44718-\u003e172.65.90.26:443: read: connection reset by peer"
   }
 }

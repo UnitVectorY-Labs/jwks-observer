@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.headout.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.headout.com/.well-known/openid-configuration\": read tcp 10.244.0.37:59170-\u003e104.18.29.201:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

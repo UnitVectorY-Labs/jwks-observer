@@ -10,6 +10,6 @@
   "oidc": {
     "uri": "https://auth.global-e.com/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://auth.global-e.com/.well-known/openid-configuration\": read tcp 10.244.0.37:58044-\u003e172.64.153.85:443: read: connection reset by peer"
+    "error": "Get \"https://auth.global-e.com/.well-known/openid-configuration\": read tcp 10.244.0.51:42316-\u003e172.64.153.85:443: read: connection reset by peer"
   }
 }

@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.greynoise.io/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.greynoise.io/.well-known/openid-configuration\": read tcp 10.244.0.37:52182-\u003e104.18.37.18:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

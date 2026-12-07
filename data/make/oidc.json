@@ -34,6 +34,7 @@
     "ai-agents:write",
     "analytics:read",
     "analytics:write",
+    "api-tokens:read",
     "apps:read",
     "audit-logs:read",
     "connections:read",

@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://account.unraid.net/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://account.unraid.net/.well-known/openid-configuration\": read tcp 10.244.0.51:58886-\u003e172.67.69.176:443: read: connection reset by peer"
   }
 }

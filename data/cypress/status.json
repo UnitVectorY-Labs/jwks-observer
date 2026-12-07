@@ -10,6 +10,6 @@
   "oidc": {
     "uri": "https://auth.cypress.io/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://auth.cypress.io/.well-known/openid-configuration\": read tcp 10.244.0.37:49000-\u003e172.64.150.238:443: read: connection reset by peer"
+    "error": "Get \"https://auth.cypress.io/.well-known/openid-configuration\": read tcp 10.244.0.51:37870-\u003e104.18.37.18:443: read: connection reset by peer"
   }
 }

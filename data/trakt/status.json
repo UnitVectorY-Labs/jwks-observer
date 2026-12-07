@@ -1,7 +1,8 @@
 {
   "jwks": {
     "uri": "https://trakt.tv/api/auth/jwks",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   },
   "oidc": {
     "uri": "https://trakt.tv/.well-known/openid-configuration",

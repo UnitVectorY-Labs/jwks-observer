@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.oanda.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.oanda.com/.well-known/openid-configuration\": read tcp 10.244.0.51:39948-\u003e104.17.37.191:443: read: connection reset by peer"
   }
 }

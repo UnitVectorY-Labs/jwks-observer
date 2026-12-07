@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.carwow.co.uk/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.carwow.co.uk/.well-known/openid-configuration\": read tcp 10.244.0.51:35358-\u003e104.18.35.70:443: read: connection reset by peer"
   }
 }

@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.intelex.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.intelex.com/.well-known/openid-configuration\": read tcp 10.244.0.51:42358-\u003e172.64.153.85:443: read: connection reset by peer"
   }
 }

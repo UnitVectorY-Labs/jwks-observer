@@ -10,6 +10,6 @@
   "oidc": {
     "uri": "https://login.loopme.com/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://login.loopme.com/.well-known/openid-configuration\": read tcp 10.244.0.37:50758-\u003e104.18.34.171:443: read: connection reset by peer"
+    "error": "Get \"https://login.loopme.com/.well-known/openid-configuration\": read tcp 10.244.0.51:42326-\u003e172.64.153.85:443: read: connection reset by peer"
   }
 }

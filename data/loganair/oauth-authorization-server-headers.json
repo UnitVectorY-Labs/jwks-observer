@@ -1,5 +1,6 @@
 {
   "Content-Security-Policy": "frame-ancestors 'self' https://booking.loganair.co.uk https://customertest.videcom.com https://*.airtrfx.com;",
   "Content-Type": "application/json;charset=UTF-8",
-  "Server": "cloudflare"
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; includeSubdomains"
 }

@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.noom.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.noom.com/.well-known/openid-configuration\": read tcp 10.244.0.51:37628-\u003e104.18.247.64:443: read: connection reset by peer"
   }
 }

@@ -7,6 +7,6 @@
   "oidc": {
     "uri": "https://login.consentmanager.net/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://login.consentmanager.net/.well-known/openid-configuration\": net/http: TLS handshake timeout"
+    "error": "Get \"https://login.consentmanager.net/.well-known/openid-configuration\": tls: failed to verify certificate: x509: certificate is valid for *.kerberos.okta.com, kerberos.okta.com, not login.consentmanager.net"
   }
 }

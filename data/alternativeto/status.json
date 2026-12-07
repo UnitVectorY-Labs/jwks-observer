@@ -11,7 +11,7 @@
   },
   "oidc": {
     "uri": "https://auth.alternativeto.net/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.alternativeto.net/.well-known/openid-configuration\": read tcp 10.244.0.37:34064-\u003e172.66.43.172:443: read: connection reset by peer"
+    "status_code": 403,
+    "error": "HTTP 403"
   }
 }
