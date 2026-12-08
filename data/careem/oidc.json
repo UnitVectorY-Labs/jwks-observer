@@ -193,6 +193,7 @@
     "cpay_wfs_write",
     "cpay_kyc_pii_read",
     "supply-util-ingest-rumi-ping",
+    "cr_rides_pickup_notes_write",
     "cpay_aos_read",
     "bookings_emails",
     "cpay_fawry",

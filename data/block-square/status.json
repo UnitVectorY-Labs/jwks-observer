@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://connect.squareup.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://connect.squareup.com/.well-known/openid-configuration\": read tcp 10.244.0.51:52100-\u003e172.66.0.47:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

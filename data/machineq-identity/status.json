@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://identity.machineq.net/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://identity.machineq.net/.well-known/openid-configuration\": read tcp 10.244.0.51:43104-\u003e172.64.144.74:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

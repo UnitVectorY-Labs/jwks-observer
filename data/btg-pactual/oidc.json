@@ -407,6 +407,8 @@
     "brn:btg:empresas:credit:newlimitcontrol",
     "brn:btg:empresas:credit:pix-payments",
     "brn:btg:empresas:credit:prepayment",
+    "brn:btg:empresas:credit:quickfin",
+    "brn:btg:empresas:credit:recebiveis-cartao",
     "brn:btg:empresas:documents:paperclip",
     "brn:btg:empresas:fidc:borrower-register",
     "brn:btg:empresas:fidc:creditmanager",
@@ -488,8 +490,8 @@
     "pix.read",
     "pix.write",
     "webhooks",
-    "brn:btg:empresas:credit:quickfin",
-    "brn:btg:empresas:credit:recebiveis-cartao"
+    "brn:btg:empresas:onboarding:relationships",
+    "brn:btg:empresas:onboarding:hubonboarding"
   ],
   "subject_types_supported": [
     "public",

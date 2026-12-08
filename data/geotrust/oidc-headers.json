@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "default-src 'none'; script-src 'none'; style-src 'nonce-sHgK7T/MMclFOH2Lw8rc5w=='; img-src 'self' data:; form-action 'self' https: http://localhost:* http://127.0.0.1:*; frame-ancestors 'none'; base-uri 'none'",
+  "Content-Security-Policy": "default-src 'none'; script-src 'none'; style-src 'nonce-[placeholder]'; img-src 'self' data:; form-action 'self' https: http://localhost:* http://127.0.0.1:*; frame-ancestors 'none'; base-uri 'none'",
   "Content-Type": "application/json; charset=utf-8",
   "Strict-Transport-Security": "max-age=31536000"
 }

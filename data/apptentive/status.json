@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://login.apptentive.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://login.apptentive.com/.well-known/openid-configuration\": read tcp 10.244.0.64:36844-\u003e104.18.37.18:443: read: connection reset by peer"
   }
 }

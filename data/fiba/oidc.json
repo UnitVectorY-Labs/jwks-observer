@@ -178,16 +178,16 @@
   ],
   "revocation_endpoint": "https://auth.fiba.basketball/oauth/revoke",
   "scopes_supported": [
-    "events",
-    "full_write",
     "email",
-    "profile",
-    "offline_access",
-    "address",
-    "session",
+    "events",
     "openid",
+    "offline_access",
     "mfa",
-    "phone"
+    "session",
+    "phone",
+    "full_write",
+    "profile",
+    "address"
   ],
   "service_documentation": "https://developer.reachfive.com/",
   "subject_types_supported": [

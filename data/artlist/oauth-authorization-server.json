@@ -4,6 +4,8 @@
     "urn:ietf:params:oauth:grant-profile:id-jag"
   ],
   "backchannel_authentication_endpoint": "https://auth.artlist.io/bc-authorize",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
   "backchannel_token_delivery_modes_supported": [
     "poll"
   ],

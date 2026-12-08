@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.phantom.app/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.phantom.app/.well-known/openid-configuration\": read tcp 10.244.0.51:54854-\u003e172.64.152.29:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

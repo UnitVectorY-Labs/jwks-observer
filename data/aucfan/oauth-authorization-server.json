@@ -30,7 +30,7 @@
     "mcp:read"
   ],
   "subject_types_supported": [
-    "pairwise"
+    "public"
   ],
   "tls_client_certificate_bound_access_tokens": false,
   "token_endpoint": "https://auth.aucfan.com/oidc/token",

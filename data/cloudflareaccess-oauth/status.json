@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://oauth.cloudflareaccess.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://oauth.cloudflareaccess.com/.well-known/openid-configuration\": read tcp 10.244.0.51:58042-\u003e104.19.195.29:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

@@ -1,4 +1,14 @@
 {
+  "agent_auth": {
+    "claim_endpoint": "https://auth.convex.dev/agent/identity/claim",
+    "identity_endpoint": "https://auth.convex.dev/agent/identity",
+    "identity_types_supported": [
+      "anonymous",
+      "service_auth"
+    ],
+    "revocation_endpoint": "https://auth.convex.dev/oauth2/revoke",
+    "skill": "https://auth.convex.dev/agent/auth.md"
+  },
   "authorization_endpoint": "https://auth.convex.dev/oauth2/authorize",
   "authorization_response_iss_parameter_supported": true,
   "code_challenge_methods_supported": [

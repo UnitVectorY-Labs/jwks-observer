@@ -16,10 +16,10 @@
     "source_iss",
     "groups",
     "client_id",
-    "aud",
     "iss",
-    "exp",
     "scope",
+    "aud",
+    "exp",
     "iat"
   ],
   "code_challenge_methods_supported": [

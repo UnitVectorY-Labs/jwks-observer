@@ -1,5 +1,6 @@
 {
   "Cache-Control": "no-cache",
-  "Content-Type": "application/json; charset=utf-8",
+  "Content-Security-Policy": "default-src 'self';base-uri 'self';font-src 'self' data: https://id.bahn.de;form-action 'self' https:;frame-ancestors 'self' https://*.db.de https://*.bahn.de https://*.deutschebahn.com https://keycloak.bahnid-prd.comp.db.de;img-src 'self' data:;object-src 'none';script-src 'self' 'unsafe-eval' 'unsafe-inline';script-src-attr 'none';style-src 'self' 'unsafe-inline';upgrade-insecure-requests;connect-src 'self' https://*.deutschebahn.com https://*.bahn.de;frame-src 'self' https://*.bahn.de https://*.deutschebahn.com",
+  "Content-Type": "application/json",
   "Strict-Transport-Security": "max-age=16070400; includeSubDomains"
 }

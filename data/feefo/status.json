@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.feefo.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.feefo.com/.well-known/openid-configuration\": read tcp 10.244.0.51:43184-\u003e104.18.94.24:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

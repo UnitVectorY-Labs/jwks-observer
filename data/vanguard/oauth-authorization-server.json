@@ -62,7 +62,6 @@
   "issuer": "https://login.vanguard.com/",
   "jwks_uri": "https://login.vanguard.com/.well-known/jwks.json",
   "mfa_challenge_endpoint": "https://login.vanguard.com/mfa/challenge",
-  "registration_endpoint": "https://login.vanguard.com/oidc/register",
   "request_parameter_supported": false,
   "request_uri_parameter_supported": false,
   "response_modes_supported": [

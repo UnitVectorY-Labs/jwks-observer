@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.homegate.ch/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.homegate.ch/.well-known/openid-configuration\": net/http: TLS handshake timeout"
   }
 }

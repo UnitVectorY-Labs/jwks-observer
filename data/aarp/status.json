@@ -1,7 +1,8 @@
 {
   "jwks": {
     "uri": "https://id.aarp.org/oauth2/v1/keys",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://id.aarp.org/oauth2/v1/keys\": unexpected EOF"
   },
   "oidc": {
     "uri": "https://id.aarp.org/.well-known/openid-configuration",

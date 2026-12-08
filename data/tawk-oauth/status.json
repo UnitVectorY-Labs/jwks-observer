@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://oauth.tawk.to/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://oauth.tawk.to/.well-known/openid-configuration\": read tcp 10.244.0.51:38324-\u003e104.20.42.169:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

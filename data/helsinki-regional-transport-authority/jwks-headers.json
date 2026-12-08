@@ -1,6 +1,6 @@
 {
   "Cache-Control": "no-store",
-  "Content-Security-Policy": "default-src 'self' 'unsafe-inline' 'unsafe-eval'; img-src *; frame-src *; frame-ancestors 'self'; report-uri /csp-report ;",
+  "Content-Security-Policy": "default-src 'self' data: 'unsafe-inline' 'unsafe-eval'; img-src *; font-src 'self' data:; frame-src *; frame-ancestors 'self'; report-uri /csp-report ;",
   "Content-Type": "application/jwk-set+json",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;"
 }

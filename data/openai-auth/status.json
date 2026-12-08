@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://auth.openai.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.openai.com/.well-known/openid-configuration\": read tcp 10.244.0.51:41084-\u003e172.64.146.15:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

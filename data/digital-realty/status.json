@@ -10,6 +10,6 @@
   "oidc": {
     "uri": "https://login.digitalrealty.com/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://login.digitalrealty.com/.well-known/openid-configuration\": net/http: TLS handshake timeout"
+    "error": "Get \"https://login.digitalrealty.com/.well-known/openid-configuration\": http2: client conn could not be established"
   }
 }
