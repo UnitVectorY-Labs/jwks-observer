@@ -140,6 +140,7 @@
     "ai-gateway:mcp:request",
     "ai-gateway:prompts:read",
     "ai-gateway:prompts:write",
+    "ai-gateway:data-governance:write",
     "ngrok:usage:read",
     "ngrok:limits:read",
     "ngrok:notifications:read",

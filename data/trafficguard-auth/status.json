@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.trafficguard.ai/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.trafficguard.ai/.well-known/openid-configuration\": read tcp 10.244.0.82:57152-\u003e104.18.40.204:443: read: connection reset by peer"
   }
 }

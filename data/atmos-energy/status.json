@@ -10,6 +10,6 @@
   "oidc": {
     "uri": "https://login.atmosenergy.com/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://login.atmosenergy.com/.well-known/openid-configuration\": net/http: TLS handshake timeout"
+    "error": "Get \"https://login.atmosenergy.com/.well-known/openid-configuration\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
   }
 }

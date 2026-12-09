@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.addi.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.addi.com/.well-known/openid-configuration\": read tcp 10.244.0.82:35268-\u003e172.64.155.207:443: read: connection reset by peer"
   }
 }

@@ -35,7 +35,8 @@
     "consent",
     "login",
     "none",
-    "select_account"
+    "select_account",
+    "create"
   ],
   "request_parameter_supported": false,
   "request_uri_parameter_supported": false,

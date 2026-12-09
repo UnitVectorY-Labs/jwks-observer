@@ -6,7 +6,13 @@
     "aud",
     "exp",
     "iat",
-    "jti"
+    "jti",
+    "email",
+    "name",
+    "given_name",
+    "family_name",
+    "preferred_username",
+    "picture"
   ],
   "code_challenge_methods_supported": [
     "S256"
@@ -24,14 +30,18 @@
     "code"
   ],
   "scopes_supported": [
-    "openid"
+    "openid",
+    "email",
+    "profile"
   ],
   "subject_types_supported": [
     "tenant_scope"
   ],
   "token_endpoint": "https://auth.nebius.com/oauth2/token",
   "token_endpoint_auth_methods_supported": [
+    "access_token",
     "client_secret_basic",
-    "access_token"
-  ]
+    "none"
+  ],
+  "userinfo_endpoint": "https://auth.nebius.com/oauth2/userinfo"
 }

@@ -104,8 +104,8 @@
   "prompt_values_supported": [
     "select_account",
     "create",
-    "consent",
     "none",
+    "consent",
     "login"
   ],
   "pushed_authorization_request_endpoint": "https://auth.riotgames.com/par",

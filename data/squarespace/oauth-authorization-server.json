@@ -23,6 +23,19 @@
   "token_endpoint": "https://login.squarespace.com/api/1/login/oauth/provider/tokens",
   "token_endpoint_auth_methods_supported": [
     "client_secret_basic",
-    "none"
+    "none",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "ES256",
+    "ES384",
+    "ES512",
+    "EdDSA",
+    "PS256",
+    "PS384",
+    "PS512",
+    "RS256",
+    "RS384",
+    "RS512"
   ]
 }

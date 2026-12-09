@@ -2,7 +2,7 @@
   "jwks": {
     "uri": "https://www.theiet.org/.well-known/jwks",
     "status_code": 0,
-    "error": "Get \"https://www.theiet.org/.well-known/jwks\": unexpected EOF"
+    "error": "Get \"https://www.theiet.org/.well-known/jwks\": stopped after 10 redirects"
   },
   "oidc": {
     "uri": "https://www.theiet.org/.well-known/openid-configuration",

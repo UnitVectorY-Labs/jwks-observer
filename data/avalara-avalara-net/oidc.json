@@ -145,6 +145,7 @@
     "a1099",
     "slack.delivery:create",
     "elr.des.emailtransportservice",
+    "des.transport.webhook:replay",
     "avaprocure_screening_api",
     "cross-border-trade-compliance-content",
     "managed-services:project:write",

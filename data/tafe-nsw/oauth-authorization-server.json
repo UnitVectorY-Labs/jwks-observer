@@ -24,6 +24,9 @@
     "A256GCM"
   ],
   "authorization_endpoint": "https://auth.tafensw.edu.au/as/authorization.oauth2",
+  "authorization_grant_profiles_supported": [
+    "urn:ietf:params:oauth:grant-profile:id-jag"
+  ],
   "authorization_response_iss_parameter_supported": false,
   "authorization_signing_alg_values_supported": [
     "HS256",
@@ -56,6 +59,7 @@
     "ping"
   ],
   "backchannel_user_code_parameter_supported": false,
+  "client_id_metadata_document_supported": false,
   "code_challenge_methods_supported": [
     "plain",
     "S256"
@@ -72,6 +76,7 @@
     "PS384",
     "PS512"
   ],
+  "end_session_endpoint": "https://auth.tafensw.edu.au/idp/init_logout.openid",
   "grant_types_supported": [
     "implicit",
     "authorization_code",
@@ -84,6 +89,9 @@
     "urn:ietf:params:oauth:grant-type:device_code",
     "urn:ietf:params:oauth:grant-type:token-exchange",
     "urn:openid:params:grant-type:ciba"
+  ],
+  "identity_chaining_requested_token_types_supported": [
+    "urn:ietf:params:oauth:token-type:id-jag"
   ],
   "introspection_encryption_alg_values_supported": [
     "dir",
@@ -129,6 +137,12 @@
   "ping_revoked_sris_endpoint": "https://auth.tafensw.edu.au/pf-ws/rest/sessionMgmt/revokedSris",
   "ping_session_management_sris_endpoint": "https://auth.tafensw.edu.au/pf-ws/rest/sessionMgmt/sessions",
   "ping_session_management_users_endpoint": "https://auth.tafensw.edu.au/pf-ws/rest/sessionMgmt/users",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "create"
+  ],
   "pushed_authorization_request_endpoint": "https://auth.tafensw.edu.au/as/par.oauth2",
   "registration_endpoint": "https://auth.tafensw.edu.au/as/clients.oauth2",
   "request_object_encryption_alg_values_supported": [
@@ -181,6 +195,7 @@
     "code",
     "token",
     "id_token",
+    "none",
     "code token",
     "code id_token",
     "token id_token",

@@ -158,6 +158,8 @@
     "memberid",
     "uid",
     "mail",
+    "api.scim",
+    "api.scim.internal",
     "offline_access"
   ],
   "subject_types_supported": [

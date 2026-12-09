@@ -1,14 +1,17 @@
 {
   "jwks": {
     "uri": "https://www.adm.com/.well-known/jwks",
-    "status_code": 200
+    "status_code": 404,
+    "error": "HTTP 404"
   },
   "oauth_authorization_server": {
     "uri": "https://www.adm.com/.well-known/oauth-authorization-server",
-    "status_code": 200
+    "status_code": 404,
+    "error": "HTTP 404"
   },
   "oidc": {
     "uri": "https://www.adm.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 404,
+    "error": "HTTP 404"
   }
 }
