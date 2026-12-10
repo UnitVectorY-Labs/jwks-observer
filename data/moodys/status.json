@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://auth.moodys.com/oauth2/v1/keys",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.moodys.com/oauth2/v1/keys\": dial tcp: lookup auth.moodys.com on 10.96.0.10:53: no such host"
   },
   "oidc": {
     "uri": "https://auth.moodys.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.moodys.com/.well-known/openid-configuration\": dial tcp: lookup auth.moodys.com on 10.96.0.10:53: no such host"
   }
 }

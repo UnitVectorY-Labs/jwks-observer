@@ -29,7 +29,9 @@
     "project:member",
     "project:viewer",
     "notifications",
-    "ssh_keys"
+    "ssh_keys",
+    "support:read",
+    "support:write"
   ],
   "token_endpoint": "https://backboard.railway.com/oauth/token",
   "token_endpoint_auth_methods_supported": [

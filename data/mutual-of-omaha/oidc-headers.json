@@ -1,6 +1,6 @@
 {
   "Cache-Control": "max-age=[placeholder], must-revalidate",
-  "Content-Security-Policy": "frame-ancestors 'self' https://www.itg.ebp.aws.mutualofomaha.com https://www.mywoodmen.org https://www.ebp-securemessaging-prod.cld.mutualofomaha.com https://uat.mywoodmen.org https://www2.mutualofomaha.com https://mdl.mywoodmen.org https://www.cat.ebp.aws.mutualofomaha.com https://tst.mywoodmen.org https://mywoodmen.org https://www10.mutualofomaha.com https://www.prod.ebp.aws.mutualofomaha.com",
+  "Content-Security-Policy": "frame-ancestors 'self' https://www.itg.ebp.aws.mutualofomaha.com https://www.mywoodmen.org https://uat.mywoodmen.org https://www.ebp-securemessaging-prod.cld.mutualofomaha.com https://www2.mutualofomaha.com https://mdl.mywoodmen.org https://www.cat.ebp.aws.mutualofomaha.com https://tst.mywoodmen.org https://mywoodmen.org https://www10.mutualofomaha.com https://www.prod.ebp.aws.mutualofomaha.com",
   "Content-Type": "application/json",
   "Server": "nginx",
   "Strict-Transport-Security": "max-age=315360000; includeSubDomains",

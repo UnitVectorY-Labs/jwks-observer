@@ -56,7 +56,8 @@
     "api-keys:write",
     "logs:read",
     "billing:read",
-    "billing:write"
+    "billing:write",
+    "settings:sensitive"
   ],
   "subject_types_supported": [
     "public"

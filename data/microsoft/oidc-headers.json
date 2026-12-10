@@ -1,5 +1,6 @@
 {
   "Cache-Control": "max-age=[placeholder], private",
+  "Content-Security-Policy": "object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-[placeholder]' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://cspv2.core.microsoft/report/7290fd99-e070-4ee6-abdf-b2158190ceff/ESTS-UX-All",
   "Content-Type": "application/json; charset=utf-8",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
   "X-Ms-Ests-Server": "[present]"
