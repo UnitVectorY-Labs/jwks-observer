@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://identity.fei.org/.well-known/openid-configuration/jwks",
-    "status_code": 200
+    "status_code": 404,
+    "error": "HTTP 404"
   },
   "oidc": {
     "uri": "https://identity.fei.org/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 404,
+    "error": "HTTP 404"
   }
 }

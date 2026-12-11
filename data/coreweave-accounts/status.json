@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://accounts.coreweave.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://accounts.coreweave.com/.well-known/openid-configuration\": read tcp 10.244.0.118:54262-\u003e172.64.150.238:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

@@ -38,6 +38,7 @@
     "preferred_username",
     "nickname",
     "middle_name",
+    "sub",
     "iid"
   ],
   "code_challenge_methods_supported": [
@@ -136,6 +137,7 @@
     "articlesapi:write",
     "employeragents:extract",
     "talentpartner:write",
+    "companywriteapi:moderation",
     "offline_access"
   ],
   "subject_types_supported": [

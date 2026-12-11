@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://www.animalleague.org/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://www.animalleague.org/.well-known/openid-configuration\": read tcp 10.244.0.118:39722-\u003e172.67.70.224:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

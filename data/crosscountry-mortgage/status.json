@@ -6,7 +6,7 @@
   },
   "oidc": {
     "uri": "https://auth.crosscountrymortgage.com/.well-known/openid-configuration",
-    "status_code": 403,
-    "error": "HTTP 403"
+    "status_code": 0,
+    "error": "Get \"https://auth.crosscountrymortgage.com/.well-known/openid-configuration\": read tcp 10.244.0.159:40488-\u003e104.17.9.85:443: read: connection reset by peer"
   }
 }

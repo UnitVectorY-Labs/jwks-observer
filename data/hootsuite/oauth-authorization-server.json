@@ -76,6 +76,23 @@
     "token id_token code"
   ],
   "revocation_endpoint": "https://auth.hootsuite.com/oauth2/revoke",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_post",
+    "client_secret_basic",
+    "private_key_jwt",
+    "none"
+  ],
+  "revocation_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
   "scopes_supported": [
     "offline_access",
     "offline",
@@ -90,6 +107,17 @@
     "client_secret_basic",
     "private_key_jwt",
     "none"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
   ],
   "userinfo_endpoint": "https://auth.hootsuite.com/userinfo",
   "userinfo_signed_response_alg": [

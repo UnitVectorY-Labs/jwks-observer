@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://identity.nationalgeographic.org/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://identity.nationalgeographic.org/.well-known/openid-configuration\": read tcp 10.244.0.159:48576-\u003e104.18.37.18:443: read: connection reset by peer"
   }
 }

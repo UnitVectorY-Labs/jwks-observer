@@ -2,11 +2,11 @@
   "jwks": {
     "uri": "https://id.virginmedia.com/oidc/jwk",
     "status_code": 0,
-    "error": "Get \"https://id.virginmedia.com/oidc/jwk\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-10T20:41:36Z is after 2026-12-04T09:43:58Z"
+    "error": "Get \"https://id.virginmedia.com/oidc/jwk\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-11T21:48:58Z is after 2026-12-04T09:43:58Z"
   },
   "oidc": {
     "uri": "https://id.virginmedia.com/oidc/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://id.virginmedia.com/oidc/.well-known/openid-configuration\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-10T20:41:36Z is after 2026-12-04T09:43:58Z"
+    "error": "Get \"https://id.virginmedia.com/oidc/.well-known/openid-configuration\": tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-11T21:48:54Z is after 2026-12-04T09:43:58Z"
   }
 }

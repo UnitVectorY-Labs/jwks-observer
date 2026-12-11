@@ -1,6 +1,6 @@
 {
   "Cache-Control": "max-age=[placeholder], must-revalidate",
-  "Content-Security-Policy": "frame-ancestors 'self' https://onboarding.guesty.com https://login.guesty.com https://guesty.rocketlane.com https://hq.guesty.com https://app.guesty.com",
+  "Content-Security-Policy": "frame-ancestors 'self' https://onboarding.guesty.com https://login.guesty.com https://hq.guesty.com https://guesty.rocketlane.com https://app.guesty.com",
   "Content-Type": "application/json",
   "Server": "nginx",
   "Strict-Transport-Security": "max-age=315360000; includeSubDomains",

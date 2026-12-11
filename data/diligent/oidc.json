@@ -55,7 +55,6 @@
   "issuer": "https://oidc.diligentoneplatform.com",
   "jwks_uri": "https://oidc.diligentoneplatform.com/jwks",
   "pushed_authorization_request_endpoint": "https://oidc.diligentoneplatform.com/request",
-  "request_parameter_supported": false,
   "request_uri_parameter_supported": false,
   "response_modes_supported": [
     "form_post",
@@ -95,6 +94,7 @@
     "RS256",
     "PS256",
     "ES256",
+    "Ed25519",
     "EdDSA"
   ],
   "userinfo_endpoint": "https://oidc.diligentoneplatform.com/userinfo"

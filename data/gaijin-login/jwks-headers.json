@@ -1,5 +1,5 @@
 {
-  "Cache-Control": "no-cache",
+  "Cache-Control": "private, no-store",
   "Content-Type": "application/json",
   "Server": "cloudflare"
 }

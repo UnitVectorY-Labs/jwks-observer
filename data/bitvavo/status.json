@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://login.bitvavo.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://login.bitvavo.com/.well-known/openid-configuration\": read tcp 10.244.0.118:46832-\u003e104.18.39.7:443: read: connection reset by peer"
+    "status_code": 200
   }
 }
