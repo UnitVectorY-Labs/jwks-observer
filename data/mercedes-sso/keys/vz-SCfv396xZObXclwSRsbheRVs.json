@@ -1,0 +1,10 @@
+{
+  "alg": "ES256",
+  "crv": "P-256",
+  "first_observed": "2026-12-12T21:04:53Z",
+  "kid": "vz-SCfv396xZObXclwSRsbheRVs",
+  "kty": "EC",
+  "use": "sig",
+  "x": "ePECmpJ5ZvT8PFFluPl22RydvX8g35s2R6KIxH4m4wU",
+  "y": "CNZ1dEwALwrjZTSnzwxLGikhz2pDNNf1Gw2SCmTxDgM"
+}

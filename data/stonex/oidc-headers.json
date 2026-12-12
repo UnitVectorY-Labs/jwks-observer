@@ -1,6 +1,6 @@
 {
   "Cache-Control": "max-age=[placeholder], must-revalidate",
-  "Content-Security-Policy": "frame-ancestors 'self' https://account.cityindex.com.sg https://our.stonex.com https://positionmanager.stonex.com https://account-qat.cityindex.co.uk https://localhost:44314 https://account.cityindex.com https://localhost:55242 https://account.forex.com https://apply.stonex.com https://fo.stonex.com https://account.efxnow.com https://account.stonex.com https://id.stonex.com https://account.jszhanghu.com https://account-qat.forex.com https://account.cityindex.co.uk https://account.loginandtrade.com",
+  "Content-Security-Policy": "frame-ancestors 'self' https://account.cityindex.com.sg https://our.stonex.com https://positionmanager.stonex.com https://account-qat.cityindex.co.uk https://localhost:44314 https://account.cityindex.com https://localhost:55242 https://account.forex.com https://apply.stonex.com https://account.efxnow.com https://fo.stonex.com https://account.stonex.com https://id.stonex.com https://account.jszhanghu.com https://account-qat.forex.com https://account.cityindex.co.uk https://account.loginandtrade.com",
   "Content-Type": "application/json",
   "Server": "nginx",
   "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
