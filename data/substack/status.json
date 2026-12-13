@@ -5,6 +5,7 @@
   },
   "oauth_authorization_server": {
     "uri": "https://substack.com/.well-known/oauth-authorization-server",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://substack.com/.well-known/oauth-authorization-server\": read tcp 10.244.0.215:40750-\u003e104.18.37.200:443: read: connection reset by peer"
   }
 }

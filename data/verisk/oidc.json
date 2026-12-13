@@ -5,9 +5,9 @@
   "check_session_iframe": "https://identity.verisk.com/connect/checksession",
   "claims_supported": [
     "address",
+    "email",
+    "email_verified",
     "sub",
-    "phone_number",
-    "phone_number_verified",
     "name",
     "family_name",
     "given_name",
@@ -22,8 +22,8 @@
     "zoneinfo",
     "locale",
     "updated_at",
-    "email",
-    "email_verified"
+    "phone_number",
+    "phone_number_verified"
   ],
   "code_challenge_methods_supported": [
     "plain",
@@ -65,19 +65,19 @@
   "revocation_endpoint": "https://identity.verisk.com/connect/revocation",
   "scopes_supported": [
     "address",
-    "openid",
-    "phone",
-    "profile",
     "email",
-    "one.estimation.api",
+    "openid",
+    "profile",
+    "phone",
     "claims.stakeholders.api",
+    "xactimate.webservices.thirdpartypricingsettings.access",
+    "xactimate.webservices.distributeclaim.access",
     "one.policy-templates.api",
     "claims.videocollaboration.api",
+    "one.estimation.api",
+    "xactimate.webservices.thirdpartypricingsettings.readonly",
     "one.policies.api",
     "one.stakeholder-rights.api",
-    "xactimate.webservices.thirdpartypricingsettings.access",
-    "xactimate.webservices.thirdpartypricingsettings.readonly",
-    "xactimate.webservices.distributeclaim.access",
     "offline_access"
   ],
   "subject_types_supported": [

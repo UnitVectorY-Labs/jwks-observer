@@ -6,7 +6,7 @@
   },
   "oidc": {
     "uri": "https://trakt.tv/.well-known/openid-configuration",
-    "status_code": 403,
-    "error": "HTTP 403"
+    "status_code": 0,
+    "error": "Get \"https://trakt.tv/.well-known/openid-configuration\": net/http: TLS handshake timeout"
   }
 }

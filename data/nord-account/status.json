@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://auth.nordaccount.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.nordaccount.com/.well-known/openid-configuration\": read tcp 10.244.0.215:39494-\u003e172.64.145.31:443: read: connection reset by peer"
   }
 }
