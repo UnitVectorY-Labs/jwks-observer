@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://identity.spektrix.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://identity.spektrix.com/.well-known/openid-configuration\": read tcp 10.244.0.215:45728-\u003e172.64.150.7:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

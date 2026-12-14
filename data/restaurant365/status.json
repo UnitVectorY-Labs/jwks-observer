@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://identity.restaurant365.com/.well-known/openid-configuration",
-    "status_code": 500,
-    "error": "HTTP 500"
+    "status_code": 200
   }
 }

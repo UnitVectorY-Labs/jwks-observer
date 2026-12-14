@@ -340,6 +340,7 @@
     "legion.shifts",
     "lending.events",
     "lending.merchantdata",
+    "logging.otlp.write",
     "maps-apis",
     "maps-apis-auth",
     "maps.incidents",

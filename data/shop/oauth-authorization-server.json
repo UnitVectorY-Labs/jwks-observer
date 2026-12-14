@@ -78,6 +78,7 @@
     "pay:wallet:read",
     "pay:wallet:payment_request:approve",
     "personal_agent:orders",
+    "personal_agent:soph",
     "aap:represent",
     "email",
     "email:verified",

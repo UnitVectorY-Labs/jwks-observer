@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://vimeo.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://vimeo.com/.well-known/openid-configuration\": read tcp 10.244.0.215:41282-\u003e162.159.128.61:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

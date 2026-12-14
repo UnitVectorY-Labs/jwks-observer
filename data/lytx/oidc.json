@@ -73,6 +73,7 @@
     "openid",
     "acr",
     "microprofile-jwt",
+    "passwordless_no_client_id_override",
     "phone",
     "backwards_compatible_access_token",
     "geotab",
@@ -81,6 +82,7 @@
     "hbs",
     "multi_company_user_access_token",
     "userless_company",
+    "ismulticompany",
     "email",
     "web-origins",
     "sso",
@@ -90,7 +92,8 @@
     "profile",
     "basic",
     "userless_companyless",
-    "passwordless"
+    "passwordless",
+    "backwards_compatible_no_client_id_override"
   ],
   "subject_types_supported": [
     "public",
