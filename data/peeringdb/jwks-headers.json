@@ -1,6 +1,6 @@
 {
   "Cache-Control": "public, max-age=[placeholder], stale-while-revalidate=3600, stale-if-error=3600",
-  "Content-Security-Policy": "connect-src *.google-analytics.com 'self' maps.googleapis.com; style-src 'self' 'unsafe-inline' maps.gstatic.com fonts.googleapis.com; img-src 'self' data: maps.googleapis.com maps.gstatic.com peeringdb-media-prod.s3.amazonaws.com; default-src 'self'; worker-src 'self' blob:; script-src 'self' www.google.com www.googletagmanager.com www.gstatic.com 'unsafe-inline' maps.googleapis.com; frame-src 'self' www.google.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com",
+  "Content-Security-Policy": "font-src 'self' fonts.gstatic.com; default-src 'self'; script-src 'self' www.google.com www.googletagmanager.com www.gstatic.com 'unsafe-inline' maps.googleapis.com; img-src 'self' data: maps.googleapis.com maps.gstatic.com peeringdb-media-prod.s3.amazonaws.com; connect-src *.google-analytics.com 'self' maps.googleapis.com; style-src 'self' 'unsafe-inline' maps.gstatic.com fonts.googleapis.com; frame-src 'self' www.google.com 'unsafe-inline'; worker-src 'self' blob:",
   "Content-Type": "application/json",
   "Strict-Transport-Security": "max-age=47304000; includeSubDomains",
   "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"

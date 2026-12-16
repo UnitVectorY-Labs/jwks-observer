@@ -19,7 +19,10 @@
   ],
   "revocation_endpoint": "https://fivetran.com/oauth/revoke",
   "scopes_supported": [
-    "mcp"
+    "mcp",
+    "api:read",
+    "api:write",
+    "api:delete"
   ],
   "service_documentation": "https://docs.fivetran.com/",
   "token_endpoint": "https://fivetran.com/oauth/token",

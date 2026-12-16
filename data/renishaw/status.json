@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://identity.renishaw.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://identity.renishaw.com/.well-known/openid-configuration\": EOF"
+    "status_code": 200
   }
 }

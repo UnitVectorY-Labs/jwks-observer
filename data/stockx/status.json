@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://accounts.stockx.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://accounts.stockx.com/.well-known/openid-configuration\": read tcp 10.244.0.6:57340-\u003e104.16.109.9:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

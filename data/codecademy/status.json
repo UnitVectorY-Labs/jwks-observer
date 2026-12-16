@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://www.codecademy.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://www.codecademy.com/.well-known/openid-configuration\": read tcp 10.244.0.6:37148-\u003e104.17.183.120:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

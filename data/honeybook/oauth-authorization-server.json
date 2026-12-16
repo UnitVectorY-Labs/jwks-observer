@@ -44,7 +44,8 @@
     "client_credentials",
     "refresh_token",
     "urn:ietf:params:oauth:grant-type:jwt-bearer",
-    "urn:ietf:params:oauth:grant-type:device_code"
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "password"
   ],
   "id_token_signed_response_alg": [
     "RS256"
@@ -71,6 +72,7 @@
   "response_types_supported": [
     "code",
     "code id_token",
+    "code token",
     "id_token",
     "token id_token",
     "token",
