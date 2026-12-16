@@ -106,6 +106,8 @@
     "elements.t2.report.read.all",
     "saasbackup.jira.jobs.read.all",
     "saasbackup.confluence.jobs.read.all",
+    "elements.cbm365restoresession.read.all",
+    "elements.cbm365auditlog.read.all",
     "offline_access"
   ],
   "subject_types_supported": [

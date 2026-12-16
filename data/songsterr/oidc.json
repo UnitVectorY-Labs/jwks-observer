@@ -23,7 +23,11 @@
   "scopes_supported": [
     "openid",
     "profile",
-    "email"
+    "email",
+    "tabs:edit",
+    "tabs:publish",
+    "transcriptions:read",
+    "transcriptions:request"
   ],
   "subject_types_supported": [
     "public"

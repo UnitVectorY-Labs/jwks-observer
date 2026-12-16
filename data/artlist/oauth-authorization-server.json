@@ -34,7 +34,8 @@
   ],
   "device_authorization_endpoint": "https://auth.artlist.io/oauth/device/code",
   "dpop_signing_alg_values_supported": [
-    "ES256"
+    "ES256",
+    "ES384"
   ],
   "end_session_endpoint": "https://auth.artlist.io/oidc/logout",
   "global_token_revocation_endpoint": "https://auth.artlist.io/oauth/global-token-revocation/connection/{connectionName}",

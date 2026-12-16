@@ -84,6 +84,7 @@
   "issuer": "https://id.sedo.com",
   "jwks_uri": "https://id.sedo.com/.well-known/jwks",
   "pushed_authorization_request_endpoint": "https://id.sedo.com/oauth/par",
+  "registration_endpoint": "https://id.sedo.com/oidc/register",
   "request_object_signing_alg_values_supported": [
     "HS256",
     "RS256",

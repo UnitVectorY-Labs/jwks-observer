@@ -1,5 +1,6 @@
 {
   "authorization_endpoint": "https://auth.openai.com/api/accounts/authorize",
+  "authorization_response_iss_parameter_supported": true,
   "claims_supported": [
     "sub",
     "name",

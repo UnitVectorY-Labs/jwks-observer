@@ -60,7 +60,15 @@
   "revocation_endpoint_auth_methods_supported": [
     "client_secret_basic",
     "client_secret_post",
-    "none"
+    "none",
+    "private_key_jwt"
+  ],
+  "revocation_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS512",
+    "ES256",
+    "ES512",
+    "EdDSA"
   ],
   "scopes_supported": [
     "openid",
@@ -80,7 +88,15 @@
   "token_endpoint_auth_methods_supported": [
     "client_secret_basic",
     "client_secret_post",
-    "none"
+    "none",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS512",
+    "ES256",
+    "ES512",
+    "EdDSA"
   ],
   "userinfo_endpoint": "https://accounts.expediagroup.com/oidc/user-info"
 }

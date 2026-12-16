@@ -12,7 +12,7 @@
   ],
   "issuer": "https://auth.descript.com",
   "jwks_uri": "https://auth.descript.com/.well-known/jwks.json",
-  "request_id": "request-id-live-c3cfdd73-fdfd-4f3a-8744-5e3956f016f2",
+  "request_id": "request-id-live-884c07ba-c3d5-47cd-a6b0-4e0c816d8da5",
   "response_types_supported": [
     "code"
   ],
@@ -22,7 +22,9 @@
     "email",
     "phone",
     "offline_access",
-    "full_access"
+    "full_access",
+    "mcp:full_access",
+    "mcp:call_tool"
   ],
   "status_code": 200,
   "subject_types_supported": [

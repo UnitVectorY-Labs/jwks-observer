@@ -21,7 +21,11 @@
   "scopes_supported": [
     "openid",
     "profile",
-    "email"
+    "email",
+    "tabs:edit",
+    "tabs:publish",
+    "transcriptions:read",
+    "transcriptions:request"
   ],
   "token_endpoint": "https://www.songsterr.com/auth/oidc/token",
   "token_endpoint_auth_methods_supported": [

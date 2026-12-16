@@ -69,6 +69,7 @@
     "PS384",
     "PS512"
   ],
+  "end_session_endpoint": "https://login.davita.com/idp/init_logout.openid",
   "grant_types_supported": [
     "implicit",
     "authorization_code",
@@ -123,6 +124,12 @@
   "ping_revoked_sris_endpoint": "https://login.davita.com/pf-ws/rest/sessionMgmt/revokedSris",
   "ping_session_management_sris_endpoint": "https://login.davita.com/pf-ws/rest/sessionMgmt/sessions",
   "ping_session_management_users_endpoint": "https://login.davita.com/pf-ws/rest/sessionMgmt/users",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "create"
+  ],
   "pushed_authorization_request_endpoint": "https://login.davita.com/as/par.oauth2",
   "registration_endpoint": "https://login.davita.com/as/clients.oauth2",
   "request_object_encryption_alg_values_supported": [
@@ -206,7 +213,8 @@
     "client_secret_post",
     "client_secret_jwt",
     "private_key_jwt",
-    "tls_client_auth"
+    "tls_client_auth",
+    "none"
   ],
   "token_endpoint_auth_signing_alg_values_supported": [
     "RS256",

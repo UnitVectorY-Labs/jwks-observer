@@ -17,9 +17,9 @@
     "groups",
     "client_id",
     "iss",
-    "scope",
     "aud",
     "exp",
+    "scope",
     "iat"
   ],
   "code_challenge_methods_supported": [

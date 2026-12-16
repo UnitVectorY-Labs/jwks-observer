@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-16T00:58:22Z",
+  "kid": "IRIS_JWT_CERT",
+  "kty": "RSA",
+  "n": "2A0vxzxcVPMo6ewVblPS14QE1t5AePeRdKRFv_HxBlr_Cp3YG1dY5c_5b_BUfRD56nVQ-LF6KybYJDEdUI5FDMnYleSHVaEM0mpmtB_jZ-uh9-Qgdd1Zvmf5jXyRR7dTg2AwlmlXkwJKvkmonr_mAkZS32fTk9XjkLS5lVYC1b61UUFK2_fVgD3j--HbRu4sUYLCFh3S2fFSX4RHK3Uwb94-3QHnDP8fv4ff0-nhoM1JSU4Bv1oVjLk9_Ea6p_1CGGJwDughYQwZvjHg5kYOHME8fV0mhWRvTgEdKSNZGuU2Xlw2GirebYnWiI8UFMTCmANDJOL0UHTMY4c_fieXaw",
+  "use": "sig"
+}

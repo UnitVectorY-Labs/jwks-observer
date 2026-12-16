@@ -51,6 +51,7 @@
     "core-graphql/access",
     "core-graphql/read",
     "mcp/access",
+    "mcp/read",
     "due/read",
     "ave/artifacts-read",
     "litellm/infer",

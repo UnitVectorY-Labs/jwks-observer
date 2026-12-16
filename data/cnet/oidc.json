@@ -33,7 +33,8 @@
   ],
   "device_authorization_endpoint": "https://login.cnet.com/oauth/device/code",
   "dpop_signing_alg_values_supported": [
-    "ES256"
+    "ES256",
+    "ES384"
   ],
   "global_token_revocation_endpoint": "https://login.cnet.com/oauth/global-token-revocation/connection/{connectionName}",
   "global_token_revocation_endpoint_auth_methods_supported": [

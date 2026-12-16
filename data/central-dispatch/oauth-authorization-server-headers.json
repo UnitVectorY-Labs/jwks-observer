@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' *.centraldispatch.com *.optimizely.com https://vrtx.centraldispatch.com; style-src 'self' 'nonce-zAF9IySoTvig9GaDkgceO+sRH9F+WZu5bsDzoWCfwkQ=' *.centraldispatch.com https://fonts.googleapis.com; img-src 'self' data: *.centraldispatch.com cdn.interstate.coxautoinc.com https://vrtx.centraldispatch.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' cdn.interstate.coxautoinc.com *.optimizely.com https://vrtx.centraldispatch.com; frame-src 'self' https://vrtx.centraldispatch.com",
+  "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' *.centraldispatch.com *.optimizely.com https://vrtx.centraldispatch.com; style-src 'self' 'nonce-xjmAaq0CSFt34XcY3V+grxSgPadK2kS5hS8JIUAE9Tk=' *.centraldispatch.com https://fonts.googleapis.com; img-src 'self' data: *.centraldispatch.com cdn.interstate.coxautoinc.com https://vrtx.centraldispatch.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' cdn.interstate.coxautoinc.com *.optimizely.com https://vrtx.centraldispatch.com; frame-src 'self' https://vrtx.centraldispatch.com",
   "Content-Type": "application/json; charset=UTF-8",
   "Server": "Kestrel",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",

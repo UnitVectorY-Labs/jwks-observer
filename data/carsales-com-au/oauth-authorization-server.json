@@ -130,7 +130,8 @@
   "revocation_endpoint": "https://id.carsales.com.au/connect/revocation",
   "revocation_endpoint_auth_methods_supported": [
     "client_secret_basic",
-    "client_secret_post"
+    "client_secret_post",
+    "none"
   ],
   "scopes_supported": [
     "openid",
@@ -144,7 +145,8 @@
   "token_endpoint": "https://id.carsales.com.au/connect/token",
   "token_endpoint_auth_methods_supported": [
     "client_secret_basic",
-    "client_secret_post"
+    "client_secret_post",
+    "none"
   ],
   "userinfo_endpoint": "https://id.carsales.com.au/connect/userinfo",
   "userinfo_signing_alg_values_supported": [
