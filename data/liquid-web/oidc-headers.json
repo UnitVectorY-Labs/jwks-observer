@@ -1,6 +1,6 @@
 {
   "Cache-Control": "no-cache, no-store, must-revalidate",
-  "Content-Security-Policy": "img-src 'self' data:;frame-src https://my.liquidweb.com https://challenges.cloudflare.com;default-src 'self';script-src 'self' 'nonce-eEHVRutwc4XwIt2udPF+MQ' https://challenges.cloudflare.com;object-src 'none';font-src 'self' data:;style-src 'self' 'nonce-eEHVRutwc4XwIt2udPF+MQ';block-all-mixed-content ;frame-ancestors 'self' ;report-uri /security/csp;",
+  "Content-Security-Policy": "report-uri /security/csp;block-all-mixed-content ;script-src 'self' 'nonce-cgnvquSaoIWHoD/Kq7UOyg' https://challenges.cloudflare.com;frame-src https://my.liquidweb.com https://challenges.cloudflare.com;frame-ancestors 'self' ;font-src 'self' data:;object-src 'none';img-src 'self' data:;default-src 'self';style-src 'self' 'nonce-cgnvquSaoIWHoD/Kq7UOyg';",
   "Content-Type": "application/json; charset=utf-8",
   "Server": "nginx/1.16.1",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"

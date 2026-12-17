@@ -68,6 +68,7 @@
     "plans:read",
     "plans:write",
     "profile",
+    "promo:write",
     "session:act",
     "session:delegate",
     "settings:read",

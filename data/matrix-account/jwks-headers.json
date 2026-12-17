@@ -1,4 +1,5 @@
 {
+  "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-ancestors 'none'; base-uri 'none'",
   "Content-Type": "application/json",
   "Server": "cloudflare"
 }

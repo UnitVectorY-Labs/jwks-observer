@@ -60,7 +60,9 @@
     "h1-code/report-validation-read",
     "h1-code/report-validation-write",
     "h1-code/remediation-read",
-    "h1-code/remediation-write"
+    "h1-code/remediation-write",
+    "hacker-api/reports-read",
+    "hacker-api/programs-read"
   ],
   "subject_types_supported": [
     "public"

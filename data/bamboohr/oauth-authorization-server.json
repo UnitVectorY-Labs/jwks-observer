@@ -14,6 +14,7 @@
   "response_types_supported": [
     "code"
   ],
+  "revocation_endpoint": "https://auth.bamboohr.com/token.php?request=revoke",
   "scopes_supported": [
     "access_level",
     "access_level.write",
@@ -185,6 +186,7 @@
     "recognitions:manage.write",
     "recognitions:posts",
     "recognitions:posts.write",
+    "recognitions:rewards",
     "recognitions:suggestions",
     "recognitions:suggestions.write",
     "report",

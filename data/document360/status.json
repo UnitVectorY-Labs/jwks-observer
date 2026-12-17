@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://identity.document360.io/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://identity.document360.io/.well-known/openid-configuration\": read tcp 10.244.0.16:47464-\u003e104.18.6.159:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "connect-src *.google-analytics.com 'self' maps.googleapis.com; frame-src 'self' www.google.com 'unsafe-inline'; script-src 'self' www.google.com www.googletagmanager.com www.gstatic.com 'unsafe-inline' maps.googleapis.com; default-src 'self'; img-src 'self' data: maps.googleapis.com maps.gstatic.com peeringdb-media-prod.s3.amazonaws.com; worker-src 'self' blob:; font-src 'self' fonts.gstatic.com; style-src 'self' 'unsafe-inline' maps.gstatic.com fonts.googleapis.com",
+  "Content-Security-Policy": "font-src 'self' fonts.gstatic.com; script-src 'self' www.google.com www.googletagmanager.com www.gstatic.com 'unsafe-inline' maps.googleapis.com; frame-src 'self' www.google.com 'unsafe-inline'; img-src 'self' data: maps.googleapis.com maps.gstatic.com peeringdb-media-prod.s3.amazonaws.com; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' maps.gstatic.com fonts.googleapis.com; connect-src *.google-analytics.com 'self' maps.googleapis.com; default-src 'self'",
   "Content-Type": "application/json",
   "Strict-Transport-Security": "max-age=47304000; includeSubDomains",
   "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"

@@ -1,6 +1,6 @@
 {
   "Cache-Control": "max-age=[placeholder], must-revalidate",
-  "Content-Security-Policy": "frame-ancestors 'self' https://preview-beta.kohler.ca https://preview-beta.kohler.com https://prod-preview.klafsusa.com https://prod-preview.kohler.com https://prod-preview.kohler.ca https://preview.klafsusa.com https://author.kohler.com https://preview-annsacks.kohler.com",
+  "Content-Security-Policy": "frame-ancestors 'self' https://preview-beta.kohler.ca https://preview-beta.kohler.com https://prod-preview.klafsusa.com https://prod-preview.kohler.com https://prod-preview.kohler.ca https://preview-annsacks.kohler.com https://preview.klafsusa.com https://author.kohler.com",
   "Content-Type": "application/json",
   "Server": "nginx",
   "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
