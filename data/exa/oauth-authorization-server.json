@@ -21,10 +21,13 @@
   ],
   "revocation_endpoint": "https://auth.exa.ai/api/oauth/revoke",
   "scopes_supported": [
-    "mcp:tools"
+    "mcp:tools",
+    "mcp:monitors:read",
+    "mcp:monitors:write"
   ],
   "token_endpoint": "https://auth.exa.ai/api/oauth/token",
   "token_endpoint_auth_methods_supported": [
     "none"
-  ]
+  ],
+  "userinfo_endpoint": "https://auth.exa.ai/api/oauth/userinfo"
 }

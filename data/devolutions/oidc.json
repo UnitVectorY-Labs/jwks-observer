@@ -5,6 +5,17 @@
     "2",
     "3"
   ],
+  "amr_values_supported": [
+    "pwd",
+    "passkey",
+    "fed",
+    "app",
+    "email",
+    "sms",
+    "push",
+    "key",
+    "recovery"
+  ],
   "authorization_endpoint": "https://login.devolutions.com/auth/oauth",
   "backchannel_logout_session_supported": true,
   "backchannel_logout_supported": true,
@@ -18,6 +29,7 @@
     "iss",
     "auth_time",
     "acr",
+    "amr",
     "name",
     "given_name",
     "nickname",

@@ -49,6 +49,7 @@
     "profile",
     "roles",
     "suite:client_api",
+    "suite:mcp",
     "auth:otp_challenge",
     "auth:manage_users",
     "auth:manage_clients",

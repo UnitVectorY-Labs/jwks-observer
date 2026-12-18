@@ -25,7 +25,10 @@
         "PS512",
         "RS512",
         "ES512",
-        "EdDSA"
+        "EdDSA",
+        "ML-DSA-44",
+        "ML-DSA-65",
+        "ML-DSA-87"
       ],
       "format": "jwt_vc_json",
       "types": [
@@ -58,7 +61,17 @@
   "request_object_signing_alg_values_supported": [
     "none",
     "RS256",
-    "ES256"
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
   ],
   "request_parameter_supported": true,
   "request_uri_parameter_supported": true,
@@ -93,7 +106,10 @@
     "PS512",
     "ES256",
     "ES384",
-    "ES512"
+    "ES512",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
   ],
   "scopes_supported": [
     "offline_access",
@@ -119,7 +135,10 @@
     "PS512",
     "ES256",
     "ES384",
-    "ES512"
+    "ES512",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
   ],
   "userinfo_endpoint": "https://auth.deriv.com/userinfo",
   "userinfo_signed_response_alg": [

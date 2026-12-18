@@ -1,6 +1,6 @@
 {
   "Cache-Control": "max-age=[placeholder], must-revalidate",
-  "Content-Type": "application/json",
+  "Content-Type": "application/jwk-set+json",
   "Server": "nginx",
   "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
   "X-Okta-Request-Id": "[present]"

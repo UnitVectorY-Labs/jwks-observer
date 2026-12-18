@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://sso.3m.com/jwks",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   },
   "oidc": {
     "uri": "https://sso.3m.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   }
 }

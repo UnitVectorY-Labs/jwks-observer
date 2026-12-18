@@ -34,6 +34,7 @@
   "op_policy_uri": "https://www.shopify.com/legal/privacy",
   "op_tos_uri": "https://www.shopify.com/legal/terms",
   "protected_resources": [
+    "https://account.muc-off.com",
     "https://muc-off.com",
     "https://mucoff-uk.account.myshopify.com",
     "https://mucoff-uk.myshopify.com",

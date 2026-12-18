@@ -747,6 +747,7 @@
     "vehicle-svcs.wholesale.audit-image-service.inventory.internal.read",
     "wholesale-mktplace.inventory.vehicle-announcements.write",
     "wholesale-mktplace.inventory.designated-description.decode",
+    "wholesale-marketplace.services.ins-cache.read",
     "wholesale-marketplace.enablement.search.admin",
     "wholesale-accnt.events.notificationcenter.write",
     "wholesale-mktplace.portfolio.actuos.vehicle.read",
