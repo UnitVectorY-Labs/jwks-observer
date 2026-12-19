@@ -1,18 +1,18 @@
 {
   "authorization_endpoint": "https://physionet.org/oauth/authorize/",
   "claims_supported": [
-    "public_user_uuid",
-    "website",
-    "sub",
-    "preferred_username",
     "email",
-    "is_credentialed",
-    "family_name",
+    "website",
     "orcid",
-    "given_name",
+    "preferred_username",
+    "sub",
+    "family_name",
+    "email_verified",
     "affiliation",
-    "name",
-    "email_verified"
+    "given_name",
+    "is_credentialed",
+    "public_user_uuid",
+    "name"
   ],
   "client_id_metadata_document_supported": false,
   "code_challenge_methods_supported": [

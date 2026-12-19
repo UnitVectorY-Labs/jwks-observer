@@ -15,10 +15,10 @@
     "verified_emails",
     "source_iss",
     "groups",
-    "client_id",
-    "iss",
     "aud",
+    "iss",
     "exp",
+    "client_id",
     "scope",
     "iat"
   ],

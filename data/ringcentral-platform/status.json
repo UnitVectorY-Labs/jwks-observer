@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://platform.ringcentral.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://platform.ringcentral.com/.well-known/openid-configuration\": read tcp 10.244.0.83:32884-\u003e66.81.247.238:443: read: connection reset by peer"
+    "status_code": 200
   }
 }
