@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache",
+  "Content-Security-Policy": "default-src 'self' *.theoptimalcloud.com; script-src 'self' https://site-assets.fontawesome.com/ https://code.jquery.com/ https://cdn.jsdelivr.net/ *.theoptimalcloud.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ 'unsafe-inline' 'unsafe-eval'; style-src 'self' https://site-assets.fontawesome.com/ https://code.jquery.com/ https://cdn.jsdelivr.net/ *.theoptimalcloud.com 'unsafe-inline'; img-src 'self' https://www.typingdna.com/ *.theoptimalcloud.com 'unsafe-inline' 'unsafe-eval' data:; font-src 'self' https://site-assets.fontawesome.com/ data: *.theoptimalcloud.com; connect-src 'self' *.theoptimalcloud.com; child-src https:;  frame-ancestors self; object-src 'none'; base-uri 'self';",
+  "Content-Type": "application/json; charset=utf-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

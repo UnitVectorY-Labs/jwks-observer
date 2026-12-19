@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://airtable.com/oauth2/v1/jwks",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://airtable.com/.well-known/oauth-authorization-server/oauth2/v1",
+    "status_code": 200
+  }
+}

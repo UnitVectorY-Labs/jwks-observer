@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://physionet.org/oauth/jwks/",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://physionet.org/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

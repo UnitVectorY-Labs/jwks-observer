@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "private, no-cache, no-store, must-revalidate",
+  "Content-Security-Policy": "default-src 'self' https:; frame-ancestors 'self' https:; frame-src 'self' data: blob: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; connect-src 'self' https: login.mtb.com; style-src 'self' 'unsafe-inline' https: login.mtb.com; img-src https: data:; font-src 'self' data: https:",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "volt-adc",
+  "Strict-Transport-Security": "max-age=31536000"
+}

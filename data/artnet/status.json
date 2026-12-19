@@ -1,0 +1,12 @@
+{
+  "jwks": {
+    "uri": "https://login.artnet.com/.well-known/openid-configuration/jwks",
+    "status_code": 403,
+    "error": "HTTP 403"
+  },
+  "oidc": {
+    "uri": "https://login.artnet.com/.well-known/openid-configuration",
+    "status_code": 403,
+    "error": "HTTP 403"
+  }
+}

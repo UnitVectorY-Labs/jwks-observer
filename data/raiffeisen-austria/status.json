@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://identity.raiffeisen.at/pf/JWKS",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://identity.raiffeisen.at/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

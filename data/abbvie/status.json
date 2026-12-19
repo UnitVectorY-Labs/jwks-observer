@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://id.abbvie.com/id/keys",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   },
   "oidc": {
     "uri": "https://id.abbvie.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   }
 }

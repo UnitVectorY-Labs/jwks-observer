@@ -12,8 +12,13 @@
     "email",
     "email_verified"
   ],
+  "client_id_metadata_document_supported": true,
   "code_challenge_methods_supported": [
     "S256"
+  ],
+  "dpop_signing_alg_values_supported": [
+    "ES256",
+    "RS256"
   ],
   "end_session_endpoint": "https://shopify.com/authentication/50790170795/logout",
   "grant_types_supported": [
@@ -28,6 +33,15 @@
   "jwks_uri": "https://shopify.com/authentication/50790170795/.well-known/jwks.json",
   "op_policy_uri": "https://www.shopify.com/legal/privacy",
   "op_tos_uri": "https://www.shopify.com/legal/terms",
+  "protected_resources": [
+    "https://account.arhaus.com",
+    "https://arhaus-hydrox-9b6d3149043afdd93a11.o2.myshopify.dev",
+    "https://arhaus.com",
+    "https://arhausllc.account.myshopify.com",
+    "https://arhausllc.myshopify.com",
+    "https://develop-c1498f54beed554bd89d.o2.myshopify.dev",
+    "https://www.arhaus.com"
+  ],
   "response_types_supported": [
     "code"
   ],
@@ -46,7 +60,20 @@
   "token_endpoint": "https://shopify.com/authentication/50790170795/oauth/token",
   "token_endpoint_auth_methods_supported": [
     "client_secret_basic",
-    "client_secret_post"
+    "client_secret_post",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "EdDSA"
   ],
   "ui_locales_supported": [
     "bg",

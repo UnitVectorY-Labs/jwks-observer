@@ -1,0 +1,24 @@
+{
+  "authorization_endpoint": "https://auth.magento.cloud/oauth2/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "end_session_endpoint": "https://auth.magento.cloud/auth/logout",
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "issuer": "https://auth.magento.cloud",
+  "jwks_uri": "https://auth.magento.cloud/.well-known/jwks.json",
+  "resource_indicators_supported": true,
+  "response_types_supported": [
+    "code"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://auth.magento.cloud/oauth2/token"
+}

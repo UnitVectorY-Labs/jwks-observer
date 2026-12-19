@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "max-age=[placeholder], public, s-maxage=10800, stale-if-error=60, stale-while-revalidate=60",
+  "Content-Type": "application/json",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=300; includeSubDomains"
+}

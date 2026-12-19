@@ -1,0 +1,6 @@
+{
+  "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; form-action *; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; media-src 'self'; worker-src 'self'; manifest-src 'self'",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Server": "Kestrel",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

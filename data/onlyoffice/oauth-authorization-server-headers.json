@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-cache, no-store, max-age=[placeholder], must-revalidate",
+  "Content-Type": "application/json",
+  "Server": "openresty/1.31.1.1",
+  "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

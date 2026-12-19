@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "public, max-age=[placeholder], stale-while-revalidate=3600, stale-if-error=3600",
+  "Content-Type": "application/json",
+  "Server": "nginx/1.22.1",
+  "Strict-Transport-Security": "max-age=2592000; includeSubDomains; preload"
+}

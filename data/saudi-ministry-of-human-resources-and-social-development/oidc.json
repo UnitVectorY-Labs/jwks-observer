@@ -1,0 +1,77 @@
+{
+  "authorization_endpoint": "https://sso.hrsd.gov.sa/connect/authorize",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "check_session_iframe": "https://sso.hrsd.gov.sa/connect/checksession",
+  "claims_supported": [
+    "BasicInfo",
+    "AddressInfo",
+    "ContacntInfo",
+    "IncomeInfo",
+    "OccupationInfo",
+    "EducationInfo",
+    "PrevExperiencesInfo",
+    "TrainingsInfo",
+    "HealthConditionInfo",
+    "sub"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://sso.hrsd.gov.sa/connect/deviceauthorization",
+  "end_session_endpoint": "https://sso.hrsd.gov.sa/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "urn:ietf:params:oauth:grant-type:device_code"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://sso.hrsd.gov.sa/connect/introspect",
+  "issuer": "https://sso.hrsd.gov.sa",
+  "jwks_uri": "https://sso.hrsd.gov.sa/.well-known/openid-configuration/jwks",
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://sso.hrsd.gov.sa/connect/revocation",
+  "scopes_supported": [
+    "basic",
+    "address",
+    "contact",
+    "income",
+    "occupation",
+    "education",
+    "prevExperiences",
+    "Trainings",
+    "HealthCondition",
+    "openid",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://sso.hrsd.gov.sa/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://sso.hrsd.gov.sa/connect/userinfo"
+}

@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "public, max-age=[placeholder]",
+  "Content-Security-Policy": "style-src 'unsafe-inline' https:; block-all-mixed-content; object-src 'none'; base-uri 'none'; report-uri https://airtable.com/.csp/report; script-src 'nonce-[placeholder]' 'unsafe-inline' 'strict-dynamic' 'report-sample' https:; worker-src 'self' blob:",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "Tengine",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

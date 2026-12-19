@@ -12,8 +12,13 @@
     "email",
     "email_verified"
   ],
+  "client_id_metadata_document_supported": true,
   "code_challenge_methods_supported": [
     "S256"
+  ],
+  "dpop_signing_alg_values_supported": [
+    "ES256",
+    "RS256"
   ],
   "end_session_endpoint": "https://shopify.com/authentication/78618525910/logout",
   "grant_types_supported": [
@@ -28,6 +33,15 @@
   "jwks_uri": "https://shopify.com/authentication/78618525910/.well-known/jwks.json",
   "op_policy_uri": "https://www.shopify.com/legal/privacy",
   "op_tos_uri": "https://www.shopify.com/legal/terms",
+  "protected_resources": [
+    "https://accounts.hyperice.com",
+    "https://api-production-20aee4f27b8df8ee79ba.o2.myshopify.dev",
+    "https://backend-f57d90258dff637c38b3.o2.myshopify.dev",
+    "https://hyperice.com",
+    "https://hypericeprod.account.myshopify.com",
+    "https://hypericeprod.myshopify.com",
+    "https://www.hyperice.com"
+  ],
   "response_types_supported": [
     "code"
   ],
@@ -46,7 +60,20 @@
   "token_endpoint": "https://shopify.com/authentication/78618525910/oauth/token",
   "token_endpoint_auth_methods_supported": [
     "client_secret_basic",
-    "client_secret_post"
+    "client_secret_post",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "EdDSA"
   ],
   "ui_locales_supported": [
     "bg",

@@ -1,0 +1,34 @@
+{
+  "authorization_endpoint": "https://slite.com/api/mcp/oauth/auth",
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "issuer": "https://slite.com",
+  "jwks_uri": "https://slite.com/api/mcp/oauth/jwks",
+  "registration_endpoint": "https://slite.com/api/mcp/oauth/register",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "openid",
+    "email",
+    "mcp:read",
+    "mcp:write",
+    "offline_access"
+  ],
+  "token_endpoint": "https://slite.com/api/mcp/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "none",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256"
+  ]
+}

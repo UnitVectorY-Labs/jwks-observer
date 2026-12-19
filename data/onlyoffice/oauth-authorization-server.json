@@ -1,0 +1,50 @@
+{
+  "authorization_endpoint": "https://accounts.onlyoffice.com/oauth2/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "dpop_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token",
+    "personal_access_token"
+  ],
+  "introspection_endpoint": "https://accounts.onlyoffice.com/oauth2/introspect",
+  "introspection_endpoint_auth_methods_supported": [
+    "client_secret_post"
+  ],
+  "issuer": "https://accounts.onlyoffice.com",
+  "jwks_uri": "https://accounts.onlyoffice.com/oauth2/jwks",
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://accounts.onlyoffice.com/oauth2/revoke",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_post"
+  ],
+  "scopes_supported": [
+    "accounts:read",
+    "accounts:write",
+    "rooms:read",
+    "rooms:write",
+    "accounts.self:read",
+    "accounts.self:write",
+    "files:read",
+    "files:write"
+  ],
+  "tls_client_certificate_bound_access_tokens": true,
+  "token_endpoint": "https://accounts.onlyoffice.com/oauth2/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_post"
+  ]
+}

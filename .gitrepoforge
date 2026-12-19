@@ -7,11 +7,12 @@ config:
   language: go
   release: release-go
   justfile: true
-  codecov:
-    enabled: false
   clip4llm:
     exclude:
       - data
+  indexer:
+    exclude:
+      - data/**
   repver:
     goversion:
       paths:

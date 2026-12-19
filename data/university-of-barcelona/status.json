@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.ub.edu/OIDC/.well-known/jwks.json",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.ub.edu/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

@@ -1,11 +1,12 @@
 {
   "jwks": {
     "uri": "https://auth.freshbooks.com/service/auth/oauth/discovery/keys",
-    "status_code": 200
+    "status_code": 404,
+    "error": "HTTP 404"
   },
   "oidc": {
     "uri": "https://my.freshbooks.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://my.freshbooks.com/.well-known/openid-configuration\": net/http: TLS handshake timeout"
+    "status_code": 404,
+    "error": "HTTP 404"
   }
 }

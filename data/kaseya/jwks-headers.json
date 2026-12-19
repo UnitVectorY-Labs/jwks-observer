@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate, private",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

@@ -1,0 +1,45 @@
+{
+  "authorization_endpoint": "https://auth.lumalabs.ai/oauth2/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://auth.lumalabs.ai/oauth2/device_authorization",
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:ietf:params:oauth:grant-type:token-exchange"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://auth.lumalabs.ai/oauth2/introspection",
+  "issuer": "https://auth.lumalabs.ai",
+  "jwks_uri": "https://auth.lumalabs.ai/oauth2/jwks",
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://auth.lumalabs.ai/oauth2/revoke",
+  "revocation_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_post",
+    "client_secret_basic"
+  ],
+  "scopes_supported": [
+    "email",
+    "offline_access",
+    "openid",
+    "profile"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://auth.lumalabs.ai/oauth2/token",
+  "token_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_post",
+    "client_secret_basic"
+  ],
+  "userinfo_endpoint": "https://auth.lumalabs.ai/oauth2/userinfo"
+}

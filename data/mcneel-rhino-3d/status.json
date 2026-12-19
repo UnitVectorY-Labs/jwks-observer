@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://accounts.rhino3d.com/oauth2/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://accounts.rhino3d.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "authorization_endpoint": "https://identity.nps.gov/connect/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "backchannel_authentication_endpoint": "https://identity.nps.gov/connect/ciba",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "backchannel_token_delivery_modes_supported": [
+    "poll"
+  ],
+  "backchannel_user_code_parameter_supported": true,
+  "check_session_iframe": "https://identity.nps.gov/connect/checksession",
+  "claims_supported": [
+    "objectguid",
+    "family_name",
+    "given_name",
+    "middle_name",
+    "nickname",
+    "preferred_username",
+    "profile",
+    "picture",
+    "website",
+    "gender",
+    "birthdate",
+    "zoneinfo",
+    "locale",
+    "name",
+    "updated_at",
+    "sub",
+    "email",
+    "role",
+    "address",
+    "username"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://identity.nps.gov/connect/deviceauthorization",
+  "end_session_endpoint": "https://identity.nps.gov/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "password",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:openid:params:grant-type:ciba"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://identity.nps.gov/connect/introspect",
+  "issuer": "https://identity.nps.gov",
+  "jwks_uri": "https://identity.nps.gov/.well-known/openid-configuration/jwks",
+  "mtls_endpoint_aliases": {
+    "device_authorization_endpoint": "https://identity.nps.gov/connect/mtls/deviceauthorization",
+    "introspection_endpoint": "https://identity.nps.gov/connect/mtls/introspect",
+    "revocation_endpoint": "https://identity.nps.gov/connect/mtls/revocation",
+    "token_endpoint": "https://identity.nps.gov/connect/mtls/token"
+  },
+  "request_object_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "HS256",
+    "HS384",
+    "HS512"
+  ],
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://identity.nps.gov/connect/revocation",
+  "scopes_supported": [
+    "profile",
+    "openid",
+    "email",
+    "roles",
+    "address",
+    "username",
+    "objectguid",
+    "ophis_api.full_access",
+    "commons_api.read_only",
+    "commons_api.full_access",
+    "rapids_api.read_only",
+    "rapids_api.full_access",
+    "nps_identity_admin_api_partners",
+    "partners_api.full_access",
+    "partners_api.read_only",
+    "ophis_api.read_only",
+    "nps_identity_admin_api_rapids",
+    "livemaps_api.full_access",
+    "live_park",
+    "etic.full_access",
+    "coldfusion_api.full_access",
+    "coldfusion_api.read_only",
+    "app_inventory_api.full_access",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "tls_client_certificate_bound_access_tokens": true,
+  "token_endpoint": "https://identity.nps.gov/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth",
+    "self_signed_tls_client_auth"
+  ],
+  "userinfo_endpoint": "https://identity.nps.gov/connect/userinfo"
+}

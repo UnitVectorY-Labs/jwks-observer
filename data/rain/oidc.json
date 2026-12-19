@@ -1,0 +1,41 @@
+{
+  "authorization_endpoint": "https://oidc.rain.co.za/authorize",
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "end_session_endpoint": "https://oidc.rain.co.za/logout",
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://oidc.rain.co.za/introspect",
+  "issuer": "https://oidc.rain.co.za",
+  "jwks_uri": "https://oidc.rain.co.za/jwks",
+  "pushed_authorization_request_endpoint": "https://oidc.rain.co.za/par",
+  "request_parameter_supported": false,
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://oidc.rain.co.za/revoke",
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://oidc.rain.co.za/token",
+  "token_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://oidc.rain.co.za/userinfo"
+}

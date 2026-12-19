@@ -1,0 +1,10 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-14T22:10:37Z",
+  "kid": "c937d60c-dd66-4c8f-a409-1084bb0f5af9",
+  "kty": "RSA",
+  "last_observed": "2026-12-16T00:58:24Z",
+  "n": "7NbdsQvQfKXSeRDLYize_Ha8q8GTg8H2mn7233Mqjv9KWt9IsJC66eCQxtE_O1GeL_AIXJeCiQwnllhqa_r9LGCjxwqlJYUiTUDChrm-nCIWGqgPMOKpRet-Yjakdd0hkPnI_A7Ih14aOEyJZWTMTzDU-F8w8ckp3R0VGTFaNFsj5Kh6xP6Fzwzdw8XDHtn0-qxIc3Od_xuFtSA_8vK50NDXbJ7i-BcW2YCbhqCqHWuatIapDiFVVBhBv3jfeqGdjS_bTqAhslZ50Yi5XN2iUsVuv3MxwbrLG8KEzoJ-cNGdezQ6o9Fe9WXw1iBTtDd4XtNosf-8uZl9xyL7t2oLoXTMaz1Xku1QH2BdNmoAy4caQENszFqqvlRRnJg3FSLayePgksRS6pyKHdUYVd6MiajWA_3ZVZX5VXrwuhqZ3PIvoJDbp4enWF7qH56YUjPCxxHEf4VPYufeHRwuBGJC5EyYxn-Et0bbeAL8PTJHPZ_q0h-U1fVCz-wToObdA_8P5qCvzdiOwzfBnK7XFk3HhuD6AY5F2GWXaUGNXMuoya_Mu41lsVY4QG8cNehQ0A_6WQ68bCNODrZTrTAqzHglG0ZlcAM_AOzVEZ3zUDt5P_rx17xWOJnb2F91Xle9lZRpRFShAZ2oacnybPdkk3P4nbNqQimZMG-go2FNntaJA_8",
+  "use": "sig"
+}

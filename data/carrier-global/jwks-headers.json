@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' carrier.okta.com sso.carrier.com *.oktacdn.com; connect-src 'self' carrier.okta.com carrier-admin.okta.com sso.carrier.com *.oktacdn.com *.mixpanel.com *.mapbox.com carrier.kerberos.okta.com carrier.mtls.okta.com https://oinmanager.okta.com data: login.lynxfactor.carrier.com sso.hvac.abound.carrier.io *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' carrier.okta.com sso.carrier.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' carrier.okta.com sso.carrier.com *.oktacdn.com; frame-src 'self' carrier.okta.com carrier-admin.okta.com sso.carrier.com login.okta.com *.vidyard.com; img-src 'self' carrier.okta.com sso.carrier.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' carrier.okta.com sso.carrier.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

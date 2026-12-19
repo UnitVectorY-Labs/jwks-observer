@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.lmu.de/idp/profile/oidc/keyset",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.lmu.de/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

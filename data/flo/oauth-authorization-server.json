@@ -1,0 +1,44 @@
+{
+  "authorization_endpoint": "https://accounts.music-flo.com/oauth2/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "issuer": "https://accounts.music-flo.com",
+  "jwks_uri": "https://accounts.music-flo.com/oauth2/jwks",
+  "registration_endpoint": "https://accounts.music-flo.com/connect/register",
+  "response_modes_supported": [
+    "query"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://accounts.music-flo.com/oauth2/revoke",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "read",
+    "write",
+    "personal.history.read",
+    "personal.like.read",
+    "personal.like.write",
+    "personal.playlist.write",
+    "chart.read",
+    "search.read",
+    "connection.write"
+  ],
+  "tls_client_certificate_bound_access_tokens": true,
+  "token_endpoint": "https://accounts.music-flo.com/oauth2/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ]
+}

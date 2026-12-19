@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://account.pdf24.org/oauth/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://account.pdf24.org/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

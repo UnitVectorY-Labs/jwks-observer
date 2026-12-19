@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache, no-store, max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self'; font-src 'self'; img-src 'self' https://www.captcha.eu blob:; object-src 'none'; script-src 'self'; frame-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; connect-src 'self' https://www.captcha.eu;",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload"
+}

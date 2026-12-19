@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "private, max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'none'",
+  "Content-Type": "application/json; charset=utf-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Via": "1.1 Caddy"
+}

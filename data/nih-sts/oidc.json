@@ -155,11 +155,7 @@
   "token_endpoint": "https://sts.nih.gov/auth/oauth/v2/token",
   "token_endpoint_auth_methods_supported": [
     "client_secret_basic",
-    "client_secret_post",
-    "client_secret_jwt",
-    "private_key_jwt",
-    "tls_client_auth",
-    "self_signed_tls_client_auth"
+    "tls_client_auth"
   ],
   "token_endpoint_auth_signing_alg_values_supported": [
     "RS256",

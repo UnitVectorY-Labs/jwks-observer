@@ -1,0 +1,7 @@
+{
+  "Content-Security-Policy": "frame-ancestors 'self';report-uri /api/csp_report",
+  "Content-Type": "application/json",
+  "Server": "Google Frontend",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Via": "1.1 google"
+}

@@ -25,7 +25,10 @@
         "PS512",
         "RS512",
         "ES512",
-        "EdDSA"
+        "EdDSA",
+        "ML-DSA-44",
+        "ML-DSA-65",
+        "ML-DSA-87"
       ],
       "format": "jwt_vc_json",
       "types": [
@@ -44,7 +47,8 @@
     "client_credentials",
     "refresh_token",
     "urn:ietf:params:oauth:grant-type:jwt-bearer",
-    "urn:ietf:params:oauth:grant-type:device_code"
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "password"
   ],
   "id_token_signed_response_alg": [
     "RS256"
@@ -57,7 +61,17 @@
   "request_object_signing_alg_values_supported": [
     "none",
     "RS256",
-    "ES256"
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
   ],
   "request_parameter_supported": true,
   "request_uri_parameter_supported": true,
@@ -70,12 +84,33 @@
   "response_types_supported": [
     "code",
     "code id_token",
+    "code token",
     "id_token",
     "token id_token",
     "token",
     "token id_token code"
   ],
   "revocation_endpoint": "https://id.businessoffashion.com/oauth2/revoke",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_post",
+    "client_secret_basic",
+    "private_key_jwt",
+    "none"
+  ],
+  "revocation_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
+  ],
   "scopes_supported": [
     "offline_access",
     "offline",
@@ -90,6 +125,20 @@
     "client_secret_basic",
     "private_key_jwt",
     "none"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
   ],
   "userinfo_endpoint": "https://id.businessoffashion.com/userinfo",
   "userinfo_signed_response_alg": [

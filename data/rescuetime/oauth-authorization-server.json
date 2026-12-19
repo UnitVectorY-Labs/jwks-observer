@@ -1,0 +1,33 @@
+{
+  "authorization_endpoint": "https://www.rescuetime.com/oauth/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "issuer": "https://www.rescuetime.com",
+  "jwks_uri": "https://www.rescuetime.com/oauth/discovery/keys",
+  "registration_endpoint": "https://www.rescuetime.com/oauth/register",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "time_data",
+    "category_data",
+    "productivity_data",
+    "focustime_data",
+    "categorize_data",
+    "recategorize_data",
+    "openid",
+    "email"
+  ],
+  "token_endpoint": "https://www.rescuetime.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post",
+    "none"
+  ],
+  "userinfo_endpoint": "https://www.rescuetime.com/oauth/userinfo"
+}

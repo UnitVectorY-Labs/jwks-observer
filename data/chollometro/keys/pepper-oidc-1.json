@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:20Z",
+  "kid": "pepper-oidc-1",
+  "kty": "RSA",
+  "n": "svYMHP-I99kK4nntgExFzpFuPi9AMDxBOGi-iW0D8Wz2fOx8anteESzbhPWD9bVXyAhkYJaG8fvIqZbZ2p2M3j2VRrIQHK4wWqlKWwr7PK6Fns_i9o_nDSkaaRdx2Rxp-tLarlCOOcwmgpdRZIrYnL6BwFLM0EZIowi8WDKzgXkNxa5-dtv_4jhTrnx4NYkmwOrZb1KNnEwU_k7gcpEA2GAAdilNjvdWL2_pokN1eYZrN9SxFEIvTAxu45bID6uESTEVBj0Zt0tLt9kBMz0Vq-FKfv9WF_YrfRD8YI8BOxnVfzbAU8MukR4Nk61a_QuL2BXAj6mxM83JB_Fv99vp0eWLKbMBZGAjkEpUETZv-7gToUn8yClkSEDJXtq5YC7Sefag-CvAHshtLKl0LdsFGqTsit_IEWnJ-Iwgzbx-HNRCTZILLXrEC9dY7twFM5UMP5kz-BWLLB2z6M4D5gCRQ96Yh20802T2HAAlWNxTCq_MCDwBENVAK0i_GsjnmKJFWF-GhhfTo7qMjGWAR58eecD97LBIksTZDF_CGn0ophC7nBSSY8Vjth03c-nTY8GsxjxxldlEugcqj9M8W0nyNnR1zoOtNV_d0KKkl8j-S2F68pbmc1TCIavvGXi32YoHFUuYWGGcVb5gzL25yF7Saa1vXljI_51hirfU2p5mkZk",
+  "use": "sig"
+}

@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:16Z",
+  "kid": "oauth2-id-token-signing-prod-1",
+  "kty": "RSA",
+  "n": "k9FJgv3mPrAhnTECWTB06tHKjB3rSzQQwBNwWEu0lNqeAMNzAQTaRr-2sXiIhBL84X1qnIiyWYefJxTmgCdL6sqgYvOorocYM9VN-Pfji0zzgywYO6n4vg1uIqHyVvMM8W2BCQ9Ii7o3cbWSEpfIimM1l4WOfombGiXLzey3bNLB4gVlwfRmtj6VCrDFahpQYDuk2aeFFPPN3SSIwV3AwiioJACOSJ3PVRVhfY1KfTD19UI-yQ6gFxkYURI72nppcEMnuxMWdYIFyida2oPxyL6TWVBrK5KxGIEd55qxRgEA1Mz6afSBlwruCl8giUEYTi4OPpNiJqORdJmOhDP_xQ",
+  "use": "sig"
+}

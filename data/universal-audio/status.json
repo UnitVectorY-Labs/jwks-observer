@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://shopify.com/authentication/55817240665/.well-known/jwks.json",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://shopify.com/authentication/55817240665/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' https://tylertech-uat.crm.dynamics.com https://login.microsoftonline.com https://tylertech-dev.crm.dynamics.com https://tylertech.crm.dynamics.com https://cxone.niceincontact.com https://cxagent.nicecxone.com",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

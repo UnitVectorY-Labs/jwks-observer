@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' identity-lucidworks.okta.com identity.lucidworks.com *.oktacdn.com; connect-src 'self' identity-lucidworks.okta.com identity-lucidworks-admin.okta.com identity.lucidworks.com *.oktacdn.com *.mixpanel.com *.mapbox.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' identity-lucidworks.okta.com identity.lucidworks.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' identity-lucidworks.okta.com identity.lucidworks.com *.oktacdn.com; frame-src 'self' identity-lucidworks.okta.com identity-lucidworks-admin.okta.com identity.lucidworks.com login.okta.com *.vidyard.com; img-src 'self' identity-lucidworks.okta.com identity.lucidworks.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' identity-lucidworks.okta.com identity.lucidworks.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

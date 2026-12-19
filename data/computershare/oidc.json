@@ -35,6 +35,7 @@
     "A256CBC-HS512"
   ],
   "authorization_endpoint": "https://auth.computershare.com:443/am/oauth2/authorize",
+  "authorization_response_iss_parameter_supported": true,
   "authorization_signing_alg_values_supported": [
     "PS384",
     "RS384",
@@ -55,6 +56,7 @@
   "check_session_iframe": "https://auth.computershare.com:443/am/oauth2/connect/checkSession",
   "claims_parameter_supported": false,
   "claims_supported": [],
+  "client_id_metadata_document_supported": true,
   "code_challenge_methods_supported": [
     "plain",
     "S256"
@@ -259,13 +261,13 @@
   "require_pushed_authorization_requests": false,
   "require_request_uri_registration": true,
   "response_modes_supported": [
-    "form_post.jwt",
-    "form_post",
-    "fragment.jwt",
     "query",
     "query.jwt",
     "fragment",
-    "jwt"
+    "jwt",
+    "form_post.jwt",
+    "form_post",
+    "fragment.jwt"
   ],
   "response_types_supported": [
     "code token id_token",

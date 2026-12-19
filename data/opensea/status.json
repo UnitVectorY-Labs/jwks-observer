@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.opensea.io/oauth/v2/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.opensea.io/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

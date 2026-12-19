@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.liquidweb.com/publickeys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.liquidweb.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

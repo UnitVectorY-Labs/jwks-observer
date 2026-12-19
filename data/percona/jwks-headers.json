@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' percona.okta.com id.percona.com *.oktacdn.com; connect-src 'self' percona.okta.com percona-admin.okta.com id.percona.com *.oktacdn.com *.mixpanel.com *.mapbox.com percona.kerberos.okta.com percona.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' percona.okta.com id.percona.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' percona.okta.com id.percona.com *.oktacdn.com; frame-src 'self' percona.okta.com percona-admin.okta.com id.percona.com login.okta.com *.vidyard.com; img-src 'self' percona.okta.com id.percona.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' percona.okta.com id.percona.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

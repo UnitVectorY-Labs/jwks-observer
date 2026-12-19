@@ -1,5 +1,6 @@
 {
   "authorization_endpoint": "https://sso.accounts.dowjones.com/authorize",
+  "authorization_response_iss_parameter_supported": true,
   "claims_supported": [
     "aud",
     "email",
@@ -11,6 +12,7 @@
     "iss",
     "sub"
   ],
+  "client_id_metadata_document_supported": false,
   "code_challenge_methods_supported": [
     "plain",
     "S256"

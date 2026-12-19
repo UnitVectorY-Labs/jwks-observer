@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://plex.tv/api/v2/auth/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://plex.tv/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

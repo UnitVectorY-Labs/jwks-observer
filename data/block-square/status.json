@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://connect.squareup.com/oauth2/users/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://connect.squareup.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

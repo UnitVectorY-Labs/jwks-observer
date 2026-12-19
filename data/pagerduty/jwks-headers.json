@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' pagerduty.okta.com login.pagerduty.com *.oktacdn.com; connect-src 'self' pagerduty.okta.com pagerduty-admin.okta.com login.pagerduty.com *.oktacdn.com *.mixpanel.com *.mapbox.com pagerduty.kerberos.okta.com pagerduty.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' pagerduty.okta.com login.pagerduty.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' pagerduty.okta.com login.pagerduty.com *.oktacdn.com; frame-src 'self' pagerduty.okta.com pagerduty-admin.okta.com login.pagerduty.com login.okta.com *.vidyard.com api-806d7390.duosecurity.com; img-src 'self' pagerduty.okta.com login.pagerduty.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' pagerduty.okta.com login.pagerduty.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

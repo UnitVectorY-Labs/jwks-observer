@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "private,must-revalidate,max-stale=0,max-age=[placeholder]",
+  "Content-Security-Policy": "frame-ancestors 'self' localhost *.teamwork.com *.teamworkpm.net *.helpdocsite.com teams.microsoft.com *.teams.microsoft.com *.skype.com teamworkintegrations.ngrok.io *.us.teamworkops.com teams.cloud.microsoft outlook.cloud.microsoft m365.cloud.microsoft *.hubspot.com *.canva.com;",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

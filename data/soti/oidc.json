@@ -1,0 +1,90 @@
+{
+  "authorization_endpoint": "https://identity.soti.net/connect/authorize",
+  "check_session_iframe": "https://identity.soti.net/connect/checksession",
+  "claims_supported": [],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://identity.soti.net/connect/deviceauthorization",
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "urn:ietf:params:oauth:grant-type:token-exchange"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://identity.soti.net/connect/introspect",
+  "issuer": "https://identity.soti.net",
+  "jwks_uri": "https://identity.soti.net/.well-known/openid-configuration/jwks",
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://identity.soti.net/connect/revocation",
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "Users.GET",
+    "Users.UPDATE",
+    "Users.INSERT",
+    "Users.AssignRoles",
+    "Roles.GET",
+    "Roles.INSERT",
+    "Tenant.GET",
+    "Tenant.INSERT",
+    "Tenant.UPDATE",
+    "Tenant.DELETE",
+    "Tenant.ClientRegistration",
+    "Applications.GET",
+    "Applications.INSERT",
+    "Applications.UPDATE",
+    "Applications.DELETE",
+    "Applications.SOTIOneCommunication",
+    "Soti.Services",
+    "WindowsLogin",
+    "NFC.USERAUTHN",
+    "USER.PIN",
+    "FORGET.PIN",
+    "OnlyAuthenticatedUser",
+    "Cla.INSERT",
+    "Cla.GET",
+    "Domains.GET",
+    "DiscoveryServices.UPDATE",
+    "DiscoveryServices.GET",
+    "DiscoveryServices.DELETE",
+    "DataFeed.GET",
+    "DirectoryServices.GetUsers",
+    "DirectoryServices.GetGroups",
+    "XSightServicePrincipal",
+    "DeviceCompliance.Update",
+    "Connections.GET",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://identity.soti.net/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://identity.soti.net/connect/userinfo"
+}

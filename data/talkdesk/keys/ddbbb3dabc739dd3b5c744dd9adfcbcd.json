@@ -1,0 +1,14 @@
+{
+  "alg": "ES256",
+  "crv": "P-256",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "ddbbb3dabc739dd3b5c744dd9adfcbcd",
+  "kty": "EC",
+  "use": "sig",
+  "x": "wSdpTk5fQwYO-OnKWWZvvdbPQKwyZ53Ko6YKo-rIToc",
+  "x5c": [
+    "MIIBKjCB0aADAgECAgkApuEHVt0A9v4wCgYIKoZIzj0EAwIwGzEZMBcGA1UEAwwQKi50YWxrZGVza2lkLmNvbTAeFw0yNjExMTMxNDM4MTVaFw00MTExMTMxNDM4MTVaMBsxGTAXBgNVBAMMECoudGFsa2Rlc2tpZC5jb20wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAATBJ2lOTl9DBg746cpZZm+91s9ArDJnncqjpgqj6shOh5tdESmaBXh/NxjZ3WHM63LFYKwVtCMK5mw8bdrsBjLoMAoGCCqGSM49BAMCA0gAMEUCIDu00YhPoYJhE7rck0ATwVyM00Q86LjFK30fa6RZdqGTAiEAjl84k82sjiWfkBdfMo/JnbhgZNE1dPhRDDLdxRUfQRU="
+  ],
+  "x5t#S256": "DDzJi30mKfPhvNsCxxL2qVMqitC_GFxlZtYQi5QW4Z0",
+  "y": "m10RKZoFeH83GNndYczrcsVgrBW0IwrmbDxt2uwGMug"
+}

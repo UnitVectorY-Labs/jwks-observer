@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "max-age=[placeholder], private",
+  "Content-Security-Policy": "frame-ancestors 'self' https://builder.io",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "envoy",
+  "Strict-Transport-Security": "max-age=31536000; includeSubdomains"
+}

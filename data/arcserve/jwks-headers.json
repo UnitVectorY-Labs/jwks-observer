@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' storagecraft.okta.com login.arcserve.com *.oktacdn.com; connect-src 'self' storagecraft.okta.com storagecraft-admin.okta.com login.arcserve.com *.oktacdn.com *.mixpanel.com *.mapbox.com storagecraft.kerberos.okta.com storagecraft.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' storagecraft.okta.com login.arcserve.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' storagecraft.okta.com login.arcserve.com *.oktacdn.com; frame-src 'self' storagecraft.okta.com storagecraft-admin.okta.com login.arcserve.com login.okta.com *.vidyard.com; img-src 'self' storagecraft.okta.com login.arcserve.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' storagecraft.okta.com login.arcserve.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

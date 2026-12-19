@@ -2,7 +2,7 @@
   "Cache-Control": "max-age=[placeholder], must-revalidate",
   "Content-Security-Policy": "frame-ancestors 'self'",
   "Content-Type": "application/json",
-  "Server": "nginx",
-  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
   "X-Okta-Request-Id": "[present]"
 }

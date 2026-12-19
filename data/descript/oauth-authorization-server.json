@@ -13,7 +13,7 @@
   "issuer": "https://auth.descript.com",
   "jwks_uri": "https://auth.descript.com/.well-known/jwks.json",
   "registration_endpoint": "https://auth.descript.com/v1/oauth2/register",
-  "request_id": "request-id-live-cb80f0b2-bf39-49b7-8ff6-24fedf73cf1b",
+  "request_id": "request-id-live-f59fbe0b-9e39-48f4-b56d-cdea168a0dde",
   "response_types_supported": [
     "code",
     "code token"
@@ -23,7 +23,9 @@
     "profile",
     "email",
     "phone",
-    "offline_access"
+    "offline_access",
+    "mcp:full_access",
+    "mcp:call_tool"
   ],
   "status_code": 200,
   "token_endpoint": "https://auth.descript.com/v1/oauth2/token",

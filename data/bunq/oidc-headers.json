@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "frame-ancestors 'self' https://clear-share-952669.framer.app https://super.developer.bunq.net http://super.triage.bunq.net https://super.bunq.net https://retool.bunq.net https://super.acceptance.bunq.net",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

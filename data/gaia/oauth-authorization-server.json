@@ -20,12 +20,17 @@
     "openid",
     "profile",
     "email",
-    "offline_access"
+    "offline_access",
+    "gaia:marketing:read",
+    "gaia:marketing:update",
+    "gaia:publishing:read",
+    "gaia:publishing:update"
   ],
   "token_endpoint": "https://auth.gaia.com/oauth2/token",
   "token_endpoint_auth_methods_supported": [
     "client_secret_post",
-    "client_secret_basic"
+    "client_secret_basic",
+    "none"
   ],
   "token_endpoint_auth_signing_alg_values_supported": [
     "RS256"

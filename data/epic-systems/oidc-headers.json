@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "default-src 'none'; font-src 'self'; script-src 'self' *.epic.com ; connect-src 'self' *.epic.com; img-src 'self' *.epic.com data: blob:; style-src 'self' *.epic.com; frame-ancestors 'self' *.epic.com https://login.microsoftonline.com; frame-src 'self' *.epic.com  https://login.microsoftonline.com; child-src 'self' *.epic.com https://login.microsoftonline.com; media-src 'self' *.epic.com blob: data: ; worker-src 'self' blob:; report-uri https://userweb.epic.com/Error/CspReport",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+}

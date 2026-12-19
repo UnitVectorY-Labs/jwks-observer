@@ -10,7 +10,8 @@
     "exp",
     "iat",
     "email",
-    "groups"
+    "groups",
+    "exp"
   ],
   "code_challenge_methods_supported": [
     "plain",

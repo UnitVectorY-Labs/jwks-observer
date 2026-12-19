@@ -1,0 +1,14 @@
+{
+  "jwks": {
+    "uri": "https://customer-iam.zalandoapis.com/.well-known/jwk_uris",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://accounts.zalando.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://accounts.zalando.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

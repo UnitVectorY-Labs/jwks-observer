@@ -1,0 +1,5 @@
+{
+  "Cache-Control": "private,must-revalidate,max-stale=0,max-age=[placeholder]",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=300"
+}

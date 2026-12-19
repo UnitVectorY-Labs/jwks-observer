@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.teamwork.com/launchpad/v1/certs.json",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://teamwork.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

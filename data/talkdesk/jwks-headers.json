@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-cache, no-store, max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self';",
+  "Content-Type": "application/json;charset=ISO-8859-1",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000 ; includeSubDomains"
+}

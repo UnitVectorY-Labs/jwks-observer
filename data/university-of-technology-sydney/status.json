@@ -1,0 +1,14 @@
+{
+  "jwks": {
+    "uri": "https://www.uts.edu.au/.well-known/jwks",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://www.uts.edu.au/.well-known/oauth-authorization-server",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://www.uts.edu.au/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

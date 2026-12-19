@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.lawinsider.com/api/oidc/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://www.lawinsider.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

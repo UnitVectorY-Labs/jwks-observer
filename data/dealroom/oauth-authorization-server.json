@@ -3,6 +3,7 @@
   "authorization_grant_profiles_supported": [
     "urn:ietf:params:oauth:grant-profile:id-jag"
   ],
+  "authorization_response_iss_parameter_supported": true,
   "backchannel_authentication_endpoint": "https://accounts.dealroom.co/bc-authorize",
   "backchannel_logout_session_supported": true,
   "backchannel_logout_supported": true,
@@ -27,13 +28,15 @@
     "picture",
     "sub"
   ],
+  "client_id_metadata_document_supported": true,
   "code_challenge_methods_supported": [
     "S256",
     "plain"
   ],
   "device_authorization_endpoint": "https://accounts.dealroom.co/oauth/device/code",
   "dpop_signing_alg_values_supported": [
-    "ES256"
+    "ES256",
+    "ES384"
   ],
   "end_session_endpoint": "https://accounts.dealroom.co/oidc/logout",
   "global_token_revocation_endpoint": "https://accounts.dealroom.co/oauth/global-token-revocation/connection/{connectionName}",

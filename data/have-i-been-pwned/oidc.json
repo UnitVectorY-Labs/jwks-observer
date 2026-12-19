@@ -1,0 +1,103 @@
+{
+  "agent_auth": {
+    "identity_types_supported": [
+      "interactive_session"
+    ],
+    "interactive_session": {
+      "code_challenge_methods_supported": [
+        "S256"
+      ],
+      "credential_types_supported": [
+        "access_token"
+      ],
+      "grant_types_supported": [
+        "authorization_code",
+        "refresh_token"
+      ],
+      "response_types_supported": [
+        "code"
+      ],
+      "scopes_supported": [
+        "openid",
+        "offline_access",
+        "hibp.mcp"
+      ],
+      "token_endpoint_auth_methods_supported": [
+        "none",
+        "private_key_jwt"
+      ],
+      "token_endpoint_auth_signing_alg_values_supported": [
+        "RS256",
+        "ES256"
+      ]
+    },
+    "register_uri": "https://haveibeenpwned.com/connect/register",
+    "skill": "https://haveibeenpwned.com/auth.md"
+  },
+  "authorization_endpoint": "https://haveibeenpwned.com/connect/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "authorization_servers": [
+    "https://haveibeenpwned.com/"
+  ],
+  "bearer_methods_supported": [
+    "header"
+  ],
+  "claims_parameter_supported": false,
+  "claims_supported": [
+    "aud",
+    "exp",
+    "iat",
+    "iss",
+    "sub"
+  ],
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "issuer": "https://haveibeenpwned.com/",
+  "jwks_uri": "https://haveibeenpwned.com/.well-known/jwks",
+  "prompt_values_supported": [
+    "consent",
+    "login",
+    "none",
+    "select_account"
+  ],
+  "registration_endpoint": "https://haveibeenpwned.com/connect/register",
+  "request_parameter_supported": false,
+  "request_uri_parameter_supported": false,
+  "require_pushed_authorization_requests": false,
+  "resource": "https://haveibeenpwned.com/mcp",
+  "response_modes_supported": [
+    "query",
+    "form_post",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "openid",
+    "offline_access",
+    "hibp.mcp"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "tls_client_certificate_bound_access_tokens": false,
+  "token_endpoint": "https://haveibeenpwned.com/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "none",
+    "private_key_jwt"
+  ],
+  "token_endpoint_auth_signing_alg_values_supported": [
+    "RS256",
+    "ES256"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "max-age=[placeholder], no-cache, no-store",
+  "Content-Security-Policy": "default-src 'self' *.foxconn.com *.efoxconn.com ; script-src 'unsafe-inline' 'unsafe-eval' 'self' *.efoxconn.com *.foxconn.com *.foxconn.com.tw *.cocorolife.tw ; img-src 'self' *.efoxconn.com *.foxconn.com *.foxconn.com.tw *.cocorolife.tw data:; style-src 'self' 'unsafe-inline' *.efoxconn.com *.foxconn.com *.foxconn.com.tw *.cocorolife.tw ; font-src 'self' *.efoxconn.com *.foxconn.com *.foxconn.com.tw *.cocorolife.tw data:; frame-src 'self' https://*.microsoft.com *.foxconn.com *.efoxconn.com jscall: ; connect-src 'self' *.efoxconn.com *.foxconn.com *.foxconn.com.tw *.cocorolife.tw *.liyueyun.com *.yun2win.com ; object-src 'self' *.foxconn.com *.efoxconn.com blob:;frame-ancestors 'self' https://*.efoxconn.com https://*.foxconn.com https://*.foxconn.com.tw http://*.cocorolife.tw https://*.microsoft.com  ",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Strict-Transport-Security": "max-age=31536000 ; includeSubDomains ; preload"
+}

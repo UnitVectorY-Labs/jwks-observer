@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "max-age=[placeholder]",
+  "Content-Security-Policy": "default-src 'self';script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com 'sha256-orD0/VhH8hLqrLxKHD/HUEMdwqX6/0ve7c5hspX5VJ8=' 'sha256-fa5rxHhZ799izGRP38+h4ud5QXNT0SFaFlh4eqDumBI=';object-src 'none';style-src 'self' 'unsafe-inline';img-src 'self';frame-src 'self' https://challenges.cloudflare.com;font-src 'self';connect-src 'self' https://cloudflareinsights.com;base-uri 'self';frame-ancestors 'self' login.microsoftonline.com *.gsc-cloud.com *.sc.genetec.dev *.sc.genetec.cloud subscriptions.dev.g1.genetec.dev subscriptions.preprod.g1.genetec.dev subscriptions.genetec.one subscriptions.genetec.com genetec-rc.fluidtopics.net genetecmarkdown-staging.fluidtopics.net techdocs.genetec.com developer.genetec.com;block-all-mixed-content;report-uri /csp-report",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; preload"
+}

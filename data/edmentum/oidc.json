@@ -1,0 +1,165 @@
+{
+  "authorization_endpoint": "https://auth.edmentum.com/connect/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "backchannel_authentication_endpoint": "https://auth.edmentum.com/connect/ciba",
+  "backchannel_authentication_request_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "backchannel_token_delivery_modes_supported": [
+    "poll"
+  ],
+  "backchannel_user_code_parameter_supported": true,
+  "check_session_iframe": "https://auth.edmentum.com/connect/checksession",
+  "claims_supported": [],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://auth.edmentum.com/connect/deviceauthorization",
+  "dpop_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "end_session_endpoint": "https://auth.edmentum.com/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "password",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:openid:params:grant-type:ciba",
+    "delegation"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "introspection_endpoint": "https://auth.edmentum.com/connect/introspect",
+  "introspection_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "introspection_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "issuer": "https://auth.edmentum.com",
+  "jwks_uri": "https://auth.edmentum.com/.well-known/openid-configuration/jwks",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "select_account"
+  ],
+  "pushed_authorization_request_endpoint": "https://auth.edmentum.com/connect/par",
+  "request_object_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "request_parameter_supported": true,
+  "require_pushed_authorization_requests": false,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://auth.edmentum.com/connect/revocation",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "role",
+    "account_mgmt_app",
+    "accounts_app",
+    "alerts_app",
+    "analytics_api",
+    "api_web",
+    "assessments_delivery_app",
+    "auth_app",
+    "compass_app",
+    "content_app",
+    "cw_api",
+    "cwd_app",
+    "edcareers_api",
+    "elfdb_api",
+    "elfrm_app",
+    "email_api",
+    "farm_proxy",
+    "gds_api",
+    "gravity_api",
+    "identityservices_app",
+    "learner_api",
+    "livehelpassist_app",
+    "lti",
+    "ltiv1_3_api",
+    "platform_api",
+    "reffarm_api",
+    "refshare_api",
+    "reporting_api",
+    "rollup_api",
+    "sea",
+    "self_enrollment",
+    "sessions_api",
+    "settings_app",
+    "tooling_app",
+    "tutoring_services_app",
+    "users_app",
+    "vsync_api",
+    "xp_api",
+    "xp_field_testing_app",
+    "xp_generate_learning_path",
+    "xp_open_assessments_app",
+    "xp_s2s_api",
+    "xp_s2s_resources",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://auth.edmentum.com/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://auth.edmentum.com/connect/userinfo",
+  "userinfo_signing_alg_values_supported": [
+    "ES256"
+  ]
+}

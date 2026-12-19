@@ -1,0 +1,6 @@
+{
+  "Content-Security-Policy": "default-src * 'unsafe-inline' 'unsafe-eval'; media-src * blob:; worker-src blob:; script-src * blob: 'unsafe-inline' 'unsafe-eval' blob:; connect-src * 'unsafe-inline' data:; img-src * data: blob: 'unsafe-inline'; frame-src *; style-src * 'unsafe-inline'; font-src * data: blob: 'unsafe-inline'",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;"
+}

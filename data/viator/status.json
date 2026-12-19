@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://accounts.viator.com/oauth2/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://accounts.viator.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

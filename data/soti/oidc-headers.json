@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-store, no-cache",
+  "Content-Security-Policy": "default-src 'self'; base-uri 'self'; frame-ancestors 'self'; script-src 'self' 'sha256-rLIMl7tnCTKdzAYnfyIodVQo9xkHXk0F3PPNVd4zdjs='; img-src 'self' https://cdn.identity.soti.net/ https://*.duosecurity.com data:; frame-src https://*.duosecurity.com; connect-src 'self' http://127.0.0.1:44367/auth http://127.0.0.1:58167/auth https://localhost:44346/Home/InitiateMobileSso; object-src 'none'; style-src 'self' 'nonce-FGVoLk7imyXl8T8s+Vsgzm7S2PeqxN3jg2pegSp3UVs=';; upgrade-insecure-requests;",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Strict-Transport-Security": "max-age=63072000; includeSubdomains; preload",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

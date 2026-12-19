@@ -1,0 +1,109 @@
+{
+  "authorization_endpoint": "https://id.trimble.com/oauth/authorize",
+  "claims_supported": [
+    "iss",
+    "ver",
+    "sub",
+    "aud",
+    "iat",
+    "exp",
+    "jti",
+    "idp",
+    "nonce",
+    "given_name",
+    "family_name",
+    "email",
+    "email_verified",
+    "at_hash",
+    "data_region",
+    "identity_type",
+    "auth_time",
+    "amr",
+    "azp",
+    "preferred_username",
+    "federation_origin",
+    "masquerading",
+    "scope",
+    "locale",
+    "preferred_mfa_setting",
+    "picture",
+    "updated_at",
+    "zoneinfo",
+    "country",
+    "account_id"
+  ],
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://id.trimble.com/oauth/device_authorization",
+  "dpop_signing_alg_values_supported": [
+    "ES256",
+    "ES256K",
+    "ES384",
+    "ES512",
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "EdDSA"
+  ],
+  "end_session_endpoint": "https://id.trimble.com/oauth/logout",
+  "grant_types_supported": [
+    "authorization_code",
+    "implicit",
+    "refresh_token",
+    "client_credentials",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "urn:trimble:params:oauth:x509-cert",
+    "urn:ietf:params:oauth:grant-type:device_code"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://id.trimble.com",
+  "jwks_uri": "https://id.trimble.com/.well-known/jwks.json",
+  "mtls_endpoint_aliases": {
+    "revocation_endpoint": "https://mtls.id.trimble.com/oauth/revoke",
+    "token_endpoint": "https://mtls.id.trimble.com/oauth/token"
+  },
+  "op_policy_uri": "https://www.trimble.com/en/our-commitment/responsible-business/data-privacy-and-security/data-privacy-center/privacy-notice",
+  "op_tos_uri": "https://www.trimble.com/en/legal/terms-and-conditions/terms-of-use",
+  "request_parameter_supported": true,
+  "response_modes_supported": [
+    "query"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "code token",
+    "code id_token",
+    "code token id_token",
+    "token id_token"
+  ],
+  "revocation_endpoint": "https://id.trimble.com/oauth/revoke",
+  "revocation_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth"
+  ],
+  "scopes_supported": [
+    "openid"
+  ],
+  "service_documentation": "https://docs.trimblecloud.com/trimble-identity/",
+  "subject_types_supported": [
+    "public"
+  ],
+  "tls_client_certificate_bound_access_tokens": true,
+  "token_endpoint": "https://id.trimble.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_basic",
+    "client_secret_post",
+    "tls_client_auth"
+  ],
+  "userinfo_endpoint": "https://id.trimble.com/oauth/userinfo"
+}

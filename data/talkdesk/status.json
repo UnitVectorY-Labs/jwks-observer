@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://accounts.talkdeskid.com/oauth/2023-10/certs",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://accounts.talkdeskid.com/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

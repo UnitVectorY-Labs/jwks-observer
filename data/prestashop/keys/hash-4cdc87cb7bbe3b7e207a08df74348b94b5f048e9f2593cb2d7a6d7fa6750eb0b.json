@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "private:hydra.openid.id-token",
+  "kty": "RSA",
+  "n": "3t-Qxu15Xv639OohTjOUn7fRd2mQOi97aXMg-b4yiI1-pfjT8d_Cit14OffZwVS_DE79_OR2aDpIUiatBycdgkascoLtPwnVXgYiI3zsLwGw8cetosmXfrMYkBZgw0-YsVaNxoGYDK1695fdo7FPnGzUL9nus7zmWj6JikHsZCOqn-y6QQIfaAKctY6-dP9S2VJFPCavytdWfy1um1yXPi8EUbZjPv_QiGhBvQYSyCqVIEwJOO-VR9dV1xDzF2Id7JJBcg8RjkqyHcHvGEsV-uTPOqvuRRGfa_OAKAhy3PzwWQbhFqhBPZ63NiLrb600GE0ktYKIm0_SXflJYWVqvL8kTzXKSmJDCc182UM7jkYdwF7tti8oy12WifrNYPMdme3kdBeSIJJLwoCJYnSuKU0ullGW6ozvO2ExXXgpVoExfsaIAmytRwnFLcAHhYpr7-d0tNNxGR9RscZdvfq1jkyUJUl-Jn4a-ouc1NEThr0ejlDIv9gGCE2iaMEDpNvjPjqq4vKQOwfOwk0dYzSou7qsZfBtSjVV2jiVgFsP4fpyteKdiVEJsUjRYLct2wEQDmhgOMCttps07AYUwHj_eHJOZf5aLDoWVPAg16KbuFAp-yZjQbTBDnItiGvzmNCL06WZfRoJfvQbv9HVg7MEkRJ4IaOnjFC6p4y5V5cXyu8",
+  "use": "sig"
+}

@@ -40,7 +40,11 @@
     "openid",
     "profile",
     "email",
-    "offline_access"
+    "offline_access",
+    "gaia:marketing:read",
+    "gaia:marketing:update",
+    "gaia:publishing:read",
+    "gaia:publishing:update"
   ],
   "subject_types_supported": [
     "public"
@@ -48,7 +52,8 @@
   "token_endpoint": "https://auth.gaia.com/oauth2/token",
   "token_endpoint_auth_methods_supported": [
     "client_secret_post",
-    "client_secret_basic"
+    "client_secret_basic",
+    "none"
   ],
   "userinfo_endpoint": "https://auth.gaia.com/oauth2/userinfo"
 }

@@ -1,0 +1,155 @@
+{
+  "authorization_endpoint": "https://identity.restaurant365.com/connect/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "backchannel_authentication_endpoint": "https://identity.restaurant365.com/connect/ciba",
+  "backchannel_authentication_request_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "backchannel_logout_session_supported": true,
+  "backchannel_logout_supported": true,
+  "backchannel_token_delivery_modes_supported": [
+    "poll"
+  ],
+  "backchannel_user_code_parameter_supported": true,
+  "check_session_iframe": "https://identity.restaurant365.com/connect/checksession",
+  "claims_supported": [
+    "sub",
+    "updated_at",
+    "locale",
+    "zoneinfo",
+    "birthdate",
+    "gender",
+    "picture",
+    "preferred_username",
+    "nickname",
+    "middle_name",
+    "given_name",
+    "family_name",
+    "name",
+    "profile",
+    "com.restaurant365.organization",
+    "email",
+    "email_verified",
+    "com.restaurant365.accesslevel",
+    "com.restaurant365.allinstances",
+    "com.restaurant365.intelligence-groups",
+    "role",
+    "x-r365-context-tenant-id",
+    "x-r365-context-internal-tenant-id",
+    "x-r365-context-security-id"
+  ],
+  "code_challenge_methods_supported": [
+    "plain",
+    "S256"
+  ],
+  "device_authorization_endpoint": "https://identity.restaurant365.com/connect/deviceauthorization",
+  "dpop_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "end_session_endpoint": "https://identity.restaurant365.com/connect/endsession",
+  "frontchannel_logout_session_supported": true,
+  "frontchannel_logout_supported": true,
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "refresh_token",
+    "implicit",
+    "urn:ietf:params:oauth:grant-type:device_code",
+    "urn:openid:params:grant-type:ciba",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "urn:r365:params:oauth:grant-type:impersonation"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://identity.restaurant365.com/connect/introspect",
+  "introspection_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "introspection_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://identity.restaurant365.com",
+  "jwks_uri": "https://identity.restaurant365.com/.well-known/openid-configuration/jwks",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "select_account"
+  ],
+  "pushed_authorization_request_endpoint": "https://identity.restaurant365.com/connect/par",
+  "request_object_signing_alg_values_supported": [
+    "RS256",
+    "RS384",
+    "RS512",
+    "PS256",
+    "PS384",
+    "PS512",
+    "ES256",
+    "ES384",
+    "ES512"
+  ],
+  "request_parameter_supported": true,
+  "require_pushed_authorization_requests": false,
+  "response_modes_supported": [
+    "form_post",
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token",
+    "code id_token",
+    "code token",
+    "code id_token token"
+  ],
+  "revocation_endpoint": "https://identity.restaurant365.com/connect/revocation",
+  "revocation_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "tenant_access",
+    "intelligence",
+    "roles",
+    "inference.api",
+    "location.api",
+    "pos-service.api",
+    "snowcone.api.read",
+    "offline_access"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://identity.restaurant365.com/connect/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://identity.restaurant365.com/connect/userinfo",
+  "userinfo_signing_alg_values_supported": [
+    "RS256"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "authorization_endpoint": "https://id.heroku.com/oauth/authorize",
+  "authorization_response_iss_parameter_supported": true,
+  "client_id_metadata_document_supported": true,
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "issuer": "https://id.heroku.com",
+  "jwks_uri": "https://id.heroku.com/.well-known/jwks.json",
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "global",
+    "identity",
+    "read",
+    "write",
+    "read-protected",
+    "write-protected"
+  ],
+  "service_documentation": "https://devcenter.heroku.com/articles/oauth",
+  "token_endpoint": "https://id.heroku.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "none",
+    "client_secret_basic",
+    "client_secret_post"
+  ]
+}

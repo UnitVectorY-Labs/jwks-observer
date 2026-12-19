@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.finna.fi/OAuth2/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://www.finna.fi/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

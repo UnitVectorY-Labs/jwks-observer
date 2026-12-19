@@ -1,0 +1,42 @@
+{
+  "authorization_endpoint": "https://dialpad.com/oauth2/authorize",
+  "claims_supported": [
+    "sub",
+    "email",
+    "given_name",
+    "family_name"
+  ],
+  "code_challenge_methods_supported": [
+    "S256",
+    "plain"
+  ],
+  "end_session_endpoint": "https://dialpad.com/oauth2/logout",
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token",
+    "client_credentials"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ],
+  "issuer": "https://dialpad.com",
+  "jwks_uri": "https://dialpad.com/.well-known/jwks.json",
+  "registration_endpoint": "https://dialpad.com/oauth2/register",
+  "request_uri_parameter_supported": false,
+  "response_types_supported": [
+    "code"
+  ],
+  "scopes_supported": [
+    "openid",
+    "email",
+    "profile"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://dialpad.com/oauth2/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-cache, no-store, must-revalidate",
+  "Content-Security-Policy": "font-src 'self' data:;block-all-mixed-content ;default-src 'self';img-src 'self' data:;object-src 'none';frame-src https://my.liquidweb.com https://challenges.cloudflare.com;style-src 'self' 'nonce-[placeholder]';script-src 'self' 'nonce-[placeholder]' https://challenges.cloudflare.com;frame-ancestors 'self' ;report-uri /security/csp;",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "nginx/1.16.1",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+}

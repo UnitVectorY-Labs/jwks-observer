@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://www.veed.io/api/v1/oauth2/jwks",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://www.veed.io/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

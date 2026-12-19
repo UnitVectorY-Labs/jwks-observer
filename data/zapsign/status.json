@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://id.zapsign.com.br/oauth/jwks",
+    "status_code": 200
+  },
+  "oauth_authorization_server": {
+    "uri": "https://id.zapsign.com.br/.well-known/oauth-authorization-server",
+    "status_code": 200
+  }
+}

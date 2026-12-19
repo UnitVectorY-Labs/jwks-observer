@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-store, no-cache",
+  "Content-Security-Policy": "default-src 'self' https://*; connect-src 'self' https://* wss:; media-src 'self' https://* blob:; font-src 'self' https://* data:; img-src * data: blob:; script-src https://* 'unsafe-inline' 'unsafe-eval'; style-src https://* 'unsafe-inline'; frame-src 'self' https://* mailto:; worker-src blob:; manifest-src 'self' https://* blob:",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=31536000; includeSubdomains"
+}

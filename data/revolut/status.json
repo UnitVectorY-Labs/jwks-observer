@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.revolut.com/api/jwks.json",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.revolut.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

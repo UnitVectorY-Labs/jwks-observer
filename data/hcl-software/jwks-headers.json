@@ -1,0 +1,8 @@
+{
+  "Cache-Control": "max-age=[placeholder], must-revalidate",
+  "Content-Security-Policy": "default-src 'self' hclcust.okta.com id.hcltechsw.com *.oktacdn.com; connect-src 'self' hclcust.okta.com hclcust-admin.okta.com id.hcltechsw.com *.oktacdn.com *.mixpanel.com *.mapbox.com hclcust.kerberos.okta.com hclcust.mtls.okta.com https://oinmanager.okta.com data: *.ingest.sentry.io; script-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' hclcust.okta.com id.hcltechsw.com *.oktacdn.com; style-src 'unsafe-inline' 'nonce-[placeholder]' 'self' 'report-sample' hclcust.okta.com id.hcltechsw.com *.oktacdn.com; frame-src 'self' hclcust.okta.com hclcust-admin.okta.com id.hcltechsw.com login.okta.com *.vidyard.com; img-src 'self' hclcust.okta.com id.hcltechsw.com *.oktacdn.com *.tiles.mapbox.com *.mapbox.com *.vidyard.com data: blob:; font-src 'self' hclcust.okta.com id.hcltechsw.com data: *.oktacdn.com fonts.gstatic.com; frame-ancestors 'self'",
+  "Content-Type": "application/json",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=315360000; includeSubDomains",
+  "X-Okta-Request-Id": "[present]"
+}

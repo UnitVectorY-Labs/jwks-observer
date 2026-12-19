@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://account.gomotive.com/oauth/discovery/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://account.gomotive.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

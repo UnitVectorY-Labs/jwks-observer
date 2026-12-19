@@ -130,6 +130,12 @@
   "ping_revoked_sris_endpoint": "https://auth.corelogic.asia/pf-ws/rest/sessionMgmt/revokedSris",
   "ping_session_management_sris_endpoint": "https://auth.corelogic.asia/pf-ws/rest/sessionMgmt/sessions",
   "ping_session_management_users_endpoint": "https://auth.corelogic.asia/pf-ws/rest/sessionMgmt/users",
+  "prompt_values_supported": [
+    "none",
+    "login",
+    "consent",
+    "create"
+  ],
   "pushed_authorization_request_endpoint": "https://auth.corelogic.asia/as/par.oauth2",
   "registration_endpoint": "https://auth.corelogic.asia/as/clients.oauth2",
   "request_object_encryption_alg_values_supported": [

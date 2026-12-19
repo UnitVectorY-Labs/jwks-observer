@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "urn:identity.genetec.com/sts/keys/token-signing/4dd2371919bc482cbe15f01b222ebe25",
+  "kty": "RSA",
+  "n": "pvYOz_gwQu9YnjyQ_JYGdgX7iOFTyr5tzQojCe4EGbax0emPDUbh-CLEw3V6eek1UDkrlG-tTJ2pEd5fCgdQbpIkMurrE1E98HpkTlzJMO4EyVrk3XEZuYovztQzQOPzSs7YN88KvNPLu61X8IZ4XRPSY0ecgjt_4lf0mIuLfG4iPdp_KuHdT6Z_CfNAyBrZjiGXgu5IYpO08plkvcasX6F-ieFL7I3OdL5eL3A1_oyLHC598dEytb8I5KXgeBrNglT463gbvOQeZCJ37BFoP6dC9JDPNeLlUX5kRr17ttNAdkVrRznP5G_Crm3LgSOj4aKYNYo_xUCDr9lnx84xZQ",
+  "use": "sig"
+}

@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://auth.deeplearning.ai/api/auth/jwks",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://auth.deeplearning.ai/api/auth/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

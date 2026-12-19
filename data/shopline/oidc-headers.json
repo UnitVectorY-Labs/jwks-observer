@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "max-age=[placeholder], private, must-revalidate",
+  "Content-Security-Policy": "frame-ancestors https://admin.shoplineapp.com https://w0.shoplineapp.com https://w1.shoplineapp.com https://w2.shoplineapp.com",
+  "Content-Type": "application/json; charset=utf-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

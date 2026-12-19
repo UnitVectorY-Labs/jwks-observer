@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "default-src 'self'; script-src 'self'; object-src 'none'; style-src 'self'; img-src 'self' data:; media-src 'none'; frame-ancestors 'none'; font-src 'self'; connect-src 'self'",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

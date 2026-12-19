@@ -1,0 +1,40 @@
+{
+  "authorization_endpoint": "https://sso.shoplineapp.com/oauth/authorize",
+  "claim_types_supported": [
+    "normal"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "email",
+    "staff_id"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "issuer": "https://sso.shoplineapp.com",
+  "jwks_uri": "https://sso.shoplineapp.com/oauth/discovery/keys",
+  "response_modes_supported": [
+    "query",
+    "fragment"
+  ],
+  "response_types_supported": [
+    "code",
+    "token",
+    "id_token",
+    "id_token token"
+  ],
+  "scopes_supported": [],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://sso.shoplineapp.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://sso.shoplineapp.com/oauth/userinfo"
+}

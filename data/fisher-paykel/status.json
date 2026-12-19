@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://login.fisherpaykel.com/id/keys",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://login.fisherpaykel.com/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

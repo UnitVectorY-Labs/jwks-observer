@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "frame-ancestors 'self' https://*.weatherbug.com https://*.weatherbug.net https://*.weatherbugsc.com https://*.weatherbugdc.com",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)"
+}

@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-04T06:32:18Z",
+  "kid": "account-app-key-1",
+  "kty": "RSA",
+  "n": "x3k8drzP67lKaQLAlM0p1V_JeiCZZehawXhBdFo6AYXnD20PHMvet41TQFebSd-jkFM-Np1uyOqTiybU-Sh3SeXFTZfe3yrc1qA5kCla2_sST1tx9jVl40RCEXe4V0rEEEI4owmnD7lurSRVXCUgDsT_Ro9qfEKXyjb3GR6BSHZTT2KfhHyFdWGoRqpVdwpoxYDDdoiRB1Fdnb9eV7NdkkLjP79rfLoMOYv1r42ZfapKtQeRAMBCW9kqwt49fRX0dJk53rv2cHUpgoWq5oXKhrOzShAsOeCKy1l4z2TjxnQwC4Aq0VNpyEW8BVcUF8qPMl3ZskpSARIYns-NykOWzQ",
+  "use": "sig"
+}

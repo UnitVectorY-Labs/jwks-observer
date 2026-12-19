@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "frame-ancestors 'self'; report-uri https://o236113.ingest.us.sentry.io/api/4512611881779200/security/?sentry_key=bcf1a8a81d53cd98823bd16e58c7cce0\u0026sentry_environment=managebuilding.com",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Strict-Transport-Security": "max-age=63072000; includeSubdomains; preload"
+}

@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-01T23:36:49Z",
+  "kid": "arn:aws:kms:eu-central-1:324894082076:key/6832b2bf-be8e-4cb8-a2ba-bd5bc4bc66a5",
+  "kty": "RSA",
+  "n": "qxK_5YZjMjCgW4Ud5z66Yq1mypPIHKY8e9Z8b611ZQES8mRKhe2ruRoSenaaAVFHnMQQJWNChiWNs8yfSDS4veL92gEs9BwiWpuirZrLlvWRNnn2OAe8fKEiamzFlnGorCIo6GD73kgWR6eNUbTXxshoFgb_z28hYR_62fgK08T3nSbXcbLQ936mGVNu8n2RUIh6SAGAp0cyPZdGIRwnVwb5hlfJCqL22NNywjSTnNhrpRog0WIk7L-oYExzdy_g-WndE-1kEXK76TCVM6hsCOWS8XL-dzqEsPpac9JbM4tjff6X1xnrsPyOzKFUzmaACXAyTfKrDOWw5OTC17PC3Q",
+  "use": "sig"
+}

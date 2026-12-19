@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-cache, no-store, must-revalidate",
+  "Content-Security-Policy": "default-src 'none'; connect-src 'self'; font-src 'self'; form-action 'self' https://*.documentfoundation.org https://*.libreoffice.org https://tdf.io; frame-ancestors 'none'; img-src 'self' data:; script-src 'self'; style-src 'self'",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "nginx",
+  "Strict-Transport-Security": "max-age=31557600; includeSubDomains"
+}

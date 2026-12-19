@@ -1,0 +1,10 @@
+{
+  "Cache-Control": "public, max-age=[placeholder], stale-while-revalidate=15, stale-if-error=86400",
+  "Content-Security-Policy": "default-src 'self' 'unsafe-inline' *.siemens-healthineers.com *.healthcare.siemens.com *.siemens.com siemens.sc.omtrdc.net *.auth0.com; img-src 'self' *.siemens-healthineers.com *.healthcare.siemens.com siemens.sc.omtrdc.net data:; script-src 'self' remote.captcha.com *.siemens.com static.adlytics.net *.auth0.com *.healthcare.siemens.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' https://*.siemens-healthineers.com https://*.siemens-healthineers.cn https://*.scrivito.com; report-uri https://endpoint1.collection.eu.sumologic.com/receiver/v1/http/ZaVnC4dhaV0A7L6d5KRoUi7i0NP3lscxUyKiWabms_2RQeYW1eiliw7agONxppZfZ5P6wq6AHSDxscChi24GU9ffGe3WRRVn9dxmbb4K6hhaA5H6h34jZQ==",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Via": "1.1 [placeholder].cloudfront.net (CloudFront)",
+  "X-Auth0-L": "[present]",
+  "X-Auth0-RequestId": "[present]"
+}

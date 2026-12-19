@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "no-store, max-age=[placeholder]",
+  "Content-Security-Policy": "frame-ancestors 'self' https://*.replit.dev https://replit.corp.repl.it https://*.dev.replit.corp.repl.it",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; preload"
+}

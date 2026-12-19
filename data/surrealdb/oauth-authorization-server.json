@@ -1,0 +1,27 @@
+{
+  "agent_auth": {
+    "credential_types_supported": [
+      "access_token"
+    ],
+    "register_uri": "https://mcp.surrealdb.com/oauth/register",
+    "skill": "https://surrealdb.com/auth.md"
+  },
+  "authorization_endpoint": "https://mcp.surrealdb.com/oauth/authorize",
+  "code_challenge_methods_supported": [
+    "S256"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "issuer": "https://surrealdb.com",
+  "jwks_uri": "https://auth.surrealdb.com/.well-known/jwks.json",
+  "registration_endpoint": "https://mcp.surrealdb.com/oauth/register",
+  "response_types_supported": [
+    "code"
+  ],
+  "token_endpoint": "https://mcp.surrealdb.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "none"
+  ]
+}

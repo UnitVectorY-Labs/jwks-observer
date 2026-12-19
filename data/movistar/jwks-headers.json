@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "default-src 'none'; script-src 'self' 'sha256-HXPhREXBblAB0S1x0N8f6Mg5Y4GKqHKM5vxJY7ccbYI='; connect-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline';",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+}

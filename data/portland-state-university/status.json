@@ -1,0 +1,10 @@
+{
+  "jwks": {
+    "uri": "https://sso.pdx.edu/idp/profile/oidc/keyset",
+    "status_code": 200
+  },
+  "oidc": {
+    "uri": "https://sso.pdx.edu/.well-known/openid-configuration",
+    "status_code": 200
+  }
+}

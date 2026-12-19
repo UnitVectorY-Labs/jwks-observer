@@ -1,0 +1,6 @@
+{
+  "Cache-Control": "no-cache, no-store",
+  "Content-Security-Policy": "script-src 'unsafe-inline' 'unsafe-eval' 'self' https://challenges.cloudflare.com https://www.gstatic.com https://www.gstatic.cn https://www.recaptcha.net; img-src 'self'; style-src 'self'; base-uri 'self'; object-src 'self'; frame-ancestors 'self' https://*.visualforce.com https://*.force.com *.apps.homedepot.com https://*.visual.force.com https://*.homedepot.com https://*.cloudflare.com;",
+  "Content-Type": "application/json",
+  "Strict-Transport-Security": "max-age=86400"
+}

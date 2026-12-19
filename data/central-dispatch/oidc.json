@@ -134,6 +134,9 @@
     "connections_api",
     "end_customer_delegation",
     "privileged_access",
+    "workforce_api",
+    "accounting_api",
+    "trip_planner_api",
     "offline_access"
   ],
   "subject_types_supported": [

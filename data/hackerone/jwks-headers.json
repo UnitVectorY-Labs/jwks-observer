@@ -1,0 +1,7 @@
+{
+  "Cache-Control": "max-age=[placeholder], private, must-revalidate",
+  "Content-Security-Policy": "default-src 'none'; base-uri 'self'; child-src 'self' www.youtube-nocookie.com; connect-src 'self' data: errors.hackerone.net *.browser-intake-datadoghq.com browser-intake-datadoghq.com hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com; font-src 'self'; form-action 'self'; frame-ancestors 'none'; frame-src 'self' blob: hackerone.integration-configuration.com api-iam.intercom.io/messenger/web/metrics intercom-sheets.com; img-src 'self' data: cover-photos.hackerone-user-content.com hackathon-photos.hackerone-user-content.com profile-photos.hackerone-user-content.com flagcdn.com hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com; manifest-src 'self'; media-src 'self' marketing-assets.hackerone-user-content.com hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; report-uri https://errors.hackerone.net/api/30/security/?sentry_key=374aea95847f4040a69f9c8d49a3a59d\u0026sentry_environment=production",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
+}

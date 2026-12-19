@@ -1,0 +1,98 @@
+{
+  "authorization_endpoint": "https://weedmaps.com/oauth/authorize",
+  "claim_types_supported": [
+    "normal"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "email",
+    "email_verified",
+    "name",
+    "phone_number"
+  ],
+  "grant_types_supported": [
+    "authorization_code",
+    "client_credentials",
+    "password",
+    "refresh_token"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "introspection_endpoint": "https://weedmaps.com/oauth/introspect",
+  "issuer": "https://weedmaps.com",
+  "jwks_uri": "https://weedmaps.com/oauth/discovery/keys",
+  "response_modes_supported": [
+    "query",
+    "fragment",
+    "form_post"
+  ],
+  "response_types_supported": [
+    "code"
+  ],
+  "revocation_endpoint": "https://weedmaps.com/oauth/revoke",
+  "scopes_supported": [
+    "user",
+    "public",
+    "menu_items",
+    "authz:token:anonymous",
+    "authz:token:impersonate",
+    "authz:token:write",
+    "authz:authn:write",
+    "authz:role:shopper",
+    "affinities:read",
+    "brands:publication:write",
+    "brands:read",
+    "budget_entries:write",
+    "deal_regions:read",
+    "discount_codes:read",
+    "listings:read",
+    "listings:publication:write",
+    "listing_deals:read",
+    "listing_deal_dates:read",
+    "menu_integrations:read",
+    "menu_crawl_result:read",
+    "menu_crawl_result:write",
+    "menu_integrations:credentials:read",
+    "menus:read",
+    "menus:read:all",
+    "menus:write",
+    "orders:eta:write",
+    "orders:status:write",
+    "organizations:read:all",
+    "permissions:read:all",
+    "picker:brands:read",
+    "picker:brands:read:unpublished",
+    "picker:categories:read",
+    "picker:products:read",
+    "picker:regions:read",
+    "picker:settings:read",
+    "picker:suggestions:write",
+    "preferred_organizations:read",
+    "preferred_organizations:write",
+    "price_rule_redemptions:write",
+    "products:classifier:read",
+    "products:read",
+    "products:reviews:read",
+    "regions:read",
+    "reservations:read",
+    "taxonomy:read",
+    "verified_retailers:write",
+    "sars:write",
+    "openid",
+    "email"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "token_endpoint": "https://weedmaps.com/oauth/token",
+  "token_endpoint_auth_methods_supported": [
+    "client_secret_basic",
+    "client_secret_post"
+  ],
+  "userinfo_endpoint": "https://weedmaps.com/oauth/userinfo"
+}

@@ -1,0 +1,5 @@
+{
+  "Content-Security-Policy": "default-src 'self'; script-src 'self' cdnjs.cloudflare.com 'sha256-orD0/VhH8hLqrLxKHD/HUEMdwqX6/0ve7c5hspX5VJ8='; style-src 'self' cdnjs.cloudflare.com; img-src 'self' si-cdn-prd.s3.eu-central-1.amazonaws.com cdn.siteimprove.net; font-src 'self'; manifest-src 'self'",
+  "Content-Type": "application/json; charset=UTF-8",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+}

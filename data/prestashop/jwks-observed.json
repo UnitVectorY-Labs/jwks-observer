@@ -1,0 +1,6 @@
+[
+  "private:hydra.jwt.access-token",
+  "private:hydra.openid.id-token",
+  "public:hydra.jwt.access-token",
+  "public:hydra.openid.id-token"
+]
