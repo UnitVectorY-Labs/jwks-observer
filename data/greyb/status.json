@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://accounts.greyb.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://accounts.greyb.com/.well-known/openid-configuration\": read tcp 10.244.0.103:37024-\u003e172.67.74.216:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

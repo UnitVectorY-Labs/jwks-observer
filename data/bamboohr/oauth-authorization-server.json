@@ -1,5 +1,5 @@
 {
-  "authorization_endpoint": "https://auth.bamboohr.com/authorize.php?request=authorize\u0026v=2",
+  "authorization_endpoint": "https://auth.bamboohr.com/authorize.php?request=authorize&v=2",
   "authorization_response_iss_parameter_supported": true,
   "client_id_metadata_document_supported": true,
   "code_challenge_methods_supported": [

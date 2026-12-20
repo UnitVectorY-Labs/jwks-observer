@@ -6,6 +6,6 @@
   "oidc": {
     "uri": "https://cloud.google.com/iap/.well-known/openid-configuration",
     "status_code": 200,
-    "error": "invalid JSON: invalid character 'O' looking for beginning of value"
+    "error": "invalid JSON: jsontext: invalid character 'O' at start of value"
   }
 }

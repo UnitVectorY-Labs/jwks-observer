@@ -5,7 +5,7 @@
     "flow:upgrade",
     "flow:autoregister",
     "flow:parentledchild",
-    "ott:\u003cpuid\u003e:\u003ctoken\u003e"
+    "ott:<puid>:<token>"
   ],
   "authorization_endpoint": "https://identity.lego.com/connect/authorize",
   "authorization_response_iss_parameter_supported": true,

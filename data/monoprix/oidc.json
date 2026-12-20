@@ -225,15 +225,15 @@
   "revocation_endpoint": "https://sso.monoprix.fr/oauth/revoke",
   "scopes_supported": [
     "mfa",
-    "email",
-    "profile",
-    "full_write",
-    "phone",
-    "address",
-    "openid",
-    "session",
     "events",
-    "offline_access"
+    "email",
+    "offline_access",
+    "profile",
+    "session",
+    "openid",
+    "phone",
+    "full_write",
+    "address"
   ],
   "service_documentation": "https://developer.reachfive.com/",
   "subject_types_supported": [

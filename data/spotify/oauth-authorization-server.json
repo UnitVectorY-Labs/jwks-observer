@@ -10,9 +10,9 @@
     "ES512"
   ],
   "grant_types_supported": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
     "authorization_code",
     "client_credentials",
-    "urn:ietf:params:oauth:grant-type:jwt-bearer",
     "refresh_token"
   ],
   "issuer": "https://accounts.spotify.com",

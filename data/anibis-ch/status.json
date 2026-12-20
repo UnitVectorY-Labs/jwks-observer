@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.anibis.ch/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.anibis.ch/.well-known/openid-configuration\": read tcp 10.244.0.90:37722->104.18.42.195:443: read: connection reset by peer"
   }
 }
