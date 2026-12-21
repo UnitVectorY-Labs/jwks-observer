@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://login.acast.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://login.acast.com/.well-known/openid-configuration\": read tcp 10.244.0.90:33936->172.64.153.85:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

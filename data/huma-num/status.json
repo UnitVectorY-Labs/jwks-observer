@@ -6,7 +6,7 @@
   },
   "oidc": {
     "uri": "https://humanid.huma-num.fr/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://humanid.huma-num.fr/.well-known/openid-configuration\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+    "status_code": 403,
+    "error": "HTTP 403"
   }
 }
