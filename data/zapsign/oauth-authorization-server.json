@@ -18,7 +18,9 @@
   ],
   "scopes_supported": [
     "validations:read",
-    "validations:write"
+    "validations:write",
+    "lookups:read",
+    "lookups:write"
   ],
   "token_endpoint": "https://id.zapsign.com.br/oauth/token",
   "token_endpoint_auth_methods_supported": [

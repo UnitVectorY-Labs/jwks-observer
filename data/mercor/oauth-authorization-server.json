@@ -1,8 +1,5 @@
 {
   "authorization_endpoint": "https://auth.mercor.com/oauth2/authorize",
-  "authorization_grant_profiles_supported": [
-    "urn:ietf:params:oauth:grant-profile:id-jag"
-  ],
   "authorization_response_iss_parameter_supported": true,
   "client_id_metadata_document_supported": true,
   "code_challenge_methods_supported": [
@@ -13,7 +10,6 @@
     "authorization_code",
     "refresh_token",
     "urn:ietf:params:oauth:grant-type:device_code",
-    "urn:ietf:params:oauth:grant-type:jwt-bearer",
     "urn:ietf:params:oauth:grant-type:token-exchange"
   ],
   "introspection_endpoint": "https://auth.mercor.com/oauth2/introspection",

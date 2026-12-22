@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://auth.edwardjones.com:443/am/oauth2/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.edwardjones.com:443/am/oauth2/.well-known/openid-configuration\": net/http: TLS handshake timeout"
   }
 }

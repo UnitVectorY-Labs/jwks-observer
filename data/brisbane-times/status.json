@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://login.brisbanetimes.com.au/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://login.brisbanetimes.com.au/.well-known/openid-configuration\": read tcp 10.244.0.119:49352->104.18.32.206:443: read: connection reset by peer"
   }
 }

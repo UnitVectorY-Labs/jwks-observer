@@ -39,8 +39,8 @@
   ],
   "token_endpoint": "https://auth.nebius.com/oauth2/token",
   "token_endpoint_auth_methods_supported": [
-    "none",
     "client_secret_basic",
+    "none",
     "access_token"
   ],
   "userinfo_endpoint": "https://auth.nebius.com/oauth2/userinfo"

@@ -34,13 +34,8 @@
   "op_policy_uri": "https://www.shopify.com/legal/privacy",
   "op_tos_uri": "https://www.shopify.com/legal/terms",
   "protected_resources": [
-    "https://br.cupshe.com",
     "https://cupshe.account.myshopify.com",
-    "https://cupshe.com",
-    "https://cupshe.myshopify.com",
-    "https://it.cupshe.com",
-    "https://m.cupshe.com",
-    "https://www.cupshe.com"
+    "https://cupshe.myshopify.com"
   ],
   "response_types_supported": [
     "code"

@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://id.iowa.gov/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://id.iowa.gov/.well-known/openid-configuration\": read tcp 10.244.0.119:39456->104.18.13.186:443: read: connection reset by peer"
   }
 }

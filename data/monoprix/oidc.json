@@ -224,16 +224,16 @@
   ],
   "revocation_endpoint": "https://sso.monoprix.fr/oauth/revoke",
   "scopes_supported": [
-    "mfa",
-    "email",
-    "profile",
-    "full_write",
-    "phone",
-    "address",
-    "openid",
+    "offline_access",
     "session",
-    "events",
-    "offline_access"
+    "openid",
+    "email",
+    "full_write",
+    "address",
+    "profile",
+    "phone",
+    "mfa",
+    "events"
   ],
   "service_documentation": "https://developer.reachfive.com/",
   "subject_types_supported": [

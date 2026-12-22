@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.fool.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.fool.com/.well-known/openid-configuration\": read tcp 10.244.0.119:60288->172.64.150.238:443: read: connection reset by peer"
   }
 }

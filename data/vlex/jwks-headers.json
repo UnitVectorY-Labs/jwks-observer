@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "script-src 'self' 'unsafe-inline' https://ajax.aspnetcdn.com; style-src 'self'; frame-ancestors 'self' https://*.sharepoint.com; img-src 'self'; base-uri 'self'; object-src 'none'",
+  "Content-Security-Policy": "script-src 'self' 'sha256-orD0/VhH8hLqrLxKHD/HUEMdwqX6/0ve7c5hspX5VJ8=' 'sha256-bBR11t3xOeLLkccl6Pn1hYbkHCL+JE4CLkgBydaPSE0='; style-src 'self'; frame-ancestors 'self' https://*.sharepoint.com; img-src 'self'; base-uri 'self'; object-src 'none'",
   "Content-Type": "application/jwk-set+json; charset=UTF-8",
   "Server": "Kestrel",
   "Strict-Transport-Security": "max-age=2592000",

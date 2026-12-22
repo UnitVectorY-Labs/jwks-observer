@@ -1,6 +1,6 @@
 {
   "Cache-Control": "public, max-age=[placeholder]",
-  "Content-Security-Policy": "frame-ancestors https://bolt.new https://lovable.dev https://replit.com https://riff.new https://v0.app",
+  "Content-Security-Policy": "default-src 'self'; script-src 'self' 'nonce-P5eZjqfsy6WvVVJeV1H/Zw==' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https:; img-src 'self' https: data:; font-src 'self' https: data:; media-src 'self' https: data:; connect-src 'self' https:; frame-src 'self' https://challenges.cloudflare.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors https://bolt.new https://lovable.dev https://replit.com https://riff.new https://v0.app; upgrade-insecure-requests; report-uri https://browser-intake-datadoghq.com/api/v2/logs?dd-api-key=pubb28ba93eb59013963476c6dd6c190040&dd-evp-origin=content-security-policy&ddsource=csp-report; report-to csp-datadog",
   "Content-Type": "application/json; charset=utf-8",
   "Server": "cloudflare",
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload"
