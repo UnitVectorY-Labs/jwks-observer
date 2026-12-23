@@ -7,7 +7,6 @@
     "sub"
   ],
   "code_challenge_methods_supported": [
-    "plain",
     "S256"
   ],
   "credentials_endpoint_draft_00": "https://identity.onxmaps.com/credentials",
@@ -44,6 +43,7 @@
     "implicit",
     "client_credentials",
     "refresh_token",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
     "urn:ietf:params:oauth:grant-type:device_code"
   ],
   "id_token_signed_response_alg": [

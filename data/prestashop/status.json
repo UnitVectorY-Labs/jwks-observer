@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://oauth.prestashop.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://oauth.prestashop.com/.well-known/openid-configuration\": read tcp 10.244.0.119:59474->104.18.13.107:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

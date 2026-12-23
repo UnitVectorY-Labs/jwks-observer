@@ -135,6 +135,8 @@
     "workspace:software.generate",
     "global:software",
     "global:software.generate",
+    "supply:procurement",
+    "supply:ref-design.write",
     "offline_access"
   ],
   "subject_types_supported": [

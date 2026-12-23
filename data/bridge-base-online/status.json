@@ -1,17 +1,14 @@
 {
   "jwks": {
     "uri": "https://auth.bridgebase.com/.well-known/jwks",
-    "status_code": 400,
-    "error": "HTTP 400"
+    "status_code": 200
   },
   "oauth_authorization_server": {
     "uri": "https://auth.bridgebase.com/.well-known/oauth-authorization-server",
-    "status_code": 400,
-    "error": "HTTP 400"
+    "status_code": 200
   },
   "oidc": {
     "uri": "https://auth.bridgebase.com/.well-known/openid-configuration",
-    "status_code": 400,
-    "error": "HTTP 400"
+    "status_code": 200
   }
 }

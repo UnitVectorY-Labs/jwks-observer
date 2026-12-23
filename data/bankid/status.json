@@ -1,12 +1,10 @@
 {
   "jwks": {
     "uri": "https://oidc.bankid.com/jwks",
-    "status_code": 0,
-    "error": "Get \"https://oidc.bankid.com/jwks\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+    "status_code": 200
   },
   "oidc": {
     "uri": "https://oidc.bankid.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://oidc.bankid.com/.well-known/openid-configuration\": read tcp 10.244.0.119:44934->185.198.4.215:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

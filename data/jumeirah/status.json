@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://identity.jumeirah.com/.well-known/openid-configuration/jwks",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://identity.jumeirah.com/.well-known/openid-configuration/jwks\": dial tcp: lookup identity.jumeirah.com on 10.96.0.10:53: no such host"
   },
   "oidc": {
     "uri": "https://identity.jumeirah.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://identity.jumeirah.com/.well-known/openid-configuration\": dial tcp: lookup identity.jumeirah.com on 10.96.0.10:53: no such host"
   }
 }

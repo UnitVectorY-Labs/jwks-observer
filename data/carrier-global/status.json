@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://sso.carrier.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://sso.carrier.com/.well-known/openid-configuration\": read tcp 10.244.0.119:49310->172.64.154.31:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

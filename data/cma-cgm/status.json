@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.cma-cgm.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.cma-cgm.com/.well-known/openid-configuration\": read tcp 10.244.0.119:46158->104.18.19.173:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

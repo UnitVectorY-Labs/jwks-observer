@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://login.circle.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://login.circle.com/.well-known/openid-configuration\": read tcp 10.244.0.119:45192->104.18.27.249:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

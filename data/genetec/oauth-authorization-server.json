@@ -15,11 +15,11 @@
     "verified_emails",
     "source_iss",
     "groups",
-    "aud",
-    "iss",
-    "exp",
     "client_id",
+    "iss",
+    "aud",
     "scope",
+    "exp",
     "iat"
   ],
   "code_challenge_methods_supported": [
