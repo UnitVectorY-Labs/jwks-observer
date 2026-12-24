@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://hackerone.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://hackerone.com/.well-known/openid-configuration\": read tcp 10.244.0.190:51664->104.18.36.214:443: read: connection reset by peer"
   }
 }

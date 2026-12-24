@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://identity.avepointonlineservices.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://identity.avepointonlineservices.com/.well-known/openid-configuration\": read tcp 10.244.0.190:37268->52.191.97.148:443: read: connection reset by peer"
   }
 }

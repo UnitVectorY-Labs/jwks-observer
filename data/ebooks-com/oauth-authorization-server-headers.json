@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "script-src 'self' 'unsafe-eval' ajax.cloudflare.com static.cloudflareinsights.com https://challenges.cloudflare.com 'nonce-Oox52j9K/FkRPD2RBkK3WcV25+BOrz5V1YcSAo3f4V0='; style-src 'self' 'nonce-Oox52j9K/FkRPD2RBkK3WcV25+BOrz5V1YcSAo3f4V0='; base-uri 'self'; block-all-mixed-content; object-src 'none'; frame-ancestors 'none'; frame-src https://challenges.cloudflare.com; img-src 'self' data: https:; connect-src 'self' cloudflareinsights.com",
+  "Content-Security-Policy": "script-src 'self' 'unsafe-eval' ajax.cloudflare.com static.cloudflareinsights.com https://challenges.cloudflare.com 'nonce-4l/5uic3z2Y9w0cmL+prftid80obtVxlcb317UFOaYg='; style-src 'self' 'nonce-4l/5uic3z2Y9w0cmL+prftid80obtVxlcb317UFOaYg='; base-uri 'self'; block-all-mixed-content; object-src 'none'; frame-ancestors 'none'; frame-src https://challenges.cloudflare.com; img-src 'self' data: https:; connect-src 'self' cloudflareinsights.com",
   "Content-Type": "application/json;charset=UTF-8",
   "Server": "cloudflare",
   "Strict-Transport-Security": "max-age=86400; includeSubDomains"

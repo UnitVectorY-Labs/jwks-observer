@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.onepeloton.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.onepeloton.com/.well-known/openid-configuration\": read tcp 10.244.0.190:42268->104.17.77.249:443: read: connection reset by peer"
   }
 }
