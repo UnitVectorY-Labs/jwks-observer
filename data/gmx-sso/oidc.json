@@ -5,17 +5,17 @@
   ],
   "claims_parameter_supported": true,
   "claims_supported": [
+    "family_name",
     "email_verified",
+    "phone_number_verified",
     "phone_number",
     "birthdate",
-    "phone_number_verified",
-    "given_name",
-    "shipping_address",
     "address",
-    "family_name",
     "sub",
+    "email",
     "gender",
-    "email"
+    "given_name",
+    "shipping_address"
   ],
   "grant_types_supported": [
     "authorization_code"

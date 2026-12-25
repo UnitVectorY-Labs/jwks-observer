@@ -24,8 +24,7 @@
     "openid",
     "profile",
     "email",
-    "tabs:edit",
-    "tabs:publish",
+    "favorites:edit",
     "transcriptions:read",
     "transcriptions:request"
   ],

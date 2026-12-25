@@ -1,16 +1,16 @@
 {
   "authorization_endpoint": "https://www.peeringdb.com/oauth2/authorize/",
   "claims_supported": [
-    "sub",
-    "amr",
-    "email_verified",
-    "family_name",
-    "networks",
     "name",
-    "id",
+    "given_name",
     "email",
+    "sub",
+    "id",
+    "email_verified",
+    "networks",
     "verified_user",
-    "given_name"
+    "amr",
+    "family_name"
   ],
   "client_id_metadata_document_supported": false,
   "code_challenge_methods_supported": [

@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.mediacorp.sg/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.mediacorp.sg/.well-known/openid-configuration\": read tcp 10.244.0.190:33774->104.18.40.47:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

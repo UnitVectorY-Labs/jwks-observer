@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://auth.opensea.io/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.opensea.io/.well-known/openid-configuration\": read tcp 10.244.0.190:33316->104.18.33.97:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

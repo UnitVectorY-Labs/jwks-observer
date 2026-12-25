@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://login.arbys.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://login.arbys.com/.well-known/openid-configuration\": read tcp 10.244.0.204:57564->104.18.43.71:443: read: connection reset by peer"
   }
 }

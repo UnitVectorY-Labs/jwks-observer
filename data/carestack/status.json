@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://id.carestack.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://id.carestack.com/.well-known/openid-configuration\": read tcp 10.244.0.204:60914->104.18.21.215:443: read: connection reset by peer"
   }
 }

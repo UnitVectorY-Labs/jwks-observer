@@ -1,14 +1,17 @@
 {
   "jwks": {
     "uri": "https://identity.cnhind.com/.well-known/jwks.json",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   },
   "oauth_authorization_server": {
     "uri": "https://identity.cnhind.com/.well-known/oauth-authorization-server",
-    "status_code": 200
+    "status_code": 403,
+    "error": "HTTP 403"
   },
   "oidc": {
     "uri": "https://identity.cnhind.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://identity.cnhind.com/.well-known/openid-configuration\": read tcp 10.244.0.204:51680->104.18.34.151:443: read: connection reset by peer"
   }
 }

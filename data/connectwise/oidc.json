@@ -160,6 +160,12 @@
     "mail",
     "api.scim",
     "api.scim.internal",
+    "zzq-i106984-scope2",
+    "api.authorization",
+    "authorization.assumerole",
+    "authorization.roleassignment",
+    "api.iam.event",
+    "zzq-i107366-scope",
     "offline_access"
   ],
   "subject_types_supported": [
