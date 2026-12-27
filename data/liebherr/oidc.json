@@ -19,8 +19,8 @@
     "poll"
   ],
   "backchannel_user_code_parameter_supported": true,
-  "build_date": "2026-12-23T08:15:05Z",
-  "build_version": "4.35.1+1ba58cc",
+  "build_date": "2026-12-25T22:29:40Z",
+  "build_version": "4.35.2+b82b3a9",
   "check_session_iframe": "https://login.liebherr.com/connect/checksession",
   "claims_supported": [
     "sub",

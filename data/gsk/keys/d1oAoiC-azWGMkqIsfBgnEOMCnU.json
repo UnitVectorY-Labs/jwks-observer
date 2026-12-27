@@ -1,0 +1,10 @@
+{
+  "alg": "ES512",
+  "crv": "P-521",
+  "first_observed": "2026-12-27T11:39:55Z",
+  "kid": "d1oAoiC-azWGMkqIsfBgnEOMCnU",
+  "kty": "EC",
+  "use": "sig",
+  "x": "AcTQ5rJABHJMM2U6Faco6uY8Z0E3GU3TMMYYivzlpl0l2h5AdO637yBAVcsXlkEDdjDW-0aRC8YucknxQ5b5EbU_",
+  "y": "AYS4Ebvrjx0dHaav1z9SeKO1vL2iUqjMKkNIGdioMqDBM7u52c2uCFjRz9cGLTIWSb-DX9suutQRkvWERHtv22t9"
+}

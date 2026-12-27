@@ -52,11 +52,11 @@
   ],
   "grant_types_supported": [
     "password",
-    "client_credentials",
     "urn:kernel:oauth:grant-type:managers",
+    "client_credentials",
     "urn:ietf:params:oauth:grant-type:device_code",
-    "authorization_code",
     "urn:openid:params:grant-type:ciba",
+    "authorization_code",
     "urn:ietf:params:oauth:grant-type:jwt-bearer"
   ],
   "id_token_signing_alg_values_supported": [

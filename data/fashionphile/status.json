@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://shopify.com/authentication/89431867695/.well-known/jwks.json",
-    "status_code": 200
+    "status_code": 500,
+    "error": "HTTP 500"
   },
   "oidc": {
     "uri": "https://shopify.com/authentication/89431867695/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 500,
+    "error": "HTTP 500"
   }
 }
