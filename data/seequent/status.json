@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://id.seequent.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://id.seequent.com/.well-known/openid-configuration\": read tcp 10.244.0.180:51236->172.66.165.246:443: read: connection reset by peer"
   }
 }

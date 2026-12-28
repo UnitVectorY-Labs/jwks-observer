@@ -13,7 +13,7 @@
   "issuer": "https://auth.descript.com",
   "jwks_uri": "https://auth.descript.com/.well-known/jwks.json",
   "registration_endpoint": "https://auth.descript.com/v1/oauth2/register",
-  "request_id": "request-id-live-48621310-5c2e-4a57-8979-5dbfc05ce817",
+  "request_id": "request-id-live-428e94e7-fb06-4f58-8e3a-b1137176090e",
   "response_types_supported": [
     "code",
     "code token"

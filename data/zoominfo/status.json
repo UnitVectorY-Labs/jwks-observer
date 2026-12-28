@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://signin.zoominfo.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://signin.zoominfo.com/.well-known/openid-configuration\": read tcp 10.244.0.165:37078->104.16.117.43:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

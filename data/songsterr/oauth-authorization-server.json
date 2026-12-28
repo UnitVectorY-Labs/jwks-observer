@@ -23,6 +23,9 @@
     "profile",
     "email",
     "favorites:edit",
+    "playlists:edit",
+    "playlists:delete",
+    "tabs:list",
     "transcriptions:read",
     "transcriptions:request"
   ],

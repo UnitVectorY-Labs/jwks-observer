@@ -10,6 +10,6 @@
   "oidc": {
     "uri": "https://accounts.spothero.com/.well-known/openid-configuration",
     "status_code": 0,
-    "error": "Get \"https://accounts.spothero.com/.well-known/openid-configuration\": read tcp 10.244.0.165:51174->104.18.43.182:443: read: connection reset by peer"
+    "error": "Get \"https://accounts.spothero.com/.well-known/openid-configuration\": read tcp 10.244.0.180:43566->172.64.144.74:443: read: connection reset by peer"
   }
 }

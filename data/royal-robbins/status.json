@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://www.royalrobbins.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://www.royalrobbins.com/.well-known/openid-configuration\": read tcp 10.244.0.180:32942->172.64.154.76:443: read: connection reset by peer"
   }
 }

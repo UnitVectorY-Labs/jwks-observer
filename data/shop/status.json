@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://accounts.shop.app/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://accounts.shop.app/.well-known/openid-configuration\": read tcp 10.244.0.180:51722->23.227.39.20:443: read: connection reset by peer"
   }
 }
