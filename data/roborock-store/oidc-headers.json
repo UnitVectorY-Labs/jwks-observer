@@ -1,6 +1,6 @@
 {
   "Cache-Control": "private, no-store",
-  "Content-Security-Policy": "frame-ancestors 'none'; report-uri /csp-report?source%5Baction%5D=provider&source%5Bapp%5D=Shopify&source%5Bcontroller%5D=access_and_auth%2Fcustomer_authentication_provider%2Fdiscovery&source%5Bsection%5D=customer_authentication_provider&source%5Buuid%5D=db1139b1-f234-44f6-aae3-93707b8266a8-1798466394; report-to shopify-csp",
+  "Content-Security-Policy": "frame-ancestors 'none'; report-uri /csp-report?source%5Baction%5D=provider&source%5Bapp%5D=Shopify&source%5Bcontroller%5D=access_and_auth%2Fcustomer_authentication_provider%2Fdiscovery&source%5Bsection%5D=customer_authentication_provider&source%5Buuid%5D=44ad18c6-c197-4a24-baa1-a65ac90664dc-1798550623; report-to shopify-csp",
   "Content-Type": "application/json; charset=utf-8",
   "Server": "cloudflare",
   "Strict-Transport-Security": "max-age=7889238"

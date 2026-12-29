@@ -84,7 +84,7 @@
     "subscriptions.read",
     "subscriptions.write"
   ],
-  "service_documentation": "https://developer.sumup.com/tools/authorization/oauth",
+  "service_documentation": "https://developer.sumup.com/resources/authorization/oauth/",
   "subject_types_supported": [
     "public"
   ],

@@ -1,5 +1,5 @@
 {
-  "Content-Security-Policy": "script-src 'strict-dynamic' https: 'self' 'nonce-M42caSJPXJeDqX1rKUw787rW5oXCW86VWmatN92h8+A='; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'; style-src 'unsafe-inline' https: 'self'; style-src-attr 'unsafe-inline'",
+  "Content-Security-Policy": "script-src 'strict-dynamic' https: 'self' 'nonce-IblyRunku+D7nLwRiBfcGJZkJbBJtuZsZDNkPPRQY5Y='; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'; style-src 'unsafe-inline' https: 'self'; style-src-attr 'unsafe-inline'",
   "Content-Type": "application/json;charset=UTF-8",
   "Strict-Transport-Security": "max-age=31536000"
 }

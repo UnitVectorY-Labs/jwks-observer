@@ -120,6 +120,7 @@
     "networks:write",
     "gateway:private-links:read",
     "gateway:private-links:write",
+    "networks:join",
     "ai-gateway:access-keys:read",
     "ai-gateway:access-keys:write",
     "ai-gateway:api-keys:read",

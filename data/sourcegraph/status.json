@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://accounts.sourcegraph.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://accounts.sourcegraph.com/.well-known/openid-configuration\": read tcp 10.244.0.180:40928->172.64.155.69:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

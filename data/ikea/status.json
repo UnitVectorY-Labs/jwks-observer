@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://nl.accounts.ikea.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://nl.accounts.ikea.com/.well-known/openid-configuration\": read tcp 10.244.0.200:36044->104.18.6.79:443: read: connection reset by peer"
   }
 }

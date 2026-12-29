@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://id.recordedfuture.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://id.recordedfuture.com/.well-known/openid-configuration\": read tcp 10.244.0.180:59968->104.18.35.90:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

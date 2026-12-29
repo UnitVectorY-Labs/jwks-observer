@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://login.gaijin.net/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://login.gaijin.net/.well-known/openid-configuration\": read tcp 10.244.0.180:38428->185.106.205.51:443: read: connection reset by peer"
+    "status_code": 200
   }
 }
