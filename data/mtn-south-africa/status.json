@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.mtn.co.za/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.mtn.co.za/.well-known/openid-configuration\": read tcp 10.244.0.224:53880->172.64.147.187:443: read: connection reset by peer"
   }
 }

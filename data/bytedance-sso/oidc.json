@@ -33,6 +33,7 @@
     "code"
   ],
   "scopes_supported": [
+    "ciam.dictionary_record.manage",
     "ciam.u.read.work_address",
     "ciam.u.enforce_reset_password",
     "ciam.u.group.manage",

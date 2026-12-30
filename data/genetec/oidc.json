@@ -18,8 +18,8 @@
     "client_id",
     "iss",
     "aud",
-    "scope",
     "exp",
+    "scope",
     "iat"
   ],
   "code_challenge_methods_supported": [

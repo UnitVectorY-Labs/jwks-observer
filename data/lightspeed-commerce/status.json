@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://accounts.lightspeed.app/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://accounts.lightspeed.app/.well-known/openid-configuration\": read tcp 10.244.0.224:40856->104.16.32.204:443: read: connection reset by peer"
   }
 }

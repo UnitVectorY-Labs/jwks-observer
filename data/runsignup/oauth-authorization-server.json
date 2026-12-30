@@ -1,7 +1,6 @@
 {
   "authorization_endpoint": "https://runsignup.com/Profile/OAuth2/RequestGrant",
   "code_challenge_methods_supported": [
-    "plain",
     "S256"
   ],
   "grant_types_supported": [

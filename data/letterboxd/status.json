@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://letterboxd.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://letterboxd.com/.well-known/openid-configuration\": read tcp 10.244.0.224:54226->172.66.168.234:443: read: connection reset by peer"
   }
 }

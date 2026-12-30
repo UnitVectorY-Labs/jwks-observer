@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://accounts.avanquest.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://accounts.avanquest.com/.well-known/openid-configuration\": read tcp 10.244.0.224:48062->104.18.7.41:443: read: connection reset by peer"
   }
 }

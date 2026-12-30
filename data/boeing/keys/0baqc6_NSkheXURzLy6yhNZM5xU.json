@@ -1,0 +1,10 @@
+{
+  "alg": "ES384",
+  "crv": "P-384",
+  "first_observed": "2026-12-30T12:39:01Z",
+  "kid": "0baqc6_NSkheXURzLy6yhNZM5xU",
+  "kty": "EC",
+  "use": "sig",
+  "x": "FcrKPAvX9xTb6UnHWxtbDOJYDpImteWhVtj8jesCMB4kY3DREzjEJeEm7wzQlfdx",
+  "y": "4CoVxeOZOjynK3idoNX7ZABk1iYnc_zBQKH5gs7xtDnblyWE0HmNaG_ph8NR8ZOf"
+}
