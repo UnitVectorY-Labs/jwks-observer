@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://auth.lmax.com/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://auth.lmax.com/.well-known/openid-configuration\": read tcp 10.244.0.224:55248->172.64.152.186:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

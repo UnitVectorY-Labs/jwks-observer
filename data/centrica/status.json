@@ -6,7 +6,7 @@
   },
   "oidc": {
     "uri": "https://www.centrica.com/.well-known/openid-configuration",
-    "status_code": 403,
-    "error": "HTTP 403"
+    "status_code": 0,
+    "error": "Get \"https://www.centrica.com/.well-known/openid-configuration\": read tcp 10.244.0.9:47060->104.18.30.46:443: read: connection reset by peer"
   }
 }

@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://auth.givebutter.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.givebutter.com/.well-known/openid-configuration\": read tcp 10.244.0.9:59794->172.66.133.186:443: read: connection reset by peer"
   }
 }

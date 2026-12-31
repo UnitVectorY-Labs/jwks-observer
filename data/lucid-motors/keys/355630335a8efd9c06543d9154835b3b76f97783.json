@@ -1,0 +1,9 @@
+{
+  "alg": "RS256",
+  "e": "AQAB",
+  "first_observed": "2026-12-31T12:56:11Z",
+  "kid": "355630335a8efd9c06543d9154835b3b76f97783",
+  "kty": "RSA",
+  "n": "yl1kUqlLPCzAIKh3ZpSlWUgiHex8d-4u0NkgqQskFvWS8t0bEHhCyrMtd9Y-yqN4aeOCVlaAkY1xsMZ0GqF9AT2_c9fXxNQ5hEntSBCTVrDPE_axHQJB7uEu6-FPwXEePEBQHl6f-6MWOufM1eBfzenjaXVy02S6WLpVnbLycjHmWvlwBzVt0ShGFjcK_9rTm915cJZKc6Oir3qSpDUGUNq5GzM-BvBOVTDf-RkWbNPRYtmltEj8sd0EOZ4aVcbeQRK59GR25HAn8q_XYoP-psnK2IdgDBCUsaBn-lTTVNlcmcFW04mU8BB2bnZeEI0Pdl6nYXIcl72HdyMD55oKVw",
+  "use": "sig"
+}

@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://www.ivytech.edu/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://www.ivytech.edu/.well-known/openid-configuration\": read tcp 10.244.0.9:60066->162.159.140.127:443: read: connection reset by peer"
   }
 }

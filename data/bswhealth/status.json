@@ -1,10 +1,12 @@
 {
   "jwks": {
     "uri": "https://id.bswhealth.com/.well-known/openid-configuration/jwks",
-    "status_code": 200
+    "status_code": 200,
+    "error": "invalid JSON: jsontext: invalid character '<' at start of value"
   },
   "oidc": {
     "uri": "https://id.bswhealth.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 200,
+    "error": "invalid JSON: jsontext: invalid character '<' at start of value"
   }
 }

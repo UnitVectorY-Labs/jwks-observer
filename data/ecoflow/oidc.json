@@ -36,11 +36,9 @@
   "protected_resources": [
     "https://ecoflow-tech.account.myshopify.com",
     "https://ecoflow-tech.myshopify.com",
-    "https://ecoflow.com",
     "https://store.ecoflow.com",
     "https://store.ecoflowtech.com",
-    "https://us.ecoflow.com",
-    "https://www.ecoflow.com"
+    "https://us.ecoflow.com"
   ],
   "response_types_supported": [
     "code"
