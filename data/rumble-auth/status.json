@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://auth.rumble.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.rumble.com/.well-known/openid-configuration\": read tcp 10.244.0.28:50868->172.66.2.15:443: read: connection reset by peer"
   }
 }

@@ -139,6 +139,8 @@
     "support",
     "access_as_user",
     "mcp",
+    "redmine_read",
+    "redmine_write",
     "databricks",
     "hub_dashboard",
     "offline_access"

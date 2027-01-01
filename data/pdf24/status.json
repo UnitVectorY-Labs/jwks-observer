@@ -5,7 +5,6 @@
   },
   "oidc": {
     "uri": "https://account.pdf24.org/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://account.pdf24.org/.well-known/openid-configuration\": EOF"
+    "status_code": 200
   }
 }

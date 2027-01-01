@@ -9,7 +9,6 @@
   },
   "oidc": {
     "uri": "https://sso.linuxfoundation.org/.well-known/openid-configuration",
-    "status_code": 0,
-    "error": "Get \"https://sso.linuxfoundation.org/.well-known/openid-configuration\": read tcp 10.244.0.9:38706->104.18.37.18:443: read: connection reset by peer"
+    "status_code": 200
   }
 }

@@ -1,8 +1,7 @@
 {
   "jwks": {
     "uri": "https://api.paypal.com/v1/oauth2/certs",
-    "status_code": 0,
-    "error": "Get \"https://api.paypal.com/v1/oauth2/certs\": net/http: TLS handshake timeout"
+    "status_code": 200
   },
   "oidc": {
     "uri": "https://www.paypal.com/.well-known/openid-configuration",

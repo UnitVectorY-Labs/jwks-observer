@@ -51,9 +51,9 @@
     "roles"
   ],
   "grant_types_supported": [
+    "password",
     "urn:kernel:oauth:grant-type:managers",
     "client_credentials",
-    "password",
     "urn:ietf:params:oauth:grant-type:device_code",
     "urn:openid:params:grant-type:ciba",
     "authorization_code",

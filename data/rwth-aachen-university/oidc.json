@@ -92,7 +92,7 @@
   "introspection_endpoint": "https://sso.rwth-aachen.de/idp/profile/oauth2/introspection",
   "issuer": "https://sso.rwth-aachen.de",
   "jwks_uri": "https://sso.rwth-aachen.de/idp/profile/oidc/keyset",
-  "pushed_authorization_request_endpoint": "https://sso.rwth-aachen.de//idp/profile/oauth2/pushed-authorization",
+  "pushed_authorization_request_endpoint": "https://sso.rwth-aachen.de/idp/profile/oauth2/pushed-authorization",
   "registration_endpoint": "https://sso.rwth-aachen.de/idp/profile/oidc/register",
   "request_object_signing_alg_values_supported": [
     "none",

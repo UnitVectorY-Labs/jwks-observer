@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.deriv.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.deriv.com/.well-known/openid-configuration\": read tcp 10.244.0.28:57680->172.66.43.100:443: read: connection reset by peer"
   }
 }
