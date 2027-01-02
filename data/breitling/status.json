@@ -5,6 +5,7 @@
   },
   "oidc": {
     "uri": "https://accounts.breitling.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://accounts.breitling.com/.well-known/openid-configuration\": read tcp 10.244.0.48:54028->104.18.30.151:443: read: connection reset by peer"
   }
 }

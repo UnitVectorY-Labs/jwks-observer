@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.theiconic.com.au/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.theiconic.com.au/.well-known/openid-configuration\": read tcp 10.244.0.48:44870->104.18.103.80:443: read: connection reset by peer"
   }
 }

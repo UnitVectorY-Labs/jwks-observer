@@ -9,6 +9,7 @@
   },
   "oidc": {
     "uri": "https://auth.alchemer.com/.well-known/openid-configuration",
-    "status_code": 200
+    "status_code": 0,
+    "error": "Get \"https://auth.alchemer.com/.well-known/openid-configuration\": read tcp 10.244.0.48:34030->172.64.144.74:443: read: connection reset by peer"
   }
 }

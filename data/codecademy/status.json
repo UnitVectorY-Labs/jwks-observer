@@ -1,12 +1,10 @@
 {
   "jwks": {
     "uri": "https://www.codecademy.com/openid-connect/jwks",
-    "status_code": 503,
-    "error": "HTTP 503"
+    "status_code": 200
   },
   "oidc": {
     "uri": "https://www.codecademy.com/.well-known/openid-configuration",
-    "status_code": 503,
-    "error": "HTTP 503"
+    "status_code": 200
   }
 }
